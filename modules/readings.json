@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "readings",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "RD-R-001",
+      "type": "reading",
+      "title": "A Quiet Reading Corner",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与主旨推断",
+      "passage": "Last term, our school turned an old storeroom on the second floor into a quiet reading corner. At first, only a few students visited it during lunch break because the room had just two wooden tables. Later, thirty students volunteered to bring their favourite storybooks from home. They also painted bright posters to remind everyone to keep their voices low. Now, more than forty students read there every afternoon, and many say it helps them relax before afternoon classes.",
+      "zh": "上学期，我们学校把二楼的一间旧储藏室改造成了一个安静的阅读角。起初，因为房间里只有两张木桌，只有少数学生在午休时间去那里。后来，三十名学生自愿从家里带来了自己最喜欢的故事书。他们还画了鲜艳的海报，提醒大家轻声说话。现在，每天下午有四十多名学生在那里阅读，许多人说这有助于他们在下午上课前放松身心。",
+      "qs": [
+        {
+          "q": "Where is the quiet reading corner in the school?",
+          "choices": [
+            "On the first floor",
+            "On the second floor",
+            "Behind the playground",
+            "Next to the dining hall"
+          ],
+          "answer": 1,
+          "why": "原文第一句明确提到：turned an old storeroom on the second floor into a quiet reading corner。"
+        },
+        {
+          "q": "Why did only a few students visit the corner at first?",
+          "choices": [
+            "Because it had only two wooden tables",
+            "Because it was closed at noon",
+            "Because the posters were too bright",
+            "Because no teachers allowed it"
+          ],
+          "answer": 0,
+          "why": "原文第二句指出原因：because the room had just two wooden tables。"
+        },
+        {
+          "q": "What did thirty students volunteer to do?",
+          "choices": [
+            "Build new desks",
+            "Clean the playground",
+            "Bring storybooks from home",
+            "Teach younger students"
+          ],
+          "answer": 2,
+          "why": "原文第三句提到：thirty students volunteered to bring their favourite storybooks from home。"
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

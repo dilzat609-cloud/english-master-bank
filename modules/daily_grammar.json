@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "daily_grammar",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "DG-R-001",
+      "type": "daily_grammar",
+      "topic": "现在完成时（for / since）",
+      "rule": "现在完成时与一段时间连用时，需使用延续性动词；for 后接时间段，since 后接过去时间点。",
+      "example": "She has kept this English diary for two years.",
+      "exampleZh": "她坚持写这本英语日记已经两年了。",
+      "tip": "遇到 for + 时间段时，不能使用 buy、borrow 等瞬间动词。",
+      "question": "My uncle ___ in Xinjiang since 2018.",
+      "choices": [
+        "lives",
+        "lived",
+        "has lived",
+        "will live"
+      ],
+      "answer": 2,
+      "why": "since 2018 是现在完成时的标志，主语 My uncle 为单数，应选 has lived。",
+      "difficulty": "中考",
+      "knowledgePoint": "现在完成时",
+      "reviewed": true
+    }
+  ]
+}

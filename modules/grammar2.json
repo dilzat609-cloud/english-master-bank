@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "grammar2",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "G2-R-001",
+      "type": "grammar2",
+      "title": "A Shared Umbrella",
+      "topic": "校园生活",
+      "difficulty": "基础",
+      "knowledgePoint": "时态、代词与连词",
+      "parts": [
+        "When school ended yesterday, it suddenly ",
+        " to rain. Lin Tao had an umbrella, ",
+        " his classmate Wei Ming did not. Lin Tao smiled and invited Wei Ming to walk ",
+        " him to the bus stop. Both boys got home safely and thanked each ",
+        "."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "begin",
+            "begins",
+            "began",
+            "beginning"
+          ],
+          2,
+          "yesterday 提示一般过去时，begin 的过去式为 began。"
+        ],
+        [
+          "连词",
+          [
+            "and",
+            "but",
+            "or",
+            "so"
+          ],
+          1,
+          "前后句为转折关系，用连词 but。"
+        ],
+        [
+          "介词",
+          [
+            "with",
+            "for",
+            "from",
+            "at"
+          ],
+          0,
+          "walk with sb. 表示“和某人一起走”。"
+        ],
+        [
+          "代词",
+          [
+            "other",
+            "another",
+            "others",
+            "else"
+          ],
+          0,
+          "each other 为固定搭配，意为“互相”。"
+        ]
+      ],
+      "zh": "昨天放学时突然下起了雨。林涛带了伞，但他的同学魏明没有带。林涛笑着邀请魏明和他一起撑伞走到公交站。两个男孩都安全回到家，并互相道谢。",
+      "reviewed": true
+    }
+  ]
+}

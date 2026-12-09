@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "grammar1",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "G1-R-001",
+      "type": "grammar1",
+      "title": "Repairing the Class Clock",
+      "topic": "综合训练",
+      "difficulty": "中考",
+      "knowledgePoint": "被动语态、介词与副词辨析",
+      "parts": [
+        "The clock on our classroom wall stopped working ",
+        " Monday morning. Our monitor asked Mr. Wang ",
+        " help. Mr. Wang checked the battery and found it was only ",
+        " old. After a new battery was ",
+        " in, the clock started ticking again."
+      ],
+      "blanks": [
+        [
+          "介词",
+          [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          1,
+          "具体到某一天的上午（Monday morning）前用介词 on。"
+        ],
+        [
+          "介词",
+          [
+            "for",
+            "to",
+            "with",
+            "of"
+          ],
+          0,
+          "ask sb. for help 是固定搭配，表示“向某人求助”。"
+        ],
+        [
+          "形容词",
+          [
+            "too",
+            "enough",
+            "such",
+            "many"
+          ],
+          0,
+          "修饰形容词 old 表示“太旧了”，用副词 too。"
+        ],
+        [
+          "动词",
+          [
+            "put",
+            "puts",
+            "putting",
+            "to put"
+          ],
+          0,
+          "被动语态 was + 过去分词，put 的过去分词仍为 put。"
+        ]
+      ],
+      "zh": "我们教室墙上的时钟在周一上午停了。班长向王老师求助。王老师检查了电池，发现只是电池太旧了。换上新电池后，时钟又重新走动起来。",
+      "reviewed": true
+    }
+  ]
+}

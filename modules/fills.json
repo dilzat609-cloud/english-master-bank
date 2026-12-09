@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "fills",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "FL-R-001",
+      "type": "fill",
+      "title": "Checking Weather Before Hiking",
+      "topic": "daily_life",
+      "difficulty": "中考",
+      "knowledgePoint": "上下文语境选词与词性搭配",
+      "parts": [
+        "Last Sunday, my cousin and I planned to hike in the hills. Before leaving, we ",
+        " the weather report carefully. It warned that heavy rain might arrive in the afternoon, so we decided to start ",
+        " than usual. We packed light raincoats and enough water. On the way up, the air was fresh and ",
+        ". We reached the top before noon and returned home ",
+        " the rain began."
+      ],
+      "answers": [
+        "checked",
+        "earlier",
+        "cool",
+        "before"
+      ],
+      "bank": [
+        "checked",
+        "earlier",
+        "cool",
+        "before",
+        "forgot",
+        "heavy"
+      ],
+      "zh": "上周日，我和表弟计划去山上徒步。出发前，我们仔细查看了天气预报。预报提醒下午可能有大雨，因此我们决定比平时更早出发。我们带上了轻便雨衣和足够的水。上山路上空气清新凉爽。我们在中午前到达山顶，并在下雨前平安回到了家。",
+      "why": [
+        "根据句意“出发前仔细查看天气预报”，一般过去时用 checked。",
+        "后文有 than usual 提示比较级，为避开下午大雨应更早出发，用 earlier。",
+        "与 fresh 并列描述山间空气，用形容词 cool。",
+        "在雨开始之前回到家，用连词 before。"
+      ],
+      "reviewed": true
+    }
+  ]
+}
