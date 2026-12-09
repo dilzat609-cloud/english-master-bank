@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "collocations",
+  "version": "2026.12.10.1",
+  "updatedAt": "2026-12-10T06:00:00+08:00",
+  "items": [
+    {
+      "id": "CL-R-001",
+      "type": "collocation",
+      "phrase": "take pride in",
+      "meaning": "为……感到自豪",
+      "example": "We take pride in the progress our class has made this term.",
+      "difficulty": "中考",
+      "knowledgePoint": "动词短语固定搭配（相当于 be proud of）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-002",
+      "type": "collocation",
+      "phrase": "make progress in",
+      "meaning": "在……方面取得进步",
+      "example": "If you keep reading every day, you will make progress in English.",
+      "difficulty": "基础",
+      "knowledgePoint": "动词短语与不可数名词 progress 搭配",
+      "reviewed": true
+    }
+  ]
+}
