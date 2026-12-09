@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "2026.12.09.1",
+  "updatedAt": "2026-12-09T21:54:40+08:00",
+  "minAppVersion": "3.2",
+  "notes": "初三及新疆中考英语远程增量测试题库（已审核）",
+  "modules": {
+    "vocab": {
+      "version": "2026.12.09.1",
+      "url": "modules/vocab.json",
+      "count": 3,
+      "sha256": "6a97fdac370916cd44635a47770ce2c952db1af8c47de50bd8d23654051ced10"
+    },
+    "collocations": {
+      "version": "2026.12.09.1",
+      "url": "modules/collocations.json",
+      "count": 2,
+      "sha256": "b9ab0ccfe774880beed3811fc93566adc39c8df37c8ea15b622d72273ae909a4"
+    },
+    "readings": {
+      "version": "2026.12.09.1",
+      "url": "modules/readings.json",
+      "count": 1,
+      "sha256": "625fb522bc6bfa73f8ffdd13c4baff7996d3d418bc8d081c5943015fdd7f90cf"
+    },
+    "fills": {
+      "version": "2026.12.09.1",
+      "url": "modules/fills.json",
+      "count": 1,
+      "sha256": "1fb0c8dff5001ae84ad28d2d7610e4c5925b7ed6fd359b09878ad30f3a1d5eaf"
+    },
+    "grammar1": {
+      "version": "2026.12.09.1",
+      "url": "modules/grammar1.json",
+      "count": 1,
+      "sha256": "fadd60bdd0d7b09e476e18e078bba9aad796197c2fb35fd630e2f83baef273da"
+    },
+    "grammar2": {
+      "version": "2026.12.09.1",
+      "url": "modules/grammar2.json",
+      "count": 1,
+      "sha256": "11d0579b03008692248ef30c2077b11805c949b54e73d15c0f58398365d39b07"
+    },
+    "daily_grammar": {
+      "version": "2026.12.09.1",
+      "url": "modules/daily_grammar.json",
+      "count": 1,
+      "sha256": "95b0530f552be06a658c55860ebf328e8178046ee03164175df722f15db02518"
+    }
+  }
+}
