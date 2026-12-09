@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "3.2",
+  "module": "vocab",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "items": [
+    {
+      "id": "WD-R-001",
+      "type": "vocab",
+      "word": "responsible",
+      "pos": "adj.",
+      "meaning": "负责任的；有责任的",
+      "example": "Every student should be responsible for keeping the classroom clean.",
+      "exampleZh": "每位学生都应该对保持教室整洁负责。",
+      "difficulty": "中考",
+      "knowledgePoint": "形容词词义与固定搭配 be responsible for",
+      "reviewed": true
+    },
+    {
+      "id": "WD-R-002",
+      "type": "vocab",
+      "word": "patient",
+      "pos": "adj./n.",
+      "meaning": "有耐心的；病人",
+      "example": "Our English teacher is always patient with beginners.",
+      "exampleZh": "我们的英语老师对初学者总是很有耐心。",
+      "difficulty": "中考",
+      "knowledgePoint": "一词多义（形容词/名词）",
+      "reviewed": true
+    },
+    {
+      "id": "WD-R-003",
+      "type": "vocab",
+      "word": "address",
+      "pos": "n./v.",
+      "meaning": "地址；处理，解决",
+      "example": "The school held a meeting to address the safety problem.",
+      "exampleZh": "学校召开会议以解决安全问题。",
+      "difficulty": "拔高",
+      "knowledgePoint": "熟词生义（动词：处理/解决）",
+      "reviewed": true
+    }
+  ]
+}
