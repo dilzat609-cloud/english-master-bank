@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "vocab",
-  "version": "2026.12.09.1",
-  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "version": "2026.12.10.1",
+  "updatedAt": "2026-12-10T06:00:00+08:00",
   "items": [
     {
       "id": "WD-R-001",
@@ -20,13 +20,13 @@
     {
       "id": "WD-R-002",
       "type": "vocab",
-      "word": "patient",
-      "pos": "adj./n.",
-      "meaning": "有耐心的；病人",
-      "example": "Our English teacher is always patient with beginners.",
-      "exampleZh": "我们的英语老师对初学者总是很有耐心。",
+      "word": "confident",
+      "pos": "adj.",
+      "meaning": "自信的；有信心的",
+      "example": "She feels more confident about speaking English in public.",
+      "exampleZh": "她对在公共场合说英语感到更加自信了。",
       "difficulty": "中考",
-      "knowledgePoint": "一词多义（形容词/名词）",
+      "knowledgePoint": "形容词词义与固定搭配 be confident about/in",
       "reviewed": true
     },
     {
