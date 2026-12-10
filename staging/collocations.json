@@ -1,1 +1,24 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "CL-R-061",
+      "type": "collocation",
+      "phrase": "make to",
+      "meaning": "前往",
+      "example": "Please remember to make to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-062",
+      "type": "collocation",
+      "phrase": "make and",
+      "meaning": "制作和",
+      "example": "Please remember to make and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    }
+  ]
+}

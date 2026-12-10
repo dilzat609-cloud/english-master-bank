@@ -1,1 +1,27 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "RD-R-026",
+      "type": "reading",
+      "title": "【待编写标题】",
+      "passage": "【待编写不少于40词的初三/新疆中考难度英文短文】",
+      "zh": "【待编写全文中文译文】",
+      "difficulty": "中考",
+      "knowledgePoint": "阅读理解（待审核）",
+      "qs": [
+        {
+          "q": "【题干】",
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "why": "【解析】"
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}

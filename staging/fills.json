@@ -1,1 +1,28 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "FL-R-026",
+      "type": "fill",
+      "title": "【待编写选词填空标题】",
+      "parts": [
+        "【第一段 ",
+        " 结尾。】"
+      ],
+      "answers": [
+        "example"
+      ],
+      "bank": [
+        "example",
+        "option2",
+        "option3"
+      ],
+      "why": [
+        "【第1空解析】"
+      ],
+      "difficulty": "中考",
+      "knowledgePoint": "选词填空（待审核）",
+      "zh": "【待编写全文中文译文】",
+      "reviewed": false
+    }
+  ]
+}

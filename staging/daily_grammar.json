@@ -1,1 +1,25 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "DG-R-046",
+      "type": "daily_grammar",
+      "topic": "【语法专题】",
+      "rule": "【核心规则】",
+      "example": "【例句】",
+      "exampleZh": "【例句译文】",
+      "tip": "【中考易错点】",
+      "question": "【单选题目】",
+      "difficulty": "中考",
+      "knowledgePoint": "每日语法（待审核）",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "why": "【解析】",
+      "reviewed": false
+    }
+  ]
+}

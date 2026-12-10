@@ -1,1 +1,29 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "G1-R-026",
+      "type": "grammar1",
+      "title": "【待编写语法填空标题】",
+      "parts": [
+        "【句首 ",
+        " 句尾。】"
+      ],
+      "blanks": [
+        [
+          "提示词",
+          [
+            "optA",
+            "optB",
+            "optC"
+          ],
+          0,
+          "【语法解析】"
+        ]
+      ],
+      "difficulty": "中考",
+      "knowledgePoint": "选词填空（待审核）",
+      "zh": "【待编写全文中文译文】",
+      "reviewed": false
+    }
+  ]
+}

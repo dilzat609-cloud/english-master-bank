@@ -1,1 +1,40 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "WD-R-101",
+      "type": "vocab",
+      "word": "miseducated",
+      "pos": "v.",
+      "meaning": "受过错误教育的",
+      "example": "Students can use the word 'miseducated' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“miseducated”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-102",
+      "type": "vocab",
+      "word": "trainee",
+      "pos": "n.",
+      "meaning": "见习",
+      "example": "Students can use the word 'trainee' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“trainee”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-103",
+      "type": "vocab",
+      "word": "trabeation",
+      "pos": "n.",
+      "meaning": "梁柱式结构",
+      "example": "Students can use the word 'trabeation' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“梁柱结构”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
+    }
+  ]
+}
