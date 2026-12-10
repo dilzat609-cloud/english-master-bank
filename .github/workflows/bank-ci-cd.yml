@@ -1,0 +1,114 @@
+name: Validate, Auto-Update & Deploy Dual-Source Release
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    # 每日 UTC 21:00 = 北京时间次日 05:00（早于客户端 06:00 自动检查）
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+    inputs:
+      approve_ids:
+        description: '可选：直接批准合并的暂存区条目（格式：vocab:WD-R-101,collocations:CL-R-061）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# 与 rollback-pages.yml 共享同一并发组，彻底防止发布与回退并发冲突
+concurrency:
+  group: pages-bank-deploy
+  cancel-in-progress: false
+
+jobs:
+  auto-update-and-validate:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Optional mobile one-click staging approval (validated before approval)
+        if: github.event_name == 'workflow_dispatch' && inputs.approve_ids != ''
+        env:
+          APPROVE_IDS: ${{ inputs.approve_ids }}
+        run: |
+          python3 - << 'EOF'
+          import os, re, subprocess
+          raw = os.environ.get('APPROVE_IDS', '').strip()
+          for token in [x.strip() for x in raw.split(',') if x.strip()]:
+              if not re.fullmatch(r'[a-z0-9_]+:[A-Za-z0-9_-]+', token):
+                  raise SystemExit(f"Invalid approve_ids token: {token!r}")
+              mod, iid = token.split(':', 1)
+              subprocess.run(['python3', 'scripts/review_staging.py', '--approve', mod, iid], check=True)
+          EOF
+
+      - name: Fetch 7-module candidates & run atomic merge (pre-validated)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          python3 scripts/auto_update_bank.py --fetch-candidates --limit 3
+
+      - name: Strict validation & zero-bypass duplicate check BEFORE rebase
+        run: |
+          python3 validate_bank.py --check-only
+
+      - name: Rebase, re-validate AFTER rebase, and push to main
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+        run: |
+          if [ -n "$(git status --porcelain manifest.json modules staging)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add manifest.json modules staging
+            git commit -m "chore(bank): validated 7-module auto-update & candidate staging"
+            git pull --rebase origin main
+            python3 validate_bank.py --check-only
+            git push origin HEAD:main
+          fi
+
+      - name: Final validation gate & publish snapshot to published branch (for jsDelivr @published)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          python3 validate_bank.py --check-only
+          git push -f origin HEAD:refs/heads/published
+
+      - name: Write 7-module staging review summary
+        if: always()
+        run: |
+          python3 scripts/review_staging.py --list >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Stage clean Pages artifact (only validated runtime files)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p _site/modules
+          cp manifest.json _site/manifest.json
+          cp modules/*.json _site/modules/
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+  deploy-pages:
+    needs: auto-update-and-validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages (only after validation passes)
+        id: deployment
+        uses: actions/deploy-pages@v4

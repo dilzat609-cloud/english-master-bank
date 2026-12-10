@@ -1,0 +1,128 @@
+name: Rollback Question Bank (Safe Ref, Concurrency Lock & Monotonic Version)
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit_sha:
+        description: '要回退到的历史正常 Commit 或引用（仅允许字母/数字/._/~^-，例如 HEAD~1）'
+        required: true
+        default: 'HEAD~1'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# 与 bank-ci-cd.yml 共享同一并发组，防止并发发布或覆盖冲突
+concurrency:
+  group: pages-bank-deploy
+  cancel-in-progress: false
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate target ref safely & restore modules with strict monotonic version
+        env:
+          TARGET_REF: ${{ inputs.commit_sha }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, subprocess
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          raw_ref = os.environ.get('TARGET_REF', '').strip()
+          if not raw_ref or raw_ref.startswith('-') or not re.fullmatch(r'[A-Za-z0-9_./~^-]{1,80}', raw_ref):
+              raise SystemExit(f"Unsafe or invalid commit_sha parameter: {raw_ref!r}")
+
+          resolved_sha = subprocess.check_output(
+              ['git', 'rev-parse', '--verify', f'{raw_ref}^{{commit}}'],
+              text=True
+          ).strip()
+          print(f"Verified target commit SHA: {resolved_sha}")
+
+          cur_manifest = json.loads(Path('manifest.json').read_text(encoding='utf-8'))
+          cur_ver = cur_manifest['bankVersion']
+
+          def parse_ver(v):
+              pts = [int(x) for x in str(v or '').split('.') if x.isdigit()]
+              while len(pts) < 4:
+                  pts.append(0)
+              return tuple(pts[:4])
+
+          def next_monotonic(versions, today_tag):
+              today_t = parse_ver(today_tag + '.0')[:3]
+              max_t = max([parse_ver(v) for v in versions if v], default=(0, 0, 0, 0))
+              if today_t > max_t[:3]:
+                  return f"{today_tag}.1"
+              return f"{max_t[0]:04d}.{max_t[1]:02d}.{max_t[2]:02d}.{max_t[3] + 1}"
+
+          all_vers = [cur_ver]
+          for p in sorted(Path('modules').glob('*.json')):
+              d = json.loads(p.read_text(encoding='utf-8'))
+              all_vers.append(d.get('version', ''))
+
+          subprocess.run(['git', 'checkout', resolved_sha, '--', 'modules/'], check=True)
+
+          bj_tz = timezone(timedelta(hours=8))
+          now_iso = datetime.now(bj_tz).strftime('%Y-%m-%dT%H:%M:%S+08:00')
+          today_tag = datetime.now(bj_tz).strftime('%Y.%m.%d')
+          new_ver = next_monotonic(all_vers, today_tag)
+
+          for p in sorted(Path('modules').glob('*.json')):
+              d = json.loads(p.read_text(encoding='utf-8'))
+              d['version'] = new_ver
+              d['updatedAt'] = now_iso
+              p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+          subprocess.run(['python3', 'validate_bank.py'], check=True)
+          m = json.loads(Path('manifest.json').read_text(encoding='utf-8'))
+          assert parse_ver(m['bankVersion']) > parse_ver(cur_ver), f"Non-monotonic version: {m['bankVersion']} <= {cur_ver}"
+          m['rollbackFrom'] = cur_ver
+          m['rollbackTargetSha'] = resolved_sha
+          Path('manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          subprocess.run(['python3', 'validate_bank.py', '--check-only'], check=True)
+          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as ef:
+              ef.write(f"VERIFIED_SHA={resolved_sha}\n")
+              ef.write(f"NEW_BANK_VER={m['bankVersion']}\n")
+          EOF
+
+      - name: Commit, rebase, re-validate AFTER rebase, and sync main & published
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json modules
+          git commit -m "revert(bank): rollback to ${VERIFIED_SHA} as ${NEW_BANK_VER} [skip ci]"
+          git pull --rebase origin main
+          python3 validate_bank.py --check-only
+          git push origin HEAD:main
+          git push -f origin HEAD:refs/heads/published
+
+      - name: Prepare Pages artifact (validated post-rebase)
+        run: |
+          python3 validate_bank.py --check-only
+          mkdir -p _site/modules
+          cp manifest.json _site/manifest.json
+          cp modules/*.json _site/modules/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy rolled-back artifact to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
