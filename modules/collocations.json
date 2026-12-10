@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "collocations",
-  "version": "2026.12.10.1",
-  "updatedAt": "2026-12-10T06:00:00+08:00",
+  "version": "2026.12.11.1",
+  "updatedAt": "2026-12-11T06:00:00+08:00",
   "items": [
     {
       "id": "CL-R-001",
@@ -23,6 +23,586 @@
       "example": "If you keep reading every day, you will make progress in English.",
       "difficulty": "基础",
       "knowledgePoint": "动词短语与不可数名词 progress 搭配",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-003",
+      "type": "collocation",
+      "phrase": "depend on",
+      "meaning": "依靠；取决于",
+      "example": "Whether we can go hiking tomorrow depends on the weather.",
+      "difficulty": "中考",
+      "knowledgePoint": "动词与介词 on 搭配及主语从句语境",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-004",
+      "type": "collocation",
+      "phrase": "play a role in",
+      "meaning": "在……中发挥作用",
+      "example": "Trees play an important role in keeping the air clean.",
+      "difficulty": "中考",
+      "knowledgePoint": "高频写作句型（环保与社会话题）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-005",
+      "type": "collocation",
+      "phrase": "turn out",
+      "meaning": "结果是；证明是",
+      "example": "The rainy morning turned out to be a sunny afternoon.",
+      "difficulty": "拔高",
+      "knowledgePoint": "turn 短语辨析（turn out to be）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-006",
+      "type": "collocation",
+      "phrase": "deal with",
+      "meaning": "处理；应对",
+      "example": "Learning how to deal with stress is important for Grade 9 students.",
+      "difficulty": "中考",
+      "knowledgePoint": "与 how 搭配的固定短语（区别于 do with）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-007",
+      "type": "collocation",
+      "phrase": "come up with",
+      "meaning": "想出；提出（主意/办法）",
+      "example": "Our group came up with a practical plan to save paper at school.",
+      "difficulty": "中考",
+      "knowledgePoint": "高频动词短语（相当于 think of）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-008",
+      "type": "collocation",
+      "phrase": "pay off",
+      "meaning": "取得成功；得到回报",
+      "example": "All your hard work before the exam will pay off in the end.",
+      "difficulty": "拔高",
+      "knowledgePoint": "中考高频励志类完形短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-009",
+      "type": "collocation",
+      "phrase": "carry out",
+      "meaning": "执行；开展；实施",
+      "example": "The eco-club will carry out a survey on water saving this Friday.",
+      "difficulty": "中考",
+      "knowledgePoint": "动词短语与调查研究语境",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-010",
+      "type": "collocation",
+      "phrase": "set up",
+      "meaning": "建立；设立",
+      "example": "Our school set up an English corner to help students practise speaking.",
+      "difficulty": "基础",
+      "knowledgePoint": "set 短语辨析（建立/创办）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-011",
+      "type": "collocation",
+      "phrase": "give away",
+      "meaning": "赠送；分发",
+      "example": "The library decided to give away old magazines to local readers.",
+      "difficulty": "基础",
+      "knowledgePoint": "give 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-012",
+      "type": "collocation",
+      "phrase": "hand in",
+      "meaning": "上交；提交",
+      "example": "Please hand in your English composition before Friday afternoon.",
+      "difficulty": "基础",
+      "knowledgePoint": "hand 短语辨析（区别于 hand out）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-013",
+      "type": "collocation",
+      "phrase": "in general",
+      "meaning": "总的来说；通常",
+      "example": "In general, reading aloud every morning helps improve pronunciation.",
+      "difficulty": "中考",
+      "knowledgePoint": "介词短语作状语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-014",
+      "type": "collocation",
+      "phrase": "keep in mind",
+      "meaning": "牢记；记住",
+      "example": "Keep in mind that safety always comes first during outdoor trips.",
+      "difficulty": "中考",
+      "knowledgePoint": "高频写作/完形固定搭配",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-015",
+      "type": "collocation",
+      "phrase": "turn down",
+      "meaning": "调低；拒绝",
+      "example": "Could you turn down the radio a little? I am doing homework.",
+      "difficulty": "中考",
+      "knowledgePoint": "turn 短语辨析（音量调小/拒绝邀请）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-016",
+      "type": "collocation",
+      "phrase": "figure out",
+      "meaning": "弄清楚；想出",
+      "example": "Read the context carefully to figure out the meaning of the new word.",
+      "difficulty": "中考",
+      "knowledgePoint": "高频阅读理解短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-017",
+      "type": "collocation",
+      "phrase": "be filled with",
+      "meaning": "装满；充满",
+      "example": "The reading room was filled with warm sunlight in the afternoon.",
+      "difficulty": "基础",
+      "knowledgePoint": "被动结构固定搭配（相当于 be full of）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-018",
+      "type": "collocation",
+      "phrase": "belong to",
+      "meaning": "属于",
+      "example": "Success belongs to those who never stop working hard.",
+      "difficulty": "中考",
+      "knowledgePoint": "不用于被动语态的动词短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-019",
+      "type": "collocation",
+      "phrase": "break down",
+      "meaning": "出故障；分解",
+      "example": "Our school bus broke down halfway, so we walked to the museum.",
+      "difficulty": "中考",
+      "knowledgePoint": "break 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-020",
+      "type": "collocation",
+      "phrase": "call on",
+      "meaning": "号召；拜访",
+      "example": "The poster calls on students to save water every day.",
+      "difficulty": "中考",
+      "knowledgePoint": "call 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-021",
+      "type": "collocation",
+      "phrase": "care for",
+      "meaning": "照顾；喜欢",
+      "example": "Volunteers helped care for the small trees planted last spring.",
+      "difficulty": "基础",
+      "knowledgePoint": "care 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-022",
+      "type": "collocation",
+      "phrase": "cheer up",
+      "meaning": "振作起来",
+      "example": "Let's make a card to cheer up our sick classmate.",
+      "difficulty": "基础",
+      "knowledgePoint": "动词+副词结构（代词放中间）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-023",
+      "type": "collocation",
+      "phrase": "clean up",
+      "meaning": "打扫干净",
+      "example": "Students worked together to clean up the park after the picnic.",
+      "difficulty": "基础",
+      "knowledgePoint": "动词+副词短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-024",
+      "type": "collocation",
+      "phrase": "compare with",
+      "meaning": "与……相比",
+      "example": "Compared with last term, her writing has improved a lot.",
+      "difficulty": "中考",
+      "knowledgePoint": "非谓语/介词短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-025",
+      "type": "collocation",
+      "phrase": "cut down",
+      "meaning": "砍倒；削减",
+      "example": "We should cut down the use of disposable chopsticks.",
+      "difficulty": "中考",
+      "knowledgePoint": "cut 短语辨析（环保主题）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-026",
+      "type": "collocation",
+      "phrase": "die out",
+      "meaning": "灭绝；消失",
+      "example": "If we protect wild habitats, fewer animals will die out.",
+      "difficulty": "中考",
+      "knowledgePoint": "die 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-027",
+      "type": "collocation",
+      "phrase": "end up",
+      "meaning": "最终成为；以……结束",
+      "example": "Without a clear plan, you may end up wasting the whole afternoon.",
+      "difficulty": "拔高",
+      "knowledgePoint": "固定搭配 end up doing sth.",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-028",
+      "type": "collocation",
+      "phrase": "fall behind",
+      "meaning": "落后",
+      "example": "If you miss too many classes, you will fall behind others.",
+      "difficulty": "中考",
+      "knowledgePoint": "fall 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-029",
+      "type": "collocation",
+      "phrase": "find out",
+      "meaning": "查明；弄清",
+      "example": "Read the notice carefully to find out when the match begins.",
+      "difficulty": "基础",
+      "knowledgePoint": "find vs find out",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-030",
+      "type": "collocation",
+      "phrase": "get over",
+      "meaning": "克服；恢复",
+      "example": "With her teacher's help, she got over her fear of speaking.",
+      "difficulty": "拔高",
+      "knowledgePoint": "get 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-031",
+      "type": "collocation",
+      "phrase": "carry on",
+      "meaning": "继续；坚持",
+      "example": "Even when it rained lightly, the volunteers carried on cleaning the park.",
+      "difficulty": "中考",
+      "knowledgePoint": "carry 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-032",
+      "type": "collocation",
+      "phrase": "go over",
+      "meaning": "复习；仔细检查",
+      "example": "Go over your answers twice before handing in the test paper.",
+      "difficulty": "中考",
+      "knowledgePoint": "go 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-033",
+      "type": "collocation",
+      "phrase": "grow up",
+      "meaning": "长大；成长",
+      "example": "He wants to be an environmental engineer when he grows up.",
+      "difficulty": "基础",
+      "knowledgePoint": "时间状语从句高频搭配",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-034",
+      "type": "collocation",
+      "phrase": "hear from",
+      "meaning": "收到……的来信",
+      "example": "I haven't heard from my pen pal in Beijing for two months.",
+      "difficulty": "中考",
+      "knowledgePoint": "现在完成时高频短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-035",
+      "type": "collocation",
+      "phrase": "in danger",
+      "meaning": "处于危险中",
+      "example": "Many wild birds are in danger because of habitat loss.",
+      "difficulty": "中考",
+      "knowledgePoint": "介词短语表状态",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-036",
+      "type": "collocation",
+      "phrase": "in person",
+      "meaning": "亲自",
+      "example": "The headmaster praised the volunteer team in person.",
+      "difficulty": "拔高",
+      "knowledgePoint": "高频阅读/完形短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-037",
+      "type": "collocation",
+      "phrase": "come across",
+      "meaning": "偶遇；无意中发现",
+      "example": "I came across an old family photo while tidying the drawer.",
+      "difficulty": "中考",
+      "knowledgePoint": "come 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-038",
+      "type": "collocation",
+      "phrase": "lead to",
+      "meaning": "导致；通向",
+      "example": "Careless driving can easily lead to traffic accidents.",
+      "difficulty": "中考",
+      "knowledgePoint": "to 为介词的动词短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-039",
+      "type": "collocation",
+      "phrase": "point out",
+      "meaning": "指出；指明",
+      "example": "The teacher pointed out two spelling mistakes in my essay.",
+      "difficulty": "中考",
+      "knowledgePoint": "point 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-040",
+      "type": "collocation",
+      "phrase": "work out",
+      "meaning": "解决；算出；锻炼",
+      "example": "With patience and teamwork, we finally worked out the math problem.",
+      "difficulty": "中考",
+      "knowledgePoint": "一词多义高频短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-041",
+      "type": "collocation",
+      "phrase": "add up",
+      "meaning": "加起来；合计",
+      "example": "Add up all the scores from the five quizzes to get your total.",
+      "difficulty": "基础",
+      "knowledgePoint": "add 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-042",
+      "type": "collocation",
+      "phrase": "break out",
+      "meaning": "爆发；突然发生",
+      "example": "A warm applause broke out when the speech ended.",
+      "difficulty": "中考",
+      "knowledgePoint": "无被动语态的短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-043",
+      "type": "collocation",
+      "phrase": "bring up",
+      "meaning": "抚养；提出",
+      "example": "She brought up a clever idea during the class meeting.",
+      "difficulty": "中考",
+      "knowledgePoint": "bring 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-044",
+      "type": "collocation",
+      "phrase": "call off",
+      "meaning": "取消",
+      "example": "The outdoor match was called off because of heavy snow.",
+      "difficulty": "拔高",
+      "knowledgePoint": "call 短语辨析（相当于 cancel）",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-045",
+      "type": "collocation",
+      "phrase": "catch up with",
+      "meaning": "赶上；追上",
+      "example": "Work steadily and you will soon catch up with the top students.",
+      "difficulty": "中考",
+      "knowledgePoint": "三词动词短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-046",
+      "type": "collocation",
+      "phrase": "check out",
+      "meaning": "核实；借阅（图书）",
+      "example": "You can check out up to four books from the school library at once.",
+      "difficulty": "基础",
+      "knowledgePoint": "check 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-047",
+      "type": "collocation",
+      "phrase": "clear up",
+      "meaning": "放晴；清理",
+      "example": "The sky cleared up soon after the short afternoon shower.",
+      "difficulty": "中考",
+      "knowledgePoint": "天气话题短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-048",
+      "type": "collocation",
+      "phrase": "cut off",
+      "meaning": "切断；中断",
+      "example": "The heavy storm cut off electricity in the mountain village for an hour.",
+      "difficulty": "中考",
+      "knowledgePoint": "cut 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-049",
+      "type": "collocation",
+      "phrase": "drop by",
+      "meaning": "顺便拜访",
+      "example": "Feel free to drop by the reading corner during lunch break.",
+      "difficulty": "基础",
+      "knowledgePoint": "日常交际短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-050",
+      "type": "collocation",
+      "phrase": "fill in",
+      "meaning": "填写",
+      "example": "Please fill in your name and class at the top of the sheet.",
+      "difficulty": "基础",
+      "knowledgePoint": "fill 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-051",
+      "type": "collocation",
+      "phrase": "get rid of",
+      "meaning": "摆脱；除去",
+      "example": "We should get rid of the bad habit of leaving homework until midnight.",
+      "difficulty": "拔高",
+      "knowledgePoint": "高频完形/写作短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-052",
+      "type": "collocation",
+      "phrase": "go through",
+      "meaning": "经历；仔细检查",
+      "example": "Go through your notes carefully before the final exam.",
+      "difficulty": "中考",
+      "knowledgePoint": "go 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-053",
+      "type": "collocation",
+      "phrase": "hang out",
+      "meaning": "闲逛；待在一起",
+      "example": "Students often hang out at the school bookshop after class.",
+      "difficulty": "基础",
+      "knowledgePoint": "日常休闲短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-054",
+      "type": "collocation",
+      "phrase": "hold on",
+      "meaning": "等一等；坚持",
+      "example": "Hold on for a minute; I will fetch the map for you.",
+      "difficulty": "基础",
+      "knowledgePoint": "电话用语/坚持",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-055",
+      "type": "collocation",
+      "phrase": "keep on",
+      "meaning": "继续（做某事）",
+      "example": "If you keep on practising, your pronunciation will get better.",
+      "difficulty": "基础",
+      "knowledgePoint": "keep on doing sth.",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-056",
+      "type": "collocation",
+      "phrase": "leave out",
+      "meaning": "遗漏；省去",
+      "example": "Be careful not to leave out any important detail in your report.",
+      "difficulty": "中考",
+      "knowledgePoint": "leave 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-057",
+      "type": "collocation",
+      "phrase": "look into",
+      "meaning": "调查；研究",
+      "example": "The science group will look into how rainwater can be reused.",
+      "difficulty": "拔高",
+      "knowledgePoint": "look 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-058",
+      "type": "collocation",
+      "phrase": "make up",
+      "meaning": "编造；组成；弥补",
+      "example": "Eighteen boys and twenty girls make up our Grade 9 class.",
+      "difficulty": "中考",
+      "knowledgePoint": "一词多义高频短语",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-059",
+      "type": "collocation",
+      "phrase": "pass by",
+      "meaning": "经过；路过",
+      "example": "I pass by the city library every morning on my way to school.",
+      "difficulty": "基础",
+      "knowledgePoint": "pass 短语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "CL-R-060",
+      "type": "collocation",
+      "phrase": "pick up",
+      "meaning": "捡起；学会；接人",
+      "example": "She picked up some useful expressions while watching English plays.",
+      "difficulty": "中考",
+      "knowledgePoint": "一词多义高频短语",
       "reviewed": true
     }
   ]

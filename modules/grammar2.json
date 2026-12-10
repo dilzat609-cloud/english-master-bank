@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "grammar2",
-  "version": "2026.12.09.1",
-  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "version": "2026.12.11.1",
+  "updatedAt": "2026-12-11T06:00:00+08:00",
   "items": [
     {
       "id": "G2-R-001",
@@ -66,6 +66,1314 @@
         ]
       ],
       "zh": "昨天放学时突然下起了雨。林涛带了伞，但他的同学魏明没有带。林涛笑着邀请魏明和他一起撑伞走到公交站。两个男孩都安全回到家，并互相道谢。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-002",
+      "type": "grammar2",
+      "title": "A Paper-Cutting Lesson",
+      "topic": "文化交流",
+      "difficulty": "中考",
+      "knowledgePoint": "被动语态、介词与最高级",
+      "parts": [
+        "Last week, an exchange student visited our art club to learn Chinese paper-cutting. Paper-cutting ",
+        " usually made with red paper and scissors. Our teacher showed him one of the ",
+        " patterns in our town. He listened carefully ",
+        " tried his best to cut a paper flower. Before leaving, he said it was ",
+        " unforgettable experience."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          0,
+          "介绍客观传统工艺，主语 Paper-cutting 为单数不可数概念，用一般现在时被动语态 is。"
+        ],
+        [
+          "形容词",
+          [
+            "popular",
+            "more popular",
+            "most popular",
+            "the most popular"
+          ],
+          2,
+          "one of the + 最高级 + 复数名词，空前已有 the，故填 most popular。"
+        ],
+        [
+          "连词",
+          [
+            "and",
+            "or",
+            "but",
+            "so"
+          ],
+          0,
+          "listened carefully 与 tried his best 为并列动作，用 and。"
+        ],
+        [
+          "冠词",
+          [
+            "a",
+            "an",
+            "the",
+            "/"
+          ],
+          1,
+          "unforgettable 以元音音素开头，表示“一次难忘的经历”用 an。"
+        ]
+      ],
+      "zh": "上周，一位交换生来到我们美术社学习中国剪纸。剪纸通常用红纸和剪刀制作。老师向他展示了我们镇上最受欢迎的图案之一。他认真听讲并尽最大努力剪出了一朵纸花。离开前，他说这是一次难忘的经历。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-003",
+      "type": "grammar2",
+      "title": "Smart Bin in Our School",
+      "topic": "科技与生活",
+      "difficulty": "中考",
+      "knowledgePoint": "宾语从句语序、非谓语与情态动词",
+      "parts": [
+        "Our school recently placed two smart recycling bins near the playground. Many students wondered ",
+        " the bins could tell plastic from paper. A sign explains that a sensor checks each bottle ",
+        " we drop it in. The bins remind us ",
+        " waste properly. Technology ",
+        " make green habits easier for everyone."
+      ],
+      "blanks": [
+        [
+          "连词",
+          [
+            "how",
+            "what",
+            "who",
+            "whose"
+          ],
+          0,
+          "wonder how... 表示“想知道这些垃圾桶是如何区分塑料和纸张的”。"
+        ],
+        [
+          "连词",
+          [
+            "when",
+            "unless",
+            "though",
+            "until"
+          ],
+          0,
+          "表示“当我们把瓶子放进去时”，用时间状语从句引导词 when。"
+        ],
+        [
+          "动词",
+          [
+            "sort",
+            "sorting",
+            "to sort",
+            "sorted"
+          ],
+          2,
+          "remind sb. to do sth. 为固定搭配，表示“提醒某人做某事”。"
+        ],
+        [
+          "情态动词",
+          [
+            "can",
+            "mustn't",
+            "needn't",
+            "shouldn't"
+          ],
+          0,
+          "表示“科技能够让环保习惯变得更容易”，用 can。"
+        ]
+      ],
+      "zh": "我们学校最近在操场旁放置了两个智能回收箱。许多学生好奇这些回收箱如何区分塑料和纸张。标牌说明，当我们把瓶子放进去时，传感器会进行检测。回收箱提醒我们正确分类垃圾。科技能让每个人的环保习惯变得更加容易。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-004",
+      "type": "grammar2",
+      "title": "Protecting the Oasis",
+      "topic": "自然与环保",
+      "difficulty": "拔高",
+      "knowledgePoint": "现在完成时、条件句与代词",
+      "parts": [
+        "Over the past ten years, local volunteers ",
+        " thousands of trees along the edge of the desert. If everyone ",
+        " water in daily life, the oasis will stay green longer. Neither the students ",
+        " the teachers mind working under the sun. They believe small actions can make a big difference to ",
+        " home."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "plant",
+            "planted",
+            "have planted",
+            "will plant"
+          ],
+          2,
+          "Over the past ten years 是现在完成时的标志，主语为复数，用 have planted。"
+        ],
+        [
+          "动词",
+          [
+            "save",
+            "saves",
+            "saved",
+            "will save"
+          ],
+          1,
+          "If 引导的条件状语从句遵循“主将从现”，主语 everyone 为单数，用 saves。"
+        ],
+        [
+          "连词",
+          [
+            "or",
+            "and",
+            "nor",
+            "but"
+          ],
+          2,
+          "neither... nor... 为固定搭配，表示“既不……也不……”。"
+        ],
+        [
+          "代词",
+          [
+            "our",
+            "us",
+            "ours",
+            "we"
+          ],
+          0,
+          "名词 home 前需用形容词性物主代词 our。"
+        ]
+      ],
+      "zh": "在过去的十年里，当地志愿者在沙漠边缘种下了数千棵树。如果每个人在日常生活中都节约用水，绿洲就会保持更久的生机。学生和老师都不介意在阳光下劳动。他们相信微小的行动能为我们的家园带来巨大改变。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-005",
+      "type": "grammar2",
+      "title": "Never Giving Up on Running",
+      "topic": "成长与坚持",
+      "difficulty": "基础",
+      "knowledgePoint": "副词、连词与时态呼应",
+      "parts": [
+        "At the beginning of Grade 9, Zhang Wei could ",
+        " finish the 1,000-metre run. Instead of feeling sad, he practised jogging ",
+        " twenty minutes after school every day. Two months later, he ran much ",
+        " than before. When the sports meeting arrived, he finished the race ",
+        " a bright smile."
+      ],
+      "blanks": [
+        [
+          "副词",
+          [
+            "hard",
+            "hardly",
+            "nearly",
+            "always"
+          ],
+          1,
+          "根据后文坚持训练可知起初“几乎不能”跑完，用否定副词 hardly。"
+        ],
+        [
+          "介词",
+          [
+            "for",
+            "in",
+            "at",
+            "on"
+          ],
+          0,
+          "for + 一段时间（twenty minutes）表示动作持续时长。"
+        ],
+        [
+          "副词",
+          [
+            "fast",
+            "faster",
+            "fastest",
+            "the fastest"
+          ],
+          1,
+          "than before 提示副词比较级，修饰 ran 用 faster。"
+        ],
+        [
+          "介词",
+          [
+            "with",
+            "by",
+            "from",
+            "of"
+          ],
+          0,
+          "with a bright smile 表示伴随状态，“带着灿烂的笑容”。"
+        ]
+      ],
+      "zh": "九年级初，张伟几乎跑不完一千米。他没有沮丧，而是每天放学后练习慢跑二十分钟。两个月后，他跑得比以前快多了。运动会到来时，他带着灿烂的笑容完成了比赛。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-006",
+      "type": "grammar2",
+      "title": "The Morning Duty Team",
+      "topic": "校园生活",
+      "difficulty": "基础",
+      "knowledgePoint": "主谓一致、连词与非谓语",
+      "parts": [
+        "Every morning, four students in our class arrive early to clean the blackboard and open the windows. Neither the dust ",
+        " the cold wind stops them from doing their job well. After the room ",
+        " tidy, they water the green plants by the window. Helping the class makes everyone ",
+        " proud."
+      ],
+      "blanks": [
+        [
+          "连词",
+          [
+            "or",
+            "nor",
+            "and",
+            "but"
+          ],
+          1,
+          "neither...nor... 为固定搭配，表示“既不……也不……”。"
+        ],
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          0,
+          "主语 the room 为单数，一般现在时用 is。"
+        ],
+        [
+          "动词",
+          [
+            "feel",
+            "feeling",
+            "to feel",
+            "felt"
+          ],
+          0,
+          "make sb. do sth. 后接省略 to 的动词原形 feel。"
+        ]
+      ],
+      "zh": "每天早晨，我们班的四名同学都会早早到校擦黑板、开窗户。无论是灰尘还是寒风都无法阻挡他们认真完成值日。教室整洁后，他们会给窗边的绿植浇水。帮助班级让每个人都感到自豪。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-007",
+      "type": "grammar2",
+      "title": "A Peer Study Partner",
+      "topic": "校园生活",
+      "difficulty": "中考",
+      "knowledgePoint": "宾语从句、比较级与介词",
+      "parts": [
+        "Before the mid-term exam, Zhao Lei and I became study partners. We asked each other ",
+        " we could improve our English listening. He suggested listening to a short story ",
+        " fifteen minutes every night. With his help, my listening score became ",
+        " higher than last month."
+      ],
+      "blanks": [
+        [
+          "连接副词",
+          [
+            "how",
+            "what",
+            "who",
+            "which"
+          ],
+          0,
+          "从句主谓宾完整，表示“如何提高英语听力”，用 how。"
+        ],
+        [
+          "介词",
+          [
+            "for",
+            "in",
+            "at",
+            "on"
+          ],
+          0,
+          "for + 时间段（fifteen minutes）表示持续时间。"
+        ],
+        [
+          "副词",
+          [
+            "much",
+            "many",
+            "more",
+            "most"
+          ],
+          0,
+          "修饰比较级 higher 表示程度“……得多”，用 much。"
+        ]
+      ],
+      "zh": "期中考试前，赵雷和我成了学习搭档。我们互相询问如何提高英语听力。他建议每晚听十五分钟短故事。在他的帮助下，我的听力成绩比上个月高多了。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-008",
+      "type": "grammar2",
+      "title": "A Taste of Xinjiang Nang",
+      "topic": "文化交流",
+      "difficulty": "中考",
+      "knowledgePoint": "被动语态、定语从句与冠词",
+      "parts": [
+        "Last month, an Australian teacher visited a traditional bakery in Urumqi. He watched how freshly made nang ",
+        " baked on the hot wall of a clay oven. The baker ",
+        " taught him was very friendly. The teacher said it was ",
+        " most delicious bread he had ever tasted."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          0,
+          "介绍传统烤馕工艺，主语 nang 不可数，用一般现在时被动语态 is。"
+        ],
+        [
+          "关系代词",
+          [
+            "who",
+            "which",
+            "whom",
+            "whose"
+          ],
+          0,
+          "先行词 The baker 指人，在定语从句中作主语，用 who。"
+        ],
+        [
+          "冠词",
+          [
+            "a",
+            "an",
+            "the",
+            "/"
+          ],
+          2,
+          "形容词最高级 most delicious 前必须加定冠词 the。"
+        ]
+      ],
+      "zh": "上个月，一位澳大利亚老师参观了乌鲁木齐的一家传统烤馕店。他观看了新鲜的馕是如何贴在土坑热壁上烤熟的。教他的师傅非常热情。这位老师说这是他吃过的最美味的面包。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-009",
+      "type": "grammar2",
+      "title": "Sharing Festival Stories",
+      "topic": "文化交流",
+      "difficulty": "拔高",
+      "knowledgePoint": "现在完成时、代词与非谓语",
+      "parts": [
+        "In our international pen-pal club, students often share photos of traditional festivals. So far, I ",
+        " sent three postcards about the Dragon Boat Festival to my friend in London. She wrote back to ask ",
+        " people make zongzi with bamboo leaves. Both of ",
+        " enjoy learning about different cultures."
+      ],
+      "blanks": [
+        [
+          "助动词",
+          [
+            "have",
+            "has",
+            "had",
+            "will"
+          ],
+          0,
+          "So far 提示现在完成时，主语 I 搭配 have。"
+        ],
+        [
+          "连接副词",
+          [
+            "why",
+            "what",
+            "who",
+            "whose"
+          ],
+          0,
+          "从句结构完整，询问“为什么人们用竹叶包粽子”，用 why。"
+        ],
+        [
+          "代词",
+          [
+            "we",
+            "us",
+            "our",
+            "ours"
+          ],
+          1,
+          "介词 of 后接人称代词宾格 us。"
+        ]
+      ],
+      "zh": "在我们的国际笔友社团里，学生们经常分享传统节日的照片。到目前为止，我已经给伦敦的朋友寄去了三张关于端午节的明信片。她回信询问为什么人们用竹叶包粽子。我们俩都很喜欢了解不同的文化。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-010",
+      "type": "grammar2",
+      "title": "Digital Maps in Daily Travel",
+      "topic": "科技与生活",
+      "difficulty": "中考",
+      "knowledgePoint": "情态动词、连词与比较级",
+      "parts": [
+        "Digital map apps have made travelling in big cities much ",
+        " than before. Even if you visit a new neighbourhood, you ",
+        " easily find the nearest bus stop on your screen. However, a paper map is still helpful ",
+        " your phone battery runs out."
+      ],
+      "blanks": [
+        [
+          "比较级",
+          [
+            "easy",
+            "easier",
+            "easiest",
+            "the easiest"
+          ],
+          1,
+          "than before 提示比较级，much 后用 easier。"
+        ],
+        [
+          "情态动词",
+          [
+            "can",
+            "mustn't",
+            "needn't",
+            "shouldn't"
+          ],
+          0,
+          "表示“能够轻松找到最近的公交站”，用 can。"
+        ],
+        [
+          "连词",
+          [
+            "when",
+            "unless",
+            "until",
+            "though"
+          ],
+          0,
+          "表示“当你的手机没电时”，用时间状语从句引导词 when。"
+        ]
+      ],
+      "zh": "电子地图应用让大城市出行比以前方便多了。即使你去一个新街区，也能在屏幕上轻松找到最近的公交站。不过，当你的手机没电时，纸质地图依然很有用。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-011",
+      "type": "grammar2",
+      "title": "The Audio Dictionary Helper",
+      "topic": "科技与生活",
+      "difficulty": "基础",
+      "knowledgePoint": "非谓语动词、代词与介词",
+      "parts": [
+        "When learning new English words, hearing standard pronunciation is very important. Many students use online tools ",
+        " check how a word sounds. If you practise reading aloud after the audio, you will remember ",
+        " spelling more easily. Technology works best when it helps us ",
+        " active learners."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          0,
+          "不定式符号 to + 动词原形 check 作目的状语。"
+        ],
+        [
+          "代词",
+          [
+            "it",
+            "its",
+            "it's",
+            "itself"
+          ],
+          1,
+          "名词 spelling 前用形容词性物主代词 its。"
+        ],
+        [
+          "动词",
+          [
+            "become",
+            "becoming",
+            "became",
+            "becomes"
+          ],
+          0,
+          "help sb. (to) do sth. 后接动词原形 become。"
+        ]
+      ],
+      "zh": "学习新英语单词时，听标准发音非常重要。许多学生使用在线工具来核对单词的读音。如果你跟着音频大声朗读，就能更轻松地记住它的拼写。当科技帮助我们成为主动学习者时，它发挥的作用最大。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-012",
+      "type": "grammar2",
+      "title": "Saving Water on Campus",
+      "topic": "自然与环保",
+      "difficulty": "中考",
+      "knowledgePoint": "条件句、被动语态与名词",
+      "parts": [
+        "Fresh water is precious, especially in dry areas. At our school, old taps ",
+        " replaced with water-saving ones last term. If a student notices a dripping tap, he or she should turn it ",
+        " tightly. Small habits in daily life can save tons of ",
+        " every year."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          3,
+          "last term 提示过去时，主语 old taps 为复数，被动语态用 were。"
+        ],
+        [
+          "副词",
+          [
+            "off",
+            "on",
+            "up",
+            "in"
+          ],
+          0,
+          "turn off 表示“关掉（水龙头）”。"
+        ],
+        [
+          "名词",
+          [
+            "water",
+            "waters",
+            "watery",
+            "watering"
+          ],
+          0,
+          "water 为不可数名词，tons of water 表示“数吨水”。"
+        ]
+      ],
+      "zh": "淡水非常宝贵，在干旱地区尤其如此。上学期，我们学校把旧水龙头换成了节水龙头。如果学生发现水龙头滴水，应该把它拧紧关好。日常生活中的小习惯每年能节约数吨水。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-013",
+      "type": "grammar2",
+      "title": "Watching Birds in the Wetland",
+      "topic": "自然与环保",
+      "difficulty": "拔高",
+      "knowledgePoint": "感叹句、非谓语与连词",
+      "parts": [
+        "Last Sunday, our eco-club visited a wetland park to observe wild birds. ",
+        " quiet the morning was! We used binoculars ",
+        " disturb the birds near the reeds. Everyone learned that ",
+        " humans respect nature, wildlife will return safely."
+      ],
+      "blanks": [
+        [
+          "感叹词",
+          [
+            "How",
+            "What",
+            "What a",
+            "How a"
+          ],
+          0,
+          "修饰形容词 quiet 的感叹句用 How。"
+        ],
+        [
+          "固定搭配",
+          [
+            "not to",
+            "to not",
+            "don't",
+            "never to"
+          ],
+          0,
+          "不定式的否定形式为 in order not to / not to do，表示“为了不打扰”。"
+        ],
+        [
+          "连词",
+          [
+            "if",
+            "unless",
+            "although",
+            "until"
+          ],
+          0,
+          "表示条件“如果人类尊重自然，野生动物就会安全归来”，用 if。"
+        ]
+      ],
+      "zh": "上周日，我们环保社参观了一座湿地公园观察野生鸟类。清晨多么安静啊！为了不打扰芦苇丛旁的鸟儿，我们使用了望远镜。大家都明白，如果人类尊重自然，野生动物就会安全归来。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-014",
+      "type": "grammar2",
+      "title": "Keeping a Mistake Notebook",
+      "topic": "成长与坚持",
+      "difficulty": "中考",
+      "knowledgePoint": "现在完成时、动名词与介词",
+      "parts": [
+        "Since Grade 8, Chen Yu ",
+        " kept a neat mistake notebook for English grammar. Whenever she makes a mistake, she writes down the rule ",
+        " her own words. Reviewing the notebook before exams helps her avoid ",
+        " the same error twice. Success comes from ",
+        " small steps every day."
+      ],
+      "blanks": [
+        [
+          "助动词",
+          [
+            "has",
+            "have",
+            "is",
+            "was"
+          ],
+          0,
+          "Since Grade 8 提示现在完成时，主语 Chen Yu 为单数，用 has。"
+        ],
+        [
+          "介词",
+          [
+            "in",
+            "with",
+            "by",
+            "on"
+          ],
+          0,
+          "in one's own words 为固定搭配，表示“用某人自己的话”。"
+        ],
+        [
+          "动词",
+          [
+            "make",
+            "making",
+            "to make",
+            "made"
+          ],
+          1,
+          "avoid doing sth. 表示“避免做某事”，用 making。"
+        ],
+        [
+          "动词",
+          [
+            "take",
+            "taking",
+            "to take",
+            "took"
+          ],
+          1,
+          "介词 from 后接动名词 taking。"
+        ]
+      ],
+      "zh": "从八年级起，陈宇就一直坚持整理一份工整的英语语法错题本。每当犯错，她都会用自己的话写下语法规则。考前复习错题本能帮她避免再犯同样的错误。成功来自每天迈出的小小步伐。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-015",
+      "type": "grammar2",
+      "title": "My First Stage Speech",
+      "topic": "成长与坚持",
+      "difficulty": "拔高",
+      "knowledgePoint": "宾语从句、情态动词与最高级",
+      "parts": [
+        "Last month, I stood on the school stage for the first time. My hands were shaking, and I wondered ",
+        " I could finish my speech. Looking at my teacher's encouraging smile, I told myself I ",
+        " give up. That three-minute talk became one of ",
+        " proudest moments of my middle school life."
+      ],
+      "blanks": [
+        [
+          "连词",
+          [
+            "whether",
+            "that",
+            "what",
+            "who"
+          ],
+          0,
+          "wonder whether... 表示“不知道自己是否能完成演讲”。"
+        ],
+        [
+          "情态动词",
+          [
+            "mustn't",
+            "needn't",
+            "can't",
+            "couldn't"
+          ],
+          0,
+          "告诉自己“绝对不能放弃”，用 mustn't。"
+        ],
+        [
+          "最高级",
+          [
+            "my",
+            "the",
+            "a",
+            "/"
+          ],
+          0,
+          "one of + 形容词性物主代词 my + 最高级 proudest + 复数名词（有物主代词时不加 the）。"
+        ]
+      ],
+      "zh": "上个月，我第一次站上了学校的舞台。我的手在发抖，心里怀疑自己能否讲完。看着老师鼓励的微笑，我告诉自己绝不能放弃。那段三分钟的演讲成了我初中生活最自豪的时刻之一。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-016",
+      "type": "grammar2",
+      "title": "The Class Book-Lending List",
+      "topic": "校园生活",
+      "difficulty": "基础",
+      "knowledgePoint": "一般现在时、代词与非谓语",
+      "parts": [
+        "Our class keeps a simple notebook beside the bookshelf. Anyone who borrows a novel writes down ",
+        " name and the date. Every Friday, two helpers check which books ",
+        " been returned. Sharing books teaches us ",
+        " respect public property."
+      ],
+      "blanks": [
+        [
+          "代词",
+          [
+            "their",
+            "they",
+            "them",
+            "theirs"
+          ],
+          0,
+          "修饰名词 name，用形容词性物主代词 their（指代单数不确定性别的 anyone）。"
+        ],
+        [
+          "助动词",
+          [
+            "have",
+            "has",
+            "had",
+            "will"
+          ],
+          0,
+          "which books 为复数，现在完成时被动语态用 have。"
+        ],
+        [
+          "动词",
+          [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          0,
+          "teach sb. to do sth. 表示“教导某人做某事”。"
+        ]
+      ],
+      "zh": "我们班在书架旁放了一本简单的登记本。借小说的人都要写下自己的名字和日期。每周五，两名小助手会检查哪些书已经归还。分享书籍教会我们爱护公共物品。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-017",
+      "type": "grammar2",
+      "title": "Quiet Steps in the Hallway",
+      "topic": "校园生活",
+      "difficulty": "中考",
+      "knowledgePoint": "祈使句、连词与副词",
+      "parts": [
+        "During final review weeks, some classes finish exams earlier than others. ",
+        " you walk past a classroom where a test is going on, please walk quietly. Small noises can distract classmates ",
+        " are concentrating hard. Showing care in small ways makes our campus ",
+        " peaceful."
+      ],
+      "blanks": [
+        [
+          "连词",
+          [
+            "When",
+            "Unless",
+            "Although",
+            "Until"
+          ],
+          0,
+          "表示“当你经过正在考试的教室时”，用 When。"
+        ],
+        [
+          "关系代词",
+          [
+            "who",
+            "which",
+            "whom",
+            "whose"
+          ],
+          0,
+          "先行词 classmates 指人，在从句中作主语，用 who。"
+        ],
+        [
+          "副词",
+          [
+            "more",
+            "much",
+            "very",
+            "most"
+          ],
+          0,
+          "修饰多音节形容词 peaceful 构成比较级，用 more。"
+        ]
+      ],
+      "zh": "期末复习周期间，有些班级比其他班更早考完。当你走过正在考试的教室时，请轻步走过。微小的声音也会分散正在专心答题的同学的注意力。在细节处体谅他人让我们的校园更加宁静。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-018",
+      "type": "grammar2",
+      "title": "Learning Traditional Embroidery",
+      "topic": "文化交流",
+      "difficulty": "中考",
+      "knowledgePoint": "被动语态、介词与定语从句",
+      "parts": [
+        "At our school's culture fair, a local artist showed students traditional embroidery. Bright patterns of flowers and birds ",
+        " sewn onto hats and bags by hand. The artist ",
+        " worked on the piece had practised for thirty years. Many students asked ",
+        " they could try a few simple stitches."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          3,
+          "发生在上周/文化节的过去动作，主语 patterns 为复数，用 were。"
+        ],
+        [
+          "关系代词",
+          [
+            "who",
+            "which",
+            "whom",
+            "whose"
+          ],
+          0,
+          "先行词 The artist 指人，作主语用 who。"
+        ],
+        [
+          "连词",
+          [
+            "if",
+            "that",
+            "what",
+            "who"
+          ],
+          0,
+          "ask if... 表示“询问是否可以尝试几针简单刺绣”。"
+        ]
+      ],
+      "zh": "在学校文化节上，一位当地手艺人向学生展示了传统刺绣。鲜艳的花鸟图案都是手工缝制在帽子和包上的。制作这件作品的艺人已经练习了三十年。许多学生问能否试着缝几针简单的针法。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-019",
+      "type": "grammar2",
+      "title": "Exchanging Handwritten Postcards",
+      "topic": "文化交流",
+      "difficulty": "拔高",
+      "knowledgePoint": "现在完成时、非谓语与比较级",
+      "parts": [
+        "Since September, our English club ",
+        " exchanged postcards with a sister school in Hangzhou. Each card carries a photo of local scenery and a short greeting ",
+        " English. Reading real handwriting feels much ",
+        " than reading short text messages. Both schools plan ",
+        " the exchange next term."
+      ],
+      "blanks": [
+        [
+          "助动词",
+          [
+            "has",
+            "have",
+            "is",
+            "was"
+          ],
+          0,
+          "Since September 提示现在完成时，主语 our English club 为单数，用 has。"
+        ],
+        [
+          "介词",
+          [
+            "in",
+            "with",
+            "by",
+            "on"
+          ],
+          0,
+          "in English 表示“用英语”。"
+        ],
+        [
+          "形容词",
+          [
+            "warm",
+            "warmer",
+            "warmest",
+            "the warmest"
+          ],
+          1,
+          "than 提示比较级，much 后用 warmer。"
+        ],
+        [
+          "动词",
+          [
+            "continue",
+            "continuing",
+            "to continue",
+            "continued"
+          ],
+          2,
+          "plan to do sth. 表示“计划做某事”。"
+        ]
+      ],
+      "zh": "自九月以来，我们英语社一直与杭州的一所姐妹学校交换明信片。每张卡片都印有当地风景照并用英语写着简短问候。阅读手写字迹比看短消息感觉温暖得多。两所学校都计划下学期继续这项交流。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-020",
+      "type": "grammar2",
+      "title": "Setting a Daily Study Timer",
+      "topic": "科技与生活",
+      "difficulty": "中考",
+      "knowledgePoint": "动名词、条件句与情态动词",
+      "parts": [
+        "",
+        " a twenty-five-minute timer on your desk can keep you away from distractions. While the timer is running, you ",
+        " check unrelated messages. If you finish one reading passage before the bell rings, you ",
+        " take a five-minute stretch. Simple tools work best when we stick ",
+        " our plan."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "Set",
+            "Sets",
+            "Setting",
+            "To setting"
+          ],
+          2,
+          "动名词短语 Setting a twenty-five-minute timer 作主语。"
+        ],
+        [
+          "情态动词",
+          [
+            "mustn't",
+            "needn't",
+            "can",
+            "may"
+          ],
+          0,
+          "表示“绝对不能看无关消息”，用 mustn't。"
+        ],
+        [
+          "情态动词",
+          [
+            "can",
+            "mustn't",
+            "can't",
+            "shouldn't"
+          ],
+          0,
+          "表示“可以站起来活动五分钟”，用 can。"
+        ],
+        [
+          "介词",
+          [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          0,
+          "stick to 为固定搭配，表示“坚持（计划/原则）”。"
+        ]
+      ],
+      "zh": "在书桌上设置一个二十五分钟的计时器能帮你远离干扰。计时器运行期间，绝不能看无关消息。如果在铃响前完成了一篇阅读，你可以起身活动五分钟。当我们坚持计划时，简单工具最有效。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-021",
+      "type": "grammar2",
+      "title": "Offline Dictionary on the Tablet",
+      "topic": "科技与生活",
+      "difficulty": "基础",
+      "knowledgePoint": "宾语从句、非谓语与冠词",
+      "parts": [
+        "When our school library tablet has no Wi-Fi, its built-in dictionary still works smoothly. Students can tap any unfamiliar word ",
+        " see its meaning and example sentence. We don't need to worry about ",
+        " happens if the network goes down. Having ",
+        " offline backup keeps study going anywhere."
+      ],
+      "blanks": [
+        [
+          "动词",
+          [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          0,
+          "不定式 to see 作目的状语。"
+        ],
+        [
+          "连接代词",
+          [
+            "what",
+            "that",
+            "which",
+            "who"
+          ],
+          0,
+          "what happens 表示“发生什么”，作介词 about 的宾语从句。"
+        ],
+        [
+          "冠词",
+          [
+            "a",
+            "an",
+            "the",
+            "/"
+          ],
+          1,
+          "offline 以元音音素开头，用不定冠词 an。"
+        ]
+      ],
+      "zh": "当学校图书馆平板没有 Wi-Fi 时，内置词典依然能顺畅工作。学生点击任意生词就能查看释义和例句。我们不必担心网络断开时会发生什么。拥有离线兜底让学习随时随地都能继续。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-022",
+      "type": "grammar2",
+      "title": "A Reusable Cloth Bag",
+      "topic": "自然与环保",
+      "difficulty": "中考",
+      "knowledgePoint": "感叹句、被动语态与连词",
+      "parts": [
+        "Last month, my mother sewed two strong cloth bags from old cotton shirts. ",
+        " practical these bags are! Now, plastic bags ",
+        " seldom brought into our home. Whenever we go shopping, we fold a cloth bag into our pocket ",
+        " we won't forget it."
+      ],
+      "blanks": [
+        [
+          "感叹词",
+          [
+            "How",
+            "What",
+            "What a",
+            "How a"
+          ],
+          0,
+          "修饰形容词 practical 的感叹句用 How。"
+        ],
+        [
+          "动词",
+          [
+            "is",
+            "are",
+            "was",
+            "were"
+          ],
+          1,
+          "Now 提示一般现在时，主语 plastic bags 为复数，被动语态用 are。"
+        ],
+        [
+          "连词",
+          [
+            "so that",
+            "because",
+            "although",
+            "unless"
+          ],
+          0,
+          "so that 引导目的状语从句，“以便我们不会忘记带”。"
+        ]
+      ],
+      "zh": "上个月，妈妈用旧棉衬衫缝了两个结实的布袋。这些袋子多实用啊！现在，塑料袋很少被带进我们家了。每次去购物，我们都会把布袋折好放进口袋，免得忘带。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-023",
+      "type": "grammar2",
+      "title": "Turning Off Standby Power",
+      "topic": "自然与环保",
+      "difficulty": "拔高",
+      "knowledgePoint": "主谓一致、非谓语与介词",
+      "parts": [
+        "Many students know that leaving a charger plugged in still uses small amounts of electricity. Neither a television ",
+        " a computer needs power all night when nobody is using it. Remembering ",
+        " switch off the power strip saves both energy and money. Protecting our planet starts ",
+        " daily details."
+      ],
+      "blanks": [
+        [
+          "连词",
+          [
+            "nor",
+            "or",
+            "and",
+            "but"
+          ],
+          0,
+          "neither...nor... 固定搭配。"
+        ],
+        [
+          "动词",
+          [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          0,
+          "remember to do sth. 表示“记得去做某事”。"
+        ],
+        [
+          "介词",
+          [
+            "with",
+            "by",
+            "in",
+            "on"
+          ],
+          0,
+          "start with 表示“从……开始”。"
+        ]
+      ],
+      "zh": "许多学生知道把充电器一直插在插座上仍会消耗少量电能。没人使用时，电视和电脑都不需要整晚通电。记得关掉插线板开关既省电又省钱。保护地球从日常细节开始。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-024",
+      "type": "grammar2",
+      "title": "Tracking Progress Week by Week",
+      "topic": "成长与坚持",
+      "difficulty": "中考",
+      "knowledgePoint": "现在完成时、比较级与连词",
+      "parts": [
+        "Over the past six weeks, Li Na ",
+        " recorded her reading accuracy every Sunday evening. At first, she got only three out of five questions right, ",
+        " she did not give up. By checking every wrong answer, she became much ",
+        " careful than before. Now her accuracy stays above eighty percent."
+      ],
+      "blanks": [
+        [
+          "助动词",
+          [
+            "has",
+            "have",
+            "is",
+            "was"
+          ],
+          0,
+          "Over the past six weeks 提示现在完成时，主语 Li Na 为单数，用 has。"
+        ],
+        [
+          "连词",
+          [
+            "but",
+            "so",
+            "and",
+            "or"
+          ],
+          0,
+          "前后为转折关系，用 but。"
+        ],
+        [
+          "副词",
+          [
+            "more",
+            "much",
+            "most",
+            "very"
+          ],
+          0,
+          "修饰多音节形容词 careful 构成比较级，用 more。"
+        ]
+      ],
+      "zh": "在过去的六周里，李娜每周日晚都会记录自己的阅读正确率。起初五道题她只能做对三道，但她没有放弃。通过核对每道错题，她变得比以前细心多了。现在她的正确率稳定在百分之八十以上。",
+      "reviewed": true
+    },
+    {
+      "id": "G2-R-025",
+      "type": "grammar2",
+      "title": "Asking Questions Bravely",
+      "topic": "成长与坚持",
+      "difficulty": "拔高",
+      "knowledgePoint": "条件句、代词与非谓语",
+      "parts": [
+        "In Grade 8, I was too shy to raise my hand in English class. One day, my teacher told me that ",
+        " one is born knowing everything. If you keep silent about a small doubt, it may grow ",
+        " a bigger problem later. Now I always ask questions right after class and feel proud of ",
+        "."
+      ],
+      "blanks": [
+        [
+          "代词",
+          [
+            "no",
+            "any",
+            "some",
+            "every"
+          ],
+          0,
+          "no one 表示“没有人”，符合“没有人生来就什么都懂”。"
+        ],
+        [
+          "介词",
+          [
+            "into",
+            "to",
+            "for",
+            "at"
+          ],
+          0,
+          "grow into 表示“演变成；长成”。"
+        ],
+        [
+          "代词",
+          [
+            "myself",
+            "me",
+            "my",
+            "mine"
+          ],
+          0,
+          "主语 I 为自己感到自豪，用反身代词 myself。"
+        ]
+      ],
+      "zh": "八年级时，我太害羞，英语课上不敢举手。有一天，老师告诉我没有人生来就什么都懂。如果你对小疑问保持沉默，日后它可能会变成大问题。现在我总会在课后立刻提问，并为自己感到自豪。",
       "reviewed": true
     }
   ]

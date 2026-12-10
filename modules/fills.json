@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "fills",
-  "version": "2026.12.09.1",
-  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "version": "2026.12.11.1",
+  "updatedAt": "2026-12-11T06:00:00+08:00",
   "items": [
     {
       "id": "FL-R-001",
@@ -39,6 +39,894 @@
         "后文有 than usual 提示比较级，为避开下午大雨应更早出发，用 earlier。",
         "与 fresh 并列描述山间空气，用形容词 cool。",
         "在雨开始之前回到家，用连词 before。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-002",
+      "type": "fill",
+      "title": "Planting Trees on the Hillside",
+      "topic": "environment",
+      "difficulty": "中考",
+      "knowledgePoint": "动词时态、形容词与副词语境运用",
+      "parts": [
+        "Every March, students in our town join a tree-planting activity. Last Saturday, our class ",
+        " early to catch the school bus to the hillside. The soil was a bit dry, so we ",
+        " deep holes before placing each young tree inside. Working in pairs made the job much ",
+        ". Before leaving, we watered every tree ",
+        " and wrote our class name on a wooden sign."
+      ],
+      "answers": [
+        "started",
+        "dug",
+        "easier",
+        "carefully"
+      ],
+      "bank": [
+        "started",
+        "dug",
+        "easier",
+        "carefully",
+        "lazy",
+        "forgot"
+      ],
+      "zh": "每年三月，我们镇上的学生都会参加植树活动。上周六，我们班早早出发去赶前往山坡的校车。土壤有点干，所以我们在放进每棵小树苗前先挖了深坑。两人一组合作让工作轻松多了。离开前，我们细心地给每棵树浇水，并在木牌上写下了班级名称。",
+      "why": [
+        "Last Saturday 提示一般过去时，表示“早早出发”用 started。",
+        "与后文 placing each young tree inside 衔接，挖坑用 dig 的过去式 dug。",
+        "much 后接形容词比较级，合作使工作“更轻松”用 easier。",
+        "修饰动词 watered 表示“细心地浇水”，用副词 carefully。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-003",
+      "type": "fill",
+      "title": "Preparing for the English Speech",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "名词、动词不定式与连词辨析",
+      "parts": [
+        "Li Hua felt nervous when she was chosen to give an English speech. Her teacher advised her to ",
+        " the speech in front of a mirror every evening. At first, she spoke too fast and forgot a few ",
+        ". Instead of giving up, she recorded her ",
+        " and listened for unclear words. On the day of the contest, she smiled ",
+        " spoke clearly from beginning to end."
+      ],
+      "answers": [
+        "practise",
+        "sentences",
+        "voice",
+        "and"
+      ],
+      "bank": [
+        "practise",
+        "sentences",
+        "voice",
+        "and",
+        "but",
+        "sleep"
+      ],
+      "zh": "当李华被选中发表英语演讲时，她感到很紧张。老师建议她每天晚上对着镜子练习演讲。起初，她说得太快，忘掉了几句话。她没有放弃，而是录下自己的声音，找出吐字不清的单词。比赛当天，她微笑着从头到尾清晰地完成了演讲。",
+      "why": [
+        "advise sb. to do sth. 后接动词原形，表示“练习演讲”用 practise。",
+        "a few 后接可数名词复数，表示“几句话”用 sentences。",
+        "her 后接名词，录下“声音”用 voice。",
+        "smiled 与 spoke clearly 为并列顺承动作，用连词 and。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-004",
+      "type": "fill",
+      "title": "A Visit to the Science Museum",
+      "topic": "science",
+      "difficulty": "基础",
+      "knowledgePoint": "一般过去时与形容词搭配",
+      "parts": [
+        "Last Friday, our science teacher took us to the city science museum. In the space hall, we saw a ",
+        " model of a space station. A guide explained how astronauts ",
+        " water and food in space. Many students asked ",
+        " questions and took notes in their notebooks. Everyone agreed that the trip was both fun and ",
+        "."
+      ],
+      "answers": [
+        "large",
+        "store",
+        "interesting",
+        "helpful"
+      ],
+      "bank": [
+        "large",
+        "store",
+        "interesting",
+        "helpful",
+        "empty",
+        "angrily"
+      ],
+      "zh": "上周五，我们的科学老师带我们去了市科技馆。在航天展厅，我们看到了一个大型空间站模型。讲解员介绍了宇航员如何在太空中储存水和食物。许多学生提出了有趣的问题并在笔记本上做记录。大家都认为这次参观既有趣又有收获。",
+      "why": [
+        "修饰名词 model 表示“大型模型”，用形容词 large。",
+        "客观事实用一般现在时，主语 astronauts 为复数，“储存”用 store。",
+        "修饰名词 questions 表示“有趣的问题”，用 interesting。",
+        "与 fun 并列作表语，表示“有帮助/有收获的”用 helpful。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-005",
+      "type": "fill",
+      "title": "Helping a Lost Tourist",
+      "topic": "travel",
+      "difficulty": "拔高",
+      "knowledgePoint": "语境推理与动词短语",
+      "parts": [
+        "While walking home from school, Sam saw a tourist looking at a map with a worried face. Sam walked over and asked if he ",
+        " help. The tourist wanted to find the nearest underground station, ",
+        " his phone had no signal. Sam pointed to the traffic lights ahead and explained the ",
+        " clearly in English. The tourist thanked him warmly and praised Sam's ",
+        "."
+      ],
+      "answers": [
+        "needed",
+        "because",
+        "route",
+        "kindness"
+      ],
+      "bank": [
+        "needed",
+        "because",
+        "route",
+        "kindness",
+        "refused",
+        "although"
+      ],
+      "zh": "放学步行回家时，萨姆看到一位游客面带焦急地看着地图。萨姆走过去问他是否需要帮助。这位游客想找最近的地铁站，但因为手机没有信号而找不到。萨姆指着前方的红绿灯，用英语清晰地指明了路线。游客热情地感谢他，并赞扬了萨姆的善意。",
+      "why": [
+        "主句为过去时 walked/asked，宾语从句“是否需要帮助”用一般过去时 needed。",
+        "后半句“手机没信号”解释原因，用连词 because。",
+        "指明去地铁站的“路线”用名词 route。",
+        "praised Sam's 后接名词，表示“善意”用 kindness。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-006",
+      "type": "fill",
+      "title": "The Midnight Reading Lamp",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "动词时态、代词与连词",
+      "parts": [
+        "Last term, Lin Mei often studied late at night. One evening, her desk lamp suddenly ",
+        " working. She tried changing the bulb, ",
+        " it still stayed dark. Her father checked the plug and found a loose ",
+        ". Ten minutes later, the warm light came back ",
+        "."
+      ],
+      "answers": [
+        "stopped",
+        "but",
+        "wire",
+        "again"
+      ],
+      "bank": [
+        "stopped",
+        "but",
+        "wire",
+        "again",
+        "because",
+        "slowly"
+      ],
+      "zh": "上学期林梅常在深夜学习。一天晚上，她的台灯突然不亮了。她试着换了灯泡，但依然黑着。爸爸检查了插头，发现里面有一根电线松了。十分钟后，温暖的灯光又重新亮了起来。",
+      "why": [
+        "suddenly 提示过去发生的动作，stop working 用一般过去时 stopped。",
+        "前后句为转折关系“换了灯泡但依然不亮”，用 but。",
+        "a loose 后接可数名词单数，插头里松动的“电线”用 wire。",
+        "come back again 表示“重新亮起来”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-007",
+      "type": "fill",
+      "title": "Morning Jogging by the Lake",
+      "topic": "health",
+      "difficulty": "基础",
+      "knowledgePoint": "形容词、副词与介词",
+      "parts": [
+        "Every morning at 6:30, Grandpa Wang jogs along the lake. The air is ",
+        " and birds sing in the trees. He always wears comfortable shoes to ",
+        " his knees. Even in winter, he keeps ",
+        " for thirty minutes. He says regular exercise keeps him ",
+        "."
+      ],
+      "answers": [
+        "fresh",
+        "protect",
+        "running",
+        "healthy"
+      ],
+      "bank": [
+        "fresh",
+        "protect",
+        "running",
+        "healthy",
+        "heavy",
+        "forget"
+      ],
+      "zh": "每天早上六点半，王爷爷都会沿着湖边慢跑。空气清新，树上鸟儿鸣叫。他总是穿着舒适的鞋子来保护膝盖。即使在冬天，他也坚持跑三十分钟。他说规律锻炼让他保持健康。",
+      "why": [
+        "描述清晨湖边空气“清新的”，用形容词 fresh。",
+        "to 后接动词原形，穿舒适的鞋是为了“保护”膝盖，用 protect。",
+        "keep doing sth. 表示“持续做某事”，用 running。",
+        "keep sb. + adj. 表示“使某人保持某种状态”，用 healthy。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-008",
+      "type": "fill",
+      "title": "Making Paper Lanterns",
+      "topic": "culture",
+      "difficulty": "中考",
+      "knowledgePoint": "名词、动词与固定搭配",
+      "parts": [
+        "Before the Lantern Festival, our art teacher taught us how to ",
+        " red paper lanterns. First, we folded the paper carefully along the ",
+        ". Next, we cut small shapes and glued the sides ",
+        ". When we hung the lanterns near the window, the classroom looked ",
+        " and warm."
+      ],
+      "answers": [
+        "make",
+        "lines",
+        "together",
+        "bright"
+      ],
+      "bank": [
+        "make",
+        "lines",
+        "together",
+        "bright",
+        "never",
+        "quietly"
+      ],
+      "zh": "元宵节前，美术老师教我们做红纸灯笼。首先，我们沿着折线细心折叠纸张。接着，我们剪出小图案并把两边粘在一起。当我们把灯笼挂在窗边时，教室看起来明亮又温暖。",
+      "why": [
+        "how to do sth. 后接动词原形，“制作灯笼”用 make。",
+        "along the lines 表示“沿着折线”，用复数 lines。",
+        "glue... together 表示“把……粘在一起”。",
+        "looked 为系动词，后接形容词 bright 与 warm 并列。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-009",
+      "type": "fill",
+      "title": "A Rainy-Day Bookshop",
+      "topic": "daily_life",
+      "difficulty": "中考",
+      "knowledgePoint": "连词、动词与形容词",
+      "parts": [
+        "Yesterday afternoon, heavy rain caught me on my way home. I ran into a small bookshop to stay ",
+        ". The shopkeeper smiled and offered me a ",
+        " cup of tea. While waiting for the rain to stop, I read a story about ",
+        " animals. An hour later, the sun came out ",
+        " I walked home happily."
+      ],
+      "answers": [
+        "dry",
+        "warm",
+        "wild",
+        "and"
+      ],
+      "bank": [
+        "dry",
+        "warm",
+        "wild",
+        "and",
+        "cold",
+        "unless"
+      ],
+      "zh": "昨天下午，回家路上我遇到大雨。我跑进一家小书店避雨保持干爽。店主微笑着递给我一杯热茶。等雨停时，我读了一个关于野生动物的故事。一小时后太阳出来了，我开心地走回家。",
+      "why": [
+        "stay dry 表示“保持干爽，不被雨淋”。",
+        "下雨天递上“温暖的”茶，用 warm。",
+        "修饰名词 animals 表示“野生动物”，用 wild。",
+        "前后句为顺承关系，用连词 and。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-010",
+      "type": "fill",
+      "title": "Sharing Notes Before Exams",
+      "topic": "school",
+      "difficulty": "基础",
+      "knowledgePoint": "动词、名词与副词",
+      "parts": [
+        "Final exams are coming next week. Instead of studying alone, four friends formed a study ",
+        ". Each person reviewed one unit and ",
+        " clear notes for the others. Whenever someone had a question, they discussed it ",
+        ". Studying together saved time and ",
+        " everyone's confidence."
+      ],
+      "answers": [
+        "group",
+        "wrote",
+        "patiently",
+        "built"
+      ],
+      "bank": [
+        "group",
+        "wrote",
+        "patiently",
+        "built",
+        "broke",
+        "loudly"
+      ],
+      "zh": "下周就要期末考试了。四个朋友没有独自复习，而是组成了一个学习小组。每人复习一个单元，并为其他人写下清晰的笔记。每当有人有疑问时，大家都会耐心地讨论。一起学习节省了时间，也增强了每个人的信心。",
+      "why": [
+        "a study group 表示“一个学习小组”。",
+        "与 reviewed 并列的一般过去时，“写笔记”用 wrote。",
+        "修饰动词 discussed 表示“耐心地讨论”，用副词 patiently。",
+        "build confidence 表示“建立/增强信心”，用过去式 built。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-011",
+      "type": "fill",
+      "title": "The School Vegetable Garden",
+      "topic": "environment",
+      "difficulty": "中考",
+      "knowledgePoint": "名词、动词与介词",
+      "parts": [
+        "Behind our teaching building lies a small vegetable garden. Every spring, students ",
+        " tomatoes and cucumbers there. We water the plants in the morning and pull out ",
+        " after school. Last week, we harvested our first basket of ",
+        " tomatoes. Everyone felt proud ",
+        " our hard work."
+      ],
+      "answers": [
+        "plant",
+        "weeds",
+        "red",
+        "of"
+      ],
+      "bank": [
+        "plant",
+        "weeds",
+        "red",
+        "of",
+        "for",
+        "never"
+      ],
+      "zh": "我们教学楼后面有一块小菜园。每年春天，学生们在那里种西红柿和黄瓜。我们早上浇水，放学后拔草。上周，我们收获了第一篮红彤彤的西红柿。每个人都为自己的辛勤劳动感到自豪。",
+      "why": [
+        "Every spring 提示一般现在时，“种植”用 plant。",
+        "在菜园里放学后拔除的是“杂草”，用复数 weeds。",
+        "harvested 后修饰成熟的西红柿，用形容词 red。",
+        "be proud of 为固定搭配，表示“为……感到自豪”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-012",
+      "type": "fill",
+      "title": "A Polite Phone Call",
+      "topic": "communication",
+      "difficulty": "基础",
+      "knowledgePoint": "情态动词、动词与副词",
+      "parts": [
+        "When you call a teacher or an elder, good manners matter. First, greet the person politely and ",
+        " your name clearly. If the person is ",
+        " at the moment, leave a short message instead of calling again and again. Always speak in a calm ",
+        ". Before hanging up, remember to say ",
+        "."
+      ],
+      "answers": [
+        "say",
+        "busy",
+        "voice",
+        "goodbye"
+      ],
+      "bank": [
+        "say",
+        "busy",
+        "voice",
+        "goodbye",
+        "angry",
+        "quiet"
+      ],
+      "zh": "当你给老师或长辈打电话时，礼貌很重要。首先，礼貌问候并清晰说出你的名字。如果对方此刻正忙，留一条简短信息而不是反复拨打。说话时始终保持平静的语气。挂断前，记得说再见。",
+      "why": [
+        "greet... and say your name clearly，用动词原形 say。",
+        "leave a short message 说明对方此刻“很忙”，用 busy。",
+        "in a calm voice 表示“用平静的声音/语气”。",
+        "挂电话前记得说“再见”，用 goodbye。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-013",
+      "type": "fill",
+      "title": "Fixing the Old Bicycle",
+      "topic": "daily_life",
+      "difficulty": "中考",
+      "knowledgePoint": "动词、名词与形容词",
+      "parts": [
+        "My old bicycle made a strange noise whenever I rode it. Last Sunday, my uncle helped me ",
+        " the chain. First, we cleaned off the dark ",
+        " with an old cloth. Then we added a few drops of oil and tightened two ",
+        " screws. After the repair, the bike rode as ",
+        " as a new one."
+      ],
+      "answers": [
+        "check",
+        "dust",
+        "loose",
+        "smoothly"
+      ],
+      "bank": [
+        "check",
+        "dust",
+        "loose",
+        "smoothly",
+        "heavy",
+        "broken"
+      ],
+      "zh": "我的旧自行车一骑就发出奇怪的声音。上周日，叔叔帮我检查了链条。首先，我们用旧布擦掉黑灰尘。接着我们滴了几滴油，并拧紧了两颗松动的螺丝。修好后，自行车骑起来像新车一样顺畅。",
+      "why": [
+        "help sb. (to) do sth.，“检查链条”用 check。",
+        "cleaned off 擦掉链条上的“灰尘”，用 dust。",
+        "tightened 提示螺丝之前是“松动的”，用 loose。",
+        "修饰动词 rode 表示“顺畅地”，用副词 smoothly。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-014",
+      "type": "fill",
+      "title": "Visiting Grandma in the Countryside",
+      "topic": "family",
+      "difficulty": "基础",
+      "knowledgePoint": "形容词、动词与名词",
+      "parts": [
+        "During the winter holiday, I stayed at my grandma's house in the countryside. The village was ",
+        " and peaceful, with snow covering the roofs. Every evening, Grandma cooked delicious ",
+        " in the warm kitchen. I helped her feed the chickens and sweep the ",
+        ". Those simple days gave me ",
+        " memories."
+      ],
+      "answers": [
+        "quiet",
+        "meals",
+        "yard",
+        "sweet"
+      ],
+      "bank": [
+        "quiet",
+        "meals",
+        "yard",
+        "sweet",
+        "noisy",
+        "forgot"
+      ],
+      "zh": "寒假期间，我住在乡下奶奶家。村子安静而祥和，白雪覆盖着屋顶。每天傍晚，奶奶在温暖的厨房里做美味的饭菜。我帮她喂鸡、扫院子。那些简朴的日子给了我美好的回忆。",
+      "why": [
+        "与 peaceful 并列描述乡村环境，“安静的”用 quiet。",
+        "cooked delicious meals 表示“做美味的饭菜”。",
+        "sweep the yard 表示“打扫院子”。",
+        "修饰 memories 表示“甜蜜/美好的回忆”，用 sweet。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-015",
+      "type": "fill",
+      "title": "The Science Fair Poster",
+      "topic": "science",
+      "difficulty": "拔高",
+      "knowledgePoint": "动词、名词与连词",
+      "parts": [
+        "Our team wanted to show how solar cookers work at the science fair. We drew a clear diagram ",
+        " wrote simple steps beside it. To make the poster easy to read from far away, we chose large ",
+        ". During the fair, many visitors stopped to ask ",
+        ". Explaining our project clearly made us ",
+        " the first prize."
+      ],
+      "answers": [
+        "and",
+        "letters",
+        "questions",
+        "win"
+      ],
+      "bank": [
+        "and",
+        "letters",
+        "questions",
+        "win",
+        "lose",
+        "but"
+      ],
+      "zh": "我们小组想在科技节上展示太阳能灶的工作原理。我们画了一张清晰的示意图，并在旁边写下简单步骤。为了让海报从远处也能看清，我们选用了大号字体。科技节期间，许多参观者停下来提问。清晰地讲解项目让我们赢得了第一名。",
+      "why": [
+        "drew... and wrote... 为并列动作，用连词 and。",
+        "为了让远处能看清，选用大号“字母/文字”，用 letters。",
+        "ask questions 为固定搭配，“提问题”。",
+        "make sb. do sth. 后接动词原形，“赢得一等奖”用 win。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-016",
+      "type": "fill",
+      "title": "The School Book Drive",
+      "topic": "community",
+      "difficulty": "中考",
+      "knowledgePoint": "动词、形容词与名词",
+      "parts": [
+        "Last month, our school organized a book drive for a rural primary school. Students brought storybooks they no longer ",
+        ". We checked every book carefully to make sure no pages were ",
+        ". After packing two hundred books into neat boxes, we wrote warm ",
+        " on each box. Helping younger children read made everyone ",
+        "."
+      ],
+      "answers": [
+        "needed",
+        "missing",
+        "wishes",
+        "happy"
+      ],
+      "bank": [
+        "needed",
+        "missing",
+        "wishes",
+        "happy",
+        "broken",
+        "angrily"
+      ],
+      "zh": "上个月，我们学校为乡村小学组织了一次捐书活动。学生们带来了自己不再需要的故事书。我们仔细检查每本书，确保没有缺页。把两百本书装进整洁的箱子后，我们在每个箱子上写下了温暖的祝福。帮助更小的孩子阅读让每个人都很开心。",
+      "why": [
+        "不再需要的故事书，用一般过去时 needed。",
+        "no pages were missing 表示“没有缺页”。",
+        "wrote warm wishes 表示“写下温暖的祝福”。",
+        "make everyone happy 表示“使大家都开心”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-017",
+      "type": "fill",
+      "title": "Baking Bread With Dad",
+      "topic": "family",
+      "difficulty": "基础",
+      "knowledgePoint": "动词、名词与副词",
+      "parts": [
+        "On Sunday morning, Dad taught me how to bake simple bread. First, we mixed flour, warm water, and a little ",
+        " in a large bowl. After the dough grew twice its size, we shaped it into small ",
+        ". Half an hour later, a sweet smell ",
+        " the kitchen. Tasting warm bread made by ourselves felt ",
+        "."
+      ],
+      "answers": [
+        "salt",
+        "balls",
+        "filled",
+        "wonderful"
+      ],
+      "bank": [
+        "salt",
+        "balls",
+        "filled",
+        "wonderful",
+        "empty",
+        "slowly"
+      ],
+      "zh": "周日早上，爸爸教我烤简单的面包。首先，我们在大碗里混合面粉、温水和一点盐。面团发到两倍大后，我们把它捏成小圆球。半小时后，香甜的气味充满了厨房。品尝自己亲手做的热面包感觉棒极了。",
+      "why": [
+        "a little 后接不可数名词，“一点盐”用 salt。",
+        "shaped it into small balls 表示“捏成小圆球”。",
+        "一般过去时，香味“充满”了厨房用 filled。",
+        "系动词 felt 后接形容词 wonderful。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-018",
+      "type": "fill",
+      "title": "Cleaning the Classroom Windows",
+      "topic": "school",
+      "difficulty": "基础",
+      "knowledgePoint": "动词、介词与副词",
+      "parts": [
+        "Before the parents' meeting, our class stayed after school to clean the classroom. Two tall boys wiped the high windows ",
+        " wet cloths. Girls swept the floor and ",
+        " the desks in neat rows. Working together, we finished the whole job in twenty ",
+        ". Our classroom looked bright ",
+        " welcoming."
+      ],
+      "answers": [
+        "with",
+        "placed",
+        "minutes",
+        "and"
+      ],
+      "bank": [
+        "with",
+        "placed",
+        "minutes",
+        "and",
+        "but",
+        "hours"
+      ],
+      "zh": "家长会前，我们班放学后留下来打扫教室。两个高个子男生用湿布擦高处的窗户。女生扫地并把课桌摆成整齐的几排。大家齐心协力，二十分钟就完成了全部工作。我们的教室看起来明亮又温馨。",
+      "why": [
+        "表示使用工具“用湿布”，用介词 with。",
+        "与 swept 并列的一般过去时，“摆放”课桌用 placed。",
+        "in twenty minutes 表示“在二十分钟内”。",
+        "bright 与 welcoming 为并列褒义形容词，用 and。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-019",
+      "type": "fill",
+      "title": "A Walk Through the Autumn Park",
+      "topic": "nature",
+      "difficulty": "中考",
+      "knowledgePoint": "形容词、动词与连词",
+      "parts": [
+        "Last Saturday afternoon, my family walked through the city park. Golden leaves covered the quiet ",
+        " like a soft carpet. A cool breeze blew gently, ",
+        " the sunshine still felt warm. We sat on a wooden bench to ",
+        " the ducks swimming across the pond. Autumn is truly a ",
+        " season for outdoor walks."
+      ],
+      "answers": [
+        "paths",
+        "but",
+        "watch",
+        "lovely"
+      ],
+      "bank": [
+        "paths",
+        "but",
+        "watch",
+        "lovely",
+        "noisy",
+        "forgot"
+      ],
+      "zh": "上周六下午，我们一家在城市公园散步。金黄的树叶像柔软的地毯一样铺满安静的小径。凉风轻轻吹过，但阳光依然让人感到温暖。我们坐在木长椅上观看鸭子游过池塘。秋天真是户外散步的好季节。",
+      "why": [
+        "铺满安静的“小径”，用复数 paths。",
+        "前句“凉风吹”与后句“阳光依然温暖”形成转折，用 but。",
+        "to 后接动词原形，“观看”鸭子游泳用 watch。",
+        "修饰 season 表示“美好的季节”，用 lovely。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-020",
+      "type": "fill",
+      "title": "Learning to Play Chess",
+      "topic": "daily_life",
+      "difficulty": "中考",
+      "knowledgePoint": "动词、名词与连词",
+      "parts": [
+        "During the winter break, my cousin taught me how to play chess. At first, I moved pieces too ",
+        " and lost several games in a row. My cousin advised me to think two ",
+        " ahead before every move. Soon I learned to stay ",
+        " and watch the whole board. Playing chess has ",
+        " my focus a lot."
+      ],
+      "answers": [
+        "quickly",
+        "steps",
+        "calm",
+        "improved"
+      ],
+      "bank": [
+        "quickly",
+        "steps",
+        "calm",
+        "improved",
+        "carelessly",
+        "because"
+      ],
+      "zh": "寒假期间，表哥教我下国际象棋。起初我走棋太快，连输了好几局。表哥建议我每步之前先往前想两步。很快我学会了保持冷静并观察全局。下棋大大提高了我的专注力。",
+      "why": [
+        "修饰动词 moved 表示“太快地”，用副词 quickly。",
+        "think two steps ahead 表示“提前想两步”。",
+        "stay calm 表示“保持冷静”。",
+        "has 后接过去分词构成现在完成时，“提高”专注力用 improved。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-021",
+      "type": "fill",
+      "title": "A Visit to a Tea House",
+      "topic": "culture",
+      "difficulty": "拔高",
+      "knowledgePoint": "名词、动词与形容词",
+      "parts": [
+        "Last weekend, my parents took me to a quiet traditional tea house. The host showed us how to ",
+        " hot water slowly over green tea leaves. Soon, fresh leaves unfolded and a light ",
+        " rose from the cup. We drank slowly while listening to ",
+        " folk music. That peaceful afternoon taught me to slow ",
+        " in a busy week."
+      ],
+      "answers": [
+        "pour",
+        "scent",
+        "soft",
+        "down"
+      ],
+      "bank": [
+        "pour",
+        "scent",
+        "soft",
+        "down",
+        "up",
+        "heavy"
+      ],
+      "zh": "上周末，父母带我去了安静的传统茶馆。茶艺师向我们展示如何缓缓将热水倒在绿茶叶上。很快，嫩叶舒展，杯中升起淡淡的清香。我们一边听着轻柔的民乐一边慢饮。那个宁静的下午教会我在忙碌的一周里放慢脚步。",
+      "why": [
+        "pour... over... 表示“把……倒在……上”。",
+        "a light scent 表示“淡淡的清香”。",
+        "修饰 folk music 表示“轻柔的”，用 soft。",
+        "slow down 为固定搭配，表示“放慢节奏”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-022",
+      "type": "fill",
+      "title": "Packing for a Mountain Hike",
+      "topic": "safety",
+      "difficulty": "中考",
+      "knowledgePoint": "动词、名词与介词",
+      "parts": [
+        "Before hiking in the mountains, careful packing is very important. First, put on shoes ",
+        " good grip so you will not slip on wet stones. Always carry enough drinking water and a ",
+        " jacket in case the wind turns cold. Never leave litter ",
+        " the trail. Respecting nature keeps every ",
+        " safe and enjoyable."
+      ],
+      "answers": [
+        "with",
+        "light",
+        "on",
+        "trip"
+      ],
+      "bank": [
+        "with",
+        "light",
+        "on",
+        "trip",
+        "without",
+        "heavy"
+      ],
+      "zh": "去山区徒步前，认真打包非常重要。首先，穿上防滑性好的鞋子，以免在湿石头上滑倒。务必带够饮用水和一件轻便外套，以防起风变冷。绝不要把垃圾留在小路上。尊重自然能让每一次出行都安全愉快。",
+      "why": [
+        "shoes with good grip 表示“抓地力好的鞋子”。",
+        "a light jacket 表示“一件轻便外套”。",
+        "leave litter on the trail 表示“把垃圾留在小路上”。",
+        "every trip 表示“每一次旅行/出行”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-023",
+      "type": "fill",
+      "title": "The Class English Corner",
+      "topic": "school",
+      "difficulty": "基础",
+      "knowledgePoint": "动词、名词与形容词",
+      "parts": [
+        "Every Thursday afternoon, our class holds a twenty-minute English corner. Students sit in small circles and ",
+        " simple topics like hobbies or favourite books. Nobody laughs when someone makes a ",
+        ". Instead, everyone claps to encourage shy ",
+        ". Speaking a little every week makes us much more ",
+        "."
+      ],
+      "answers": [
+        "discuss",
+        "mistake",
+        "speakers",
+        "confident"
+      ],
+      "bank": [
+        "discuss",
+        "mistake",
+        "speakers",
+        "confident",
+        "afraid",
+        "silent"
+      ],
+      "zh": "每周四下午，我们班都会举办二十分钟的英语角。学生们围成小圈，讨论兴趣爱好或最喜欢的书等简单话题。当有人犯错时，没有人嘲笑。相反，大家都会鼓掌鼓励害羞的发言者。每周说一点让我们变得自信多了。",
+      "why": [
+        "与 sit 并列的一般现在时，“讨论”话题用 discuss。",
+        "make a mistake 为固定搭配，“犯错误”。",
+        "encourage shy speakers 表示“鼓励害羞的发言者”。",
+        "more confident 表示“更自信”。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-024",
+      "type": "fill",
+      "title": "Saving Old Newspapers",
+      "topic": "environment",
+      "difficulty": "基础",
+      "knowledgePoint": "动词、名词与副词",
+      "parts": [
+        "At our home, we never throw old newspapers into the rubbish bin right away. Instead, we stack them ",
+        " in a dry corner of the balcony. Once a month, we tie them up and ",
+        " them to a nearby recycling station. Sometimes we also use clean newspaper sheets to ",
+        " glass windows. Small habits turn waste into ",
+        " things."
+      ],
+      "answers": [
+        "neatly",
+        "carry",
+        "clean",
+        "useful"
+      ],
+      "bank": [
+        "neatly",
+        "carry",
+        "clean",
+        "useful",
+        "messy",
+        "break"
+      ],
+      "zh": "在我们家，从不把旧报纸直接扔进垃圾桶。相反，我们把它们整齐地叠放在阳台干燥的角落。每月一次，我们把报纸捆好送到附近的回收站。有时我们还会用干净的报纸擦玻璃窗。小习惯能把废品变成有用的东西。",
+      "why": [
+        "修饰动词 stack 表示“整齐地叠放”，用副词 neatly。",
+        "与 tie 并列，“搬运/送到”回收站用 carry。",
+        "use... to clean... 表示“用……来擦洗……”。",
+        "修饰 things 表示“有用的东西”，用 useful。"
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "FL-R-025",
+      "type": "fill",
+      "title": "A Kind Bus Driver",
+      "topic": "community",
+      "difficulty": "中考",
+      "knowledgePoint": "动词、形容词与代词",
+      "parts": [
+        "Yesterday evening, an elderly man got on the bus carrying two heavy bags. Seeing that all seats were ",
+        ", a young girl stood up at once to offer hers. The driver waited ",
+        " until the old man sat down safely before starting the bus. Several passengers smiled at the ",
+        " scene. Kindness often begins with a ",
+        " action."
+      ],
+      "answers": [
+        "taken",
+        "patiently",
+        "warm",
+        "small"
+      ],
+      "bank": [
+        "taken",
+        "patiently",
+        "warm",
+        "small",
+        "empty",
+        "angrily"
+      ],
+      "zh": "昨天傍晚，一位老人提着两个沉重的袋子上了公交车。看到所有座位都已坐满，一位年轻女孩立刻起身让座。司机耐心地等老人坐稳后才发动公交车。几位乘客对这一温暖的画面露出了微笑。善意往往始于一个微小的举动。",
+      "why": [
+        "all seats were taken 表示“所有座位都被占了/坐满了”。",
+        "修饰动词 waited 表示“耐心地等待”，用副词 patiently。",
+        "修饰 scene 表示“温暖的画面”，用 warm。",
+        "a small action 表示“一个微小的举动”。"
       ],
       "reviewed": true
     }

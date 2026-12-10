@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "readings",
-  "version": "2026.12.09.1",
-  "updatedAt": "2026-12-09T06:00:00+08:00",
+  "version": "2026.12.11.1",
+  "updatedAt": "2026-12-11T06:00:00+08:00",
   "items": [
     {
       "id": "RD-R-001",
@@ -47,6 +47,1110 @@
           ],
           "answer": 2,
           "why": "原文第三句提到：thirty students volunteered to bring their favourite storybooks from home。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-002",
+      "type": "reading",
+      "title": "A Solar Lamp Project in Turpan",
+      "topic": "science",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与推理判断",
+      "passage": "During a summer science camp in Turpan, a group of Grade 9 students noticed that a community garden had no lights after sunset. Because Turpan enjoys plenty of sunshine throughout the year, the students designed small solar lamps using recycled plastic bottles and low-cost solar panels. At first, two lamps stopped working on windy nights because their stands were too light. The team then added sandbags at the bottom to keep them steady. Soon, eight bright lamps lit the garden path safely, allowing elderly neighbours to walk and chat comfortably in the evening.",
+      "zh": "在吐鲁番的一次暑期科学营中，一群九年级学生注意到社区花园在日落后没有照明。由于吐鲁番全年日照充足，学生们利用回收塑料瓶和低成本太阳能板设计了小型太阳能灯。起初，有两盏灯在刮风的夜晚停止工作，因为底座太轻。团队随后在底部加上沙袋以保持稳固。很快，八盏明亮的灯照亮了花园小路，让老年邻居晚上能够舒适地散步和聊天。",
+      "qs": [
+        {
+          "q": "Why did the students choose solar energy for the garden lamps?",
+          "choices": [
+            "Because Turpan has rich sunshine all year",
+            "Because solar panels were given for free",
+            "Because the garden had no paths",
+            "Because wind power was banned"
+          ],
+          "answer": 0,
+          "why": "原文第二句指出：Because Turpan enjoys plenty of sunshine throughout the year。"
+        },
+        {
+          "q": "What problem happened to two lamps at first?",
+          "choices": [
+            "They were too bright for neighbours",
+            "Their stands were too light in the wind",
+            "Their bottles were broken by children",
+            "They could not charge in summer"
+          ],
+          "answer": 1,
+          "why": "原文第三句提到：two lamps stopped working on windy nights because their stands were too light。"
+        },
+        {
+          "q": "How did the students solve the problem?",
+          "choices": [
+            "By moving the lamps indoors",
+            "By buying expensive metal poles",
+            "By adding sandbags at the bottom",
+            "By turning off the lights early"
+          ],
+          "answer": 2,
+          "why": "原文第四句明确说明：The team then added sandbags at the bottom to keep them steady。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-003",
+      "type": "reading",
+      "title": "The Silk Road Paper Workshop",
+      "topic": "culture",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与主旨大意",
+      "passage": "Last Saturday, our class visited a traditional paper-making workshop near Kashgar. An experienced craftsman showed us how local mulberry bark is soaked, boiled, and pressed into thin sheets of paper. Unlike modern machine-made paper, this handmade paper feels soft yet stays strong for hundreds of years. Each student tried lifting a wooden screen from the water tank to form a sheet. Mine tore at the corner the first time, but with the craftsman's patient guidance, I succeeded on my second try. The visit helped us understand why traditional skills deserve both respect and modern protection.",
+      "zh": "上周六，我们班参观了喀什附近的一家传统造纸作坊。一位经验丰富的工匠向我们展示了当地桑树皮如何经过浸泡、蒸煮并压制成薄纸。与现代机器造纸不同，这种手工纸手感柔软，却能保存数百年依然坚韧。每位学生都尝试从水槽中提起木帘抄出一张纸。我第一次在边角处撕破了，但在工匠耐心的指导下，第二次成功了。这次参观让我们明白为什么传统技艺既值得尊重，也需要现代保护。",
+      "qs": [
+        {
+          "q": "What material is used to make the traditional paper in the workshop?",
+          "choices": [
+            "Old newspapers",
+            "Local mulberry bark",
+            "Dry desert grass",
+            "Cotton clothes"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：how local mulberry bark is soaked, boiled, and pressed into thin sheets of paper。"
+        },
+        {
+          "q": "What is special about this handmade paper?",
+          "choices": [
+            "It is cheaper than machine-made paper",
+            "It feels soft and lasts for centuries",
+            "It can only be used for painting",
+            "It dissolves quickly in water"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：this handmade paper feels soft yet stays strong for hundreds of years。"
+        },
+        {
+          "q": "What did the writer learn from the visit?",
+          "choices": [
+            "Machine-made paper should be stopped",
+            "Paper-making is too difficult for students",
+            "Traditional skills need respect and protection",
+            "Only old craftsmen can learn the skill"
+          ],
+          "answer": 2,
+          "why": "原文最后一句总结：traditional skills deserve both respect and modern protection。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-004",
+      "type": "reading",
+      "title": "Learning to Manage Screen Time",
+      "topic": "health",
+      "difficulty": "拔高",
+      "knowledgePoint": "推理判断与主旨归纳",
+      "passage": "Many middle school students use tablets or phones to look up words and watch study videos. However, spending too much time on screens late at night can make it harder to fall asleep and reduce focus the next morning. Last month, Class 3 tried a simple '20-20-20' habit during homework hours: every twenty minutes, students looked at something twenty feet away for twenty seconds. They also kept phones outside the bedroom after 10 p.m. Three weeks later, most students reported fewer tired eyes and better concentration during morning classes.",
+      "zh": "许多中学生用平板或手机查单词和看学习视频。然而，深夜花太多时间看屏幕会让人更难入睡，并降低第二天早上的专注力。上个月，三班在写作业期间尝试了一个简单的“20-20-20”习惯：每二十分钟，看向二十英尺外的物体二十秒。他们还在晚上十点后把手机放在卧室外。三周后，大多数学生反馈眼睛疲劳减少，早课注意力更集中了。",
+      "qs": [
+        {
+          "q": "What problem can late-night screen use cause according to the passage?",
+          "choices": [
+            "It makes homework shorter",
+            "It harms sleep and next-day focus",
+            "It damages tablet batteries",
+            "It stops students from reading paper books"
+          ],
+          "answer": 1,
+          "why": "原文第二句指出：can make it harder to fall asleep and reduce focus the next morning。"
+        },
+        {
+          "q": "In the '20-20-20' habit, what do students do every twenty minutes?",
+          "choices": [
+            "Drink twenty millilitres of water",
+            "Rest their eyes by looking far away for 20 seconds",
+            "Walk around the classroom for 20 minutes",
+            "Turn off all lights for 20 seconds"
+          ],
+          "answer": 1,
+          "why": "原文第三句说明：every twenty minutes, students looked at something twenty feet away for twenty seconds。"
+        },
+        {
+          "q": "What is the main purpose of this passage?",
+          "choices": [
+            "To warn students never to use tablets",
+            "To introduce practical ways to protect eyes and focus",
+            "To advertise a new study app",
+            "To compare bedrooms and classrooms"
+          ],
+          "answer": 1,
+          "why": "全文围绕合理管理屏幕时间、保护视力和提升专注力的实用做法展开。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-005",
+      "type": "reading",
+      "title": "A Book-Sharing Shelf at the Bus Stop",
+      "topic": "community",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与词义猜测",
+      "passage": "At a busy bus stop near Green Park, passengers used to stare at their phones while waiting. Last spring, a retired teacher built a small wooden shelf under the shelter and placed thirty donated books on it. A short sign read: 'Take a book, leave a book, or return it next time.' At first, people were unsure whether the shelf would stay tidy. Months later, not only were the books well cared for, but neighbours also added magazines and children's picture books. Waiting for the bus has become a pleasant reading moment.",
+      "zh": "在绿园附近一个繁忙的公交站，乘客过去等车时常低头看手机。去年春天，一位退休教师在候车亭下搭了一个小木架，放上三十本捐赠的书。一块简短的牌子写着：“带走一本书，留下一本书，或下次归还。”起初，人们不确定书架能否保持整洁。几个月后，书籍不仅被爱护得很好，邻居们还添了杂志和儿童绘本。等车变成了愉快的阅读时光。",
+      "qs": [
+        {
+          "q": "Who set up the book-sharing shelf at the bus stop?",
+          "choices": [
+            "A bus driver",
+            "A retired teacher",
+            "A bookstore owner",
+            "A primary student"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：a retired teacher built a small wooden shelf under the shelter。"
+        },
+        {
+          "q": "How many donated books were placed on the shelf at first?",
+          "choices": [
+            "Twenty",
+            "Thirty",
+            "Forty",
+            "Fifty"
+          ],
+          "answer": 1,
+          "why": "原文第二句明确写明：placed thirty donated books on it。"
+        },
+        {
+          "q": "What happened to the shelf a few months later?",
+          "choices": [
+            "All the books disappeared",
+            "The shelf was removed",
+            "Neighbours kept it tidy and added more books",
+            "Passengers stopped taking the bus"
+          ],
+          "answer": 2,
+          "why": "原文最后两句指出：the books were well cared for, and neighbours also added magazines and children's picture books。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-006",
+      "type": "reading",
+      "title": "The Karez Water Museum",
+      "topic": "culture",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与推理判断",
+      "passage": "During the autumn holiday, our class visited the Karez Water Museum in Turpan. An underground channel system built centuries ago still carries melted snow water from the Tianshan Mountains to dry farmland without using any electricity. Because the water flows underground, very little is lost to the hot desert sun. Our guide showed us a wooden model of the vertical wells used to clean the channels. Many students were amazed by how ancient engineers combined simple tools with careful planning to turn desert land into green vineyards.",
+      "zh": "秋假期间，我们班参观了吐鲁番的坎儿井博物馆。数世纪前修建的地下渠系至今无需任何电力，就能把天山融水输送到干旱农田。由于水流位于地下，在炎热的沙漠阳光下几乎不会蒸发损失。讲解员向我们展示了用于清理水渠的竖井木制模型。许多学生惊叹于古代工程师如何将简单工具与周密规划结合，把荒漠变成绿色葡萄园。",
+      "qs": [
+        {
+          "q": "Where does the water in the Karez system come from?",
+          "choices": [
+            "Underground sea water",
+            "Melted snow from the Tianshan Mountains",
+            "Rain collected on roofs",
+            "Nearby city lakes"
+          ],
+          "answer": 1,
+          "why": "原文第二句指出：carries melted snow water from the Tianshan Mountains。"
+        },
+        {
+          "q": "Why do the channels run underground?",
+          "choices": [
+            "To hide the water from tourists",
+            "To use less electricity",
+            "To stop the desert sun from drying the water",
+            "To make the wells deeper"
+          ],
+          "answer": 2,
+          "why": "原文第三句解释：Because the water flows underground, very little is lost to the hot desert sun。"
+        },
+        {
+          "q": "What impressed the students most?",
+          "choices": [
+            "Modern electric pumps",
+            "The combination of simple tools and smart planning",
+            "Free grapes at the gate",
+            "The size of the museum shop"
+          ],
+          "answer": 1,
+          "why": "原文最后一句提到：amazed by how ancient engineers combined simple tools with careful planning。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-007",
+      "type": "reading",
+      "title": "A Silent Library Hour",
+      "topic": "school",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与主旨大意",
+      "passage": "Every Tuesday afternoon, our school library holds a forty-minute 'Silent Reading Hour'. During this period, phones must stay in lockers, and students choose any paper book or magazine they like. At first, a few boys found it hard to sit quietly without checking messages. After three weeks, however, even the liveliest students began looking forward to Tuesday afternoons. Our librarian noticed that borrowing rates doubled within two months, and many students started recommending favourite novels to one another after class.",
+      "zh": "每周二下午，我们学校图书馆都会举办四十分钟的“静读时间”。在此期间，手机必须留在储物柜里，学生可以任选自己喜欢的纸质书或杂志。起初，几个男生觉得不看消息安静坐着很难。然而三周后，连最活泼的学生也开始期待周二下午。图书管理员注意到，两个月内借阅率翻了一番，许多学生下课后开始互相推荐喜欢的小说。",
+      "qs": [
+        {
+          "q": "How long does the Silent Reading Hour last?",
+          "choices": [
+            "Twenty minutes",
+            "Thirty minutes",
+            "Forty minutes",
+            "Sixty minutes"
+          ],
+          "answer": 2,
+          "why": "原文第一句明确提到：a forty-minute 'Silent Reading Hour'。"
+        },
+        {
+          "q": "Where are phones kept during the activity?",
+          "choices": [
+            "On the reading tables",
+            "In lockers",
+            "In teachers' offices",
+            "At home"
+          ],
+          "answer": 1,
+          "why": "原文第二句指出：phones must stay in lockers。"
+        },
+        {
+          "q": "What happened two months later?",
+          "choices": [
+            "Students stopped visiting the library",
+            "Borrowing rates doubled",
+            "Magazines were removed",
+            "The activity was cancelled"
+          ],
+          "answer": 1,
+          "why": "原文最后一句提到：borrowing rates doubled within two months。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-008",
+      "type": "reading",
+      "title": "The Weekend Market Helpers",
+      "topic": "community",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与情感态度",
+      "passage": "On Sunday mornings, a farmers' market near Red Hill becomes very busy. Some elderly shoppers find it tiring to carry heavy bags of melons and vegetables up the steps. Last month, twelve middle school students formed a volunteer team with small folding carts. Wearing bright green vests, they waited near the market exit and offered free help to anyone in need. One grandmother tried to give them money, but the students politely refused and said helping neighbours was the best reward. The market manager later set up a resting bench for the team.",
+      "zh": "每周日上午，红山附近的一个农贸市场都会非常热闹。一些老年顾客觉得拎着沉重的瓜果蔬菜上台阶很累。上个月，十二名中学生带着小型折叠推车组成了一支志愿队。他们穿着亮绿色马甲，在市场出口附近等候，为有需要的人提供免费帮助。一位奶奶想给他们钱，但学生们礼貌地拒绝了，说帮助邻居就是最好的回报。市场管理员后来还为志愿队设置了休息长椅。",
+      "qs": [
+        {
+          "q": "What did the student volunteers bring to help shoppers?",
+          "choices": [
+            "Plastic bags",
+            "Small folding carts",
+            "Bicycles",
+            "Umbrellas"
+          ],
+          "answer": 1,
+          "why": "原文第三句说明：formed a volunteer team with small folding carts。"
+        },
+        {
+          "q": "Why did the students refuse the grandmother's money?",
+          "choices": [
+            "They were not allowed to enter the market",
+            "The money was not enough",
+            "They felt helping neighbours was reward enough",
+            "They had already been paid by the manager"
+          ],
+          "answer": 2,
+          "why": "原文倒数第二句提到：said helping neighbours was the best reward。"
+        },
+        {
+          "q": "What did the market manager do for the team?",
+          "choices": [
+            "Bought them green vests",
+            "Set up a resting bench",
+            "Gave them free melons",
+            "Closed the market steps"
+          ],
+          "answer": 1,
+          "why": "原文最后一句指出：set up a resting bench for the team。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-009",
+      "type": "reading",
+      "title": "Why Bees Matter to Orchards",
+      "topic": "nature",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与因果推理",
+      "passage": "In spring, apple and pear orchards in Ili look like seas of white blossoms. Fruit growers know that a good autumn harvest depends heavily on wild bees and honeybees. When bees fly from flower to flower for sweet nectar, they carry pollen that helps trees produce fruit. In recent years, warmer springs sometimes arrived before bees became active. To protect both insects and harvests, local farmers began planting wildflower strips between tree rows and reducing chemical sprays. As a result, bee numbers recovered and fruit quality improved.",
+      "zh": "春天，伊犁的苹果园和梨园宛如白色的花海。果农们知道，秋天的丰收很大程度上依赖野生蜜蜂和家养蜜蜂。当蜜蜂在花朵间采食花蜜时，它们传播花粉，帮助果树结果。近年来，提前到来的暖春有时比蜜蜂活跃得更早。为了同时保护昆虫和收成，当地果农开始在树行间种植野花带，并减少化学喷雾。结果，蜜蜂数量回升，水果品质也提高了。",
+      "qs": [
+        {
+          "q": "What do bees help fruit trees do when collecting nectar?",
+          "choices": [
+            "Grow taller leaves",
+            "Carry pollen to produce fruit",
+            "Keep birds away",
+            "Save underground water"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：they carry pollen that helps trees produce fruit。"
+        },
+        {
+          "q": "How did local farmers help protect bees?",
+          "choices": [
+            "By cutting down old apple trees",
+            "By planting wildflower strips and using fewer chemicals",
+            "By moving orchards indoors",
+            "By picking blossoms early"
+          ],
+          "answer": 1,
+          "why": "原文倒数第二句提到：planting wildflower strips between tree rows and reducing chemical sprays。"
+        },
+        {
+          "q": "What was the result of the farmers' action?",
+          "choices": [
+            "Fewer people visited orchards",
+            "Bee numbers recovered and fruit improved",
+            "Spring arrived later",
+            "Nectar became bitter"
+          ],
+          "answer": 1,
+          "why": "原文最后一句明确说明：bee numbers recovered and fruit quality improved。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-010",
+      "type": "reading",
+      "title": "A Homemade Weather Bottle",
+      "topic": "science",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与科学探究",
+      "passage": "In our physics club, Mr. Chen showed us how to make a simple barometer using a glass jar, a balloon, a drinking straw, and a piece of card. We stretched the balloon tightly over the jar mouth and taped one end of the straw to its centre. When air pressure outside rose, the balloon dipped slightly and the straw tip pointed higher on the card. By recording the straw's position every morning for two weeks, we noticed that sudden drops often came a few hours before windy or rainy weather.",
+      "zh": "在物理社团里，陈老师教我们用玻璃罐、气球、吸管和一张卡片制作简易气压计。我们把气球紧紧蒙在罐口，并将吸管一端粘在气球中心。当外界气压升高时，气球略微下陷，吸管尖端在卡片上指向更高处。通过连续两周每天早晨记录吸管位置，我们发现指针突然下降往往出现在刮风或下雨前的几个小时。",
+      "qs": [
+        {
+          "q": "Which materials were used to build the simple barometer?",
+          "choices": [
+            "A glass jar, balloon, straw, and card",
+            "A battery, wire, and bulb",
+            "A wooden box and mirror",
+            "A metal ruler and magnet"
+          ],
+          "answer": 0,
+          "why": "原文第一句列出了材料：a glass jar, a balloon, a drinking straw, and a piece of card。"
+        },
+        {
+          "q": "What happened when outside air pressure rose?",
+          "choices": [
+            "The jar broke",
+            "The straw tip pointed higher on the card",
+            "The balloon flew away",
+            "Rain started immediately"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：the balloon dipped slightly and the straw tip pointed higher on the card。"
+        },
+        {
+          "q": "What did sudden drops on the card usually signal?",
+          "choices": [
+            "Sunny mornings",
+            "Windy or rainy weather soon",
+            "Higher room temperature",
+            "Broken tape"
+          ],
+          "answer": 1,
+          "why": "原文最后一句提到：sudden drops often came a few hours before windy or rainy weather。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-011",
+      "type": "reading",
+      "title": "The School Lost-and-Found App",
+      "topic": "technology",
+      "difficulty": "拔高",
+      "knowledgePoint": "细节理解与推理判断",
+      "passage": "Every term, dozens of water bottles, gloves, and keys piled up in our school's lost-and-found box. Most owners never checked the box because it was locked after 5 p.m. Last winter, two Grade 9 students built a simple offline webpage on the library computer. Whenever a lost item was brought in, a student helper took a photo and tagged it with the date and building name. Students could search by keyword during lunch break. Within one month, over seventy percent of lost items were returned to their owners.",
+      "zh": "每学期，学校失物招领箱里都会堆满几十个水杯、手套和钥匙。大多数失主从不去翻箱子，因为下午五点后就上锁了。去年冬天，两名九年级学生在图书馆电脑上搭建了一个简单的离线网页。每当有人送来失物，学生助手就拍照并标上日期和教学楼名称。学生可以在午休时按关键词搜索。一个月内，超过百分之七十的失物物归原主。",
+      "qs": [
+        {
+          "q": "Why did few students check the old lost-and-found box?",
+          "choices": [
+            "It was hidden in the basement",
+            "It was locked after 5 p.m.",
+            "It cost money to open",
+            "Only teachers could touch it"
+          ],
+          "answer": 1,
+          "why": "原文第二句说明：because it was locked after 5 p.m.。"
+        },
+        {
+          "q": "How could students find their lost things on the new webpage?",
+          "choices": [
+            "By paying a small fee",
+            "By searching with keywords during lunch break",
+            "By calling the police",
+            "By posting on social media"
+          ],
+          "answer": 1,
+          "why": "原文倒数第二句提到：Students could search by keyword during lunch break。"
+        },
+        {
+          "q": "How effective was the webpage in its first month?",
+          "choices": [
+            "Over 70% of items were returned",
+            "No items were claimed",
+            "Only books were returned",
+            "The library computer broke"
+          ],
+          "answer": 0,
+          "why": "原文最后一句指出：over seventy percent of lost items were returned to their owners。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-012",
+      "type": "reading",
+      "title": "Biking Along the Greenway",
+      "topic": "health",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与生活方式",
+      "passage": "Last year, our city built a twelve-kilometre greenway beside the river. Cars and motorbikes are not allowed on the path, making it safe for walkers and cyclists. Every Sunday morning, my father and I ride from the stone bridge to the botanical garden. Along the way, we pass willow trees, exercise corners, and clean rest stations with drinking water. My father used to spend weekends sitting in front of the television, but now he says cycling in fresh air gives him energy for the whole week.",
+      "zh": "去年，我们城市在河边修建了一条十二公里长的绿道。汽车和摩托车禁止进入这条通道，使步行者和骑行者都很安全。每周日上午，我和父亲都会从石桥骑车到植物园。沿途我们会经过柳树、健身角和提供饮用水的干净休息站。父亲过去周末常坐在电视机前，但现在他说在新鲜空气中骑行能让他一整周都充满活力。",
+      "qs": [
+        {
+          "q": "How long is the new greenway beside the river?",
+          "choices": [
+            "Two kilometres",
+            "Five kilometres",
+            "Twelve kilometres",
+            "Twenty kilometres"
+          ],
+          "answer": 2,
+          "why": "原文第一句指出：a twelve-kilometre greenway beside the river。"
+        },
+        {
+          "q": "Why is the greenway safe for cyclists?",
+          "choices": [
+            "It has traffic lights every ten metres",
+            "Cars and motorbikes are not allowed",
+            "Only adults can enter",
+            "It is indoors"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：Cars and motorbikes are not allowed on the path。"
+        },
+        {
+          "q": "How has the greenway changed the father's weekends?",
+          "choices": [
+            "He watches more television",
+            "He feels energetic from cycling outdoors",
+            "He drives to work faster",
+            "He stopped exercising"
+          ],
+          "answer": 1,
+          "why": "原文最后一句说明：cycling in fresh air gives him energy for the whole week。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-013",
+      "type": "reading",
+      "title": "A Letter From a Former Student",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "主旨归纳与情感态度",
+      "passage": "On Teachers' Day, Ms. Zhang received a handwritten letter from Yang Ming, who graduated five years ago. In middle school, Yang Ming was shy and afraid of reading English aloud in class. Ms. Zhang never forced him to speak in front of everyone at first; instead, she invited him to read short paragraphs to her after class and praised every clear sentence. Slowly, he gained confidence and later joined the university debate club. In the letter, Yang Ming wrote that patience can open doors that pressure keeps closed.",
+      "zh": "教师节那天，张老师收到五年前毕业的学生杨明寄来的一封手写信。初中时，杨明性格内向，害怕在班上大声朗读英语。张老师起初从不强迫他在全班面前发言，而是邀请他课后读几段短文给自己听，并表扬每一个清晰的句子。渐渐地，他建立了信心，后来还加入了大学辩论社。杨明在信中写道：耐心能够打开压力紧闭的那扇门。",
+      "qs": [
+        {
+          "q": "What problem did Yang Ming have in middle school?",
+          "choices": [
+            "He disliked writing letters",
+            "He was shy and afraid of reading English aloud",
+            "He often arrived late",
+            "He could not find the library"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：Yang Ming was shy and afraid of reading English aloud in class。"
+        },
+        {
+          "q": "How did Ms. Zhang help him gain confidence?",
+          "choices": [
+            "By giving him extra homework",
+            "By letting him read to her after class and praising progress",
+            "By asking his parents to punish him",
+            "By moving him to another class"
+          ],
+          "answer": 1,
+          "why": "原文第三句说明：invited him to read short paragraphs to her after class and praised every clear sentence。"
+        },
+        {
+          "q": "What does Yang Ming's closing sentence mean?",
+          "choices": [
+            "Pressure works better than kindness",
+            "Patience helps learners grow where pressure fails",
+            "Students should never join debate clubs",
+            "Letters are better than emails"
+          ],
+          "answer": 1,
+          "why": "最后一句强调“耐心能打开压力紧闭的门”，说明耐心比施压更能帮助学生成长。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-014",
+      "type": "reading",
+      "title": "Sorting Waste at Home",
+      "topic": "environment",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与环保习惯",
+      "passage": "When our community introduced four-colour rubbish bins, many residents felt confused about where broken plates, used batteries, and wet tea leaves belonged. To make sorting easier, the neighbourhood committee printed a bright magnet chart for every fridge. Red stood for harmful waste like batteries, blue for recyclables, green for kitchen waste, and grey for other rubbish. Within two weeks, fewer bags were mixed together. My younger brother even became our family's 'sorting inspector', checking every bottle before throwing it away.",
+      "zh": "当社区推行四色垃圾桶时，许多居民不清楚碎盘子、废电池和湿茶叶该放哪里。为了让分类更容易，居委会为每家印制了彩色冰箱贴分类表。红色代表电池等有害垃圾，蓝色代表可回收物，绿色代表厨余垃圾，灰色代表其他垃圾。两周内，混装的垃圾袋明显减少。我弟弟甚至成了家里的“分类检查员”，每次扔瓶子前都要检查一遍。",
+      "qs": [
+        {
+          "q": "Which bin is for used batteries according to the chart?",
+          "choices": [
+            "Green",
+            "Blue",
+            "Red",
+            "Grey"
+          ],
+          "answer": 2,
+          "why": "原文第三句指出：Red stood for harmful waste like batteries。"
+        },
+        {
+          "q": "How did the committee help residents remember the rules?",
+          "choices": [
+            "By locking the bins",
+            "By giving every family a fridge magnet chart",
+            "By hiring inspectors for every house",
+            "By removing the grey bin"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：printed a bright magnet chart for every fridge。"
+        },
+        {
+          "q": "What role did the writer's younger brother take at home?",
+          "choices": [
+            "He cooked dinner",
+            "He checked waste sorting before throwing things away",
+            "He painted the bins",
+            "He collected old fridges"
+          ],
+          "answer": 1,
+          "why": "原文最后一句指出：checking every bottle before throwing it away。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-015",
+      "type": "reading",
+      "title": "Notes From a Debate Club",
+      "topic": "communication",
+      "difficulty": "拔高",
+      "knowledgePoint": "推理判断与主旨大意",
+      "passage": "Joining the school English debate club taught me that a good speaker must first be a good listener. In our first practice, I spent all my time preparing my own points and ignored what the other team was saying. As a result, my reply missed their main argument completely. Our coach reminded us to write down two key ideas from the other side before answering. When I tried that in the next match, my responses became sharper and more respectful, and our team won its first round.",
+      "zh": "加入学校英语辩论社让我明白，优秀的演讲者首先必须是耐心的倾听者。在第一次练习中，我把所有时间都用来准备自己的观点，忽略了对方在说什么。结果，我的回应完全偏离了对方的主论点。教练提醒我们在回答前先记下对方的两个核心观点。下一场比赛我照做后，我的回应既更有针对性又更有礼貌，我们队也赢下了第一轮。",
+      "qs": [
+        {
+          "q": "Why did the writer's first debate reply miss the point?",
+          "choices": [
+            "The microphone was broken",
+            "The writer ignored what the other team said",
+            "The topic was too easy",
+            "The coach stopped the match"
+          ],
+          "answer": 1,
+          "why": "原文第二、三句解释：ignored what the other team was saying. As a result, my reply missed their main argument completely。"
+        },
+        {
+          "q": "What advice did the coach give?",
+          "choices": [
+            "Speak louder than the other team",
+            "Write down two key ideas from the other side first",
+            "Memorise a longer speech",
+            "Never take notes"
+          ],
+          "answer": 1,
+          "why": "原文第四句提到：write down two key ideas from the other side before answering。"
+        },
+        {
+          "q": "What is the main lesson of the passage?",
+          "choices": [
+            "Listening carefully makes communication stronger",
+            "Winning is the only goal of debate",
+            "Preparing alone is enough",
+            "Debate clubs are only for fast speakers"
+          ],
+          "answer": 0,
+          "why": "首尾呼应，核心观点是认真倾听能让表达与沟通更有力。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-016",
+      "type": "reading",
+      "title": "The Solar Clock in the Courtyard",
+      "topic": "science",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与科学原理",
+      "passage": "Last autumn, our geography teacher helped Grade 9 students build a sundial in the school courtyard. We fixed a straight metal rod at an angle matching our city's latitude and marked the shadow's position every hour on a sunny day. At first, a few students noticed that the sundial time differed slightly from our wristwatches. The teacher explained that standard Beijing time is used across the whole country, while a sundial shows local solar time. Measuring the shadows made abstract geography lessons easy to see and remember.",
+      "zh": "去年秋天，地理老师帮九年级学生在校园庭院里做了一个日晷。我们在晴天按所在城市的纬度倾角固定了一根直金属棒，并每小时标记一次影子的位置。起初，有学生发现日晷时间与手表略有差异。老师解释说全国统一使用北京时间，而日晷显示的是当地太阳时。测量影子让抽象的地理知识变得直观好记。",
+      "qs": [
+        {
+          "q": "What did the students mark every hour on a sunny day?",
+          "choices": [
+            "Wind speed",
+            "The shadow's position",
+            "Air temperature",
+            "Rainfall"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：marked the shadow's position every hour on a sunny day。"
+        },
+        {
+          "q": "Why did the sundial time differ from wristwatches?",
+          "choices": [
+            "The metal rod was bent",
+            "Standard Beijing time differs from local solar time",
+            "The courtyard was too dark",
+            "Wristwatches ran too fast"
+          ],
+          "answer": 1,
+          "why": "原文第四句解释：standard Beijing time is used across the whole country, while a sundial shows local solar time。"
+        },
+        {
+          "q": "How did the activity help the students?",
+          "choices": [
+            "It made geography easier to understand",
+            "It replaced all classroom exams",
+            "It taught them how to repair watches",
+            "It shortened school hours"
+          ],
+          "answer": 0,
+          "why": "原文最后一句指出：made abstract geography lessons easy to see and remember。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-017",
+      "type": "reading",
+      "title": "A Quiet Corner for Elderly Readers",
+      "topic": "community",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与社会关爱",
+      "passage": "In our neighbourhood library, most chairs used to be low stools designed for young children. Some older residents found them uncomfortable and stopped staying long to read newspapers. Last month, the library staff rearranged the sunny south window area with wide armchairs, brighter lamps, and large-print magazines. They also placed reading glasses of three strengths at the desk for anyone who forgot theirs. Within weeks, more grandparents began spending peaceful mornings there, turning the south corner into the warmest part of the library.",
+      "zh": "在我们社区图书馆里，过去大多数椅子都是为小孩设计的矮凳。一些老年居民觉得不舒服，便不再久留看报。上个月，图书馆工作人员把阳光充足的南窗区重新布置，换上宽扶手椅、更亮的台灯和大字版杂志，还在服务台备了三种度数的老花镜。几周内，越来越多的爷爷奶奶开始在那里度过安静的早晨，让南角成了图书馆最温馨的地方。",
+      "qs": [
+        {
+          "q": "Why did older residents stop staying long at the library before?",
+          "choices": [
+            "There were no newspapers",
+            "The low stools were uncomfortable",
+            "The library closed in the morning",
+            "The windows were broken"
+          ],
+          "answer": 1,
+          "why": "原文第一、二句说明：low stools designed for young children... found them uncomfortable。"
+        },
+        {
+          "q": "What did the library place at the desk for convenience?",
+          "choices": [
+            "Free coffee",
+            "Reading glasses of three strengths",
+            "Umbrellas",
+            "Folding beds"
+          ],
+          "answer": 1,
+          "why": "原文第四句提到：placed reading glasses of three strengths at the desk。"
+        },
+        {
+          "q": "How did the change affect the south corner?",
+          "choices": [
+            "It became noisier",
+            "More grandparents enjoyed mornings there",
+            "Fewer children visited",
+            "Newspapers were removed"
+          ],
+          "answer": 1,
+          "why": "原文最后一句指出：more grandparents began spending peaceful mornings there。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-018",
+      "type": "reading",
+      "title": "The School Weather Bulletin",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与信息应用",
+      "passage": "Every morning at 7:45, two students from the geography club update a small chalkboard beside the school gate. They write the day's high and low temperatures, wind level, and a short reminder such as 'Bring an umbrella' or 'Wear a warm coat'. Before this bulletin appeared, many students forgot to check forecasts and got caught in sudden rain after afternoon PE classes. Now, checking the board has become a daily habit for both students and teachers, helping everyone plan outdoor activities more wisely.",
+      "zh": "每天早上 7:45，地理社的两名学生都会更新校门口旁的一块小黑板。他们写上当天的最高温、最低温、风力等级，以及“记得带伞”或“穿暖外套”等简短提醒。在这个公告板出现前，许多学生常忘看天气预报，下午体育课后淋到突如其来的雨。现在，看黑板成了师生每天的习惯，帮助大家更明智地安排户外活动。",
+      "qs": [
+        {
+          "q": "Who updates the weather chalkboard every morning?",
+          "choices": [
+            "School guards",
+            "Two students from the geography club",
+            "Class monitors",
+            "PE teachers"
+          ],
+          "answer": 1,
+          "why": "原文第一句提到：two students from the geography club update a small chalkboard。"
+        },
+        {
+          "q": "What problem happened before the bulletin appeared?",
+          "choices": [
+            "Students missed morning classes",
+            "Students got caught in sudden rain",
+            "The school gate opened late",
+            "Chalkboards were not allowed"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：forgot to check forecasts and got caught in sudden rain。"
+        },
+        {
+          "q": "What benefit does the chalkboard bring now?",
+          "choices": [
+            "It helps everyone plan outdoor activities wisely",
+            "It cancels all PE classes",
+            "It replaces mobile phones",
+            "It teaches students how to draw"
+          ],
+          "answer": 0,
+          "why": "原文最后一句说明：helping everyone plan outdoor activities more wisely。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-019",
+      "type": "reading",
+      "title": "Repairing Broken Books Together",
+      "topic": "school",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与爱护公物",
+      "passage": "By the end of each term, popular storybooks in our class corner often had loose covers or torn pages. Instead of throwing them away, our monitor invited an art teacher to teach a forty-minute book-mending workshop. Students learned how to use paper tape—never shiny plastic tape, which turns yellow over time—to strengthen weak spines and smooth folded corners. In one afternoon, twenty-six worn books looked neat again. Students also realised that taking care of shared books saves money and lets more classes enjoy them.",
+      "zh": "每到期末，我们班图书角里受欢迎的故事书常出现封皮松动或书页撕破的情况。班长没有把书扔掉，而是请美术老师教了一节四十分钟的修书课。学生们学会用纸胶带——而不用时间久了会发黄的透明塑料胶带——来加固书脊、抚平折角。一个下午，二十六本破旧的书又变得整洁了。学生们也意识到，爱护共用书籍既省钱又能让更多班级阅读。",
+      "qs": [
+        {
+          "q": "Why did the class avoid using shiny plastic tape?",
+          "choices": [
+            "It is too expensive",
+            "It turns yellow over time",
+            "It cannot stick to paper",
+            "It smells bad"
+          ],
+          "answer": 1,
+          "why": "原文第三句括号中解释：never shiny plastic tape, which turns yellow over time。"
+        },
+        {
+          "q": "How many worn books were repaired in one afternoon?",
+          "choices": [
+            "Sixteen",
+            "Twenty",
+            "Twenty-six",
+            "Forty"
+          ],
+          "answer": 2,
+          "why": "原文第四句提到：twenty-six worn books looked neat again。"
+        },
+        {
+          "q": "What did students learn from the workshop?",
+          "choices": [
+            "Old books should be replaced every month",
+            "Taking care of shared books saves resources",
+            "Only art teachers can mend books",
+            "Plastic tape is the strongest"
+          ],
+          "answer": 1,
+          "why": "原文最后一句指出：taking care of shared books saves money and lets more classes enjoy them。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-020",
+      "type": "reading",
+      "title": "From Desert Sand to Green Apples",
+      "topic": "environment",
+      "difficulty": "拔高",
+      "knowledgePoint": "细节理解与环保主题",
+      "passage": "Thirty years ago, the area around Aksu faced frequent spring sandstorms that covered roads and damaged crops. Local families and foresters began planting hardy poplar and apple trees along the windward edges of the town. At first, young trees struggled in the dry soil, so workers dug narrow irrigation ditches and covered the roots with straw to hold moisture. Years of steady care turned barren land into green shelterbelts. Today, the belt not only blocks wind and sand, but also produces sweet apples that support local farmers.",
+      "zh": "三十年前，阿克苏周边地区春季常遭遇沙尘暴，掩埋道路并损毁庄稼。当地居民和林业工作者开始在城镇迎风边缘种植耐旱的杨树和苹果树。起初，幼树在干旱土壤中难以成活，工人们便挖出窄灌溉渠，并用稻草覆盖树根以保持水分。多年的悉心照料把荒地变成了绿色防护林。如今，林带不仅挡风固沙，还产出甜美的苹果，增加了当地农民的收入。",
+      "qs": [
+        {
+          "q": "What problem did Aksu face thirty years ago?",
+          "choices": [
+            "Heavy floods",
+            "Frequent spring sandstorms",
+            "Cold winters",
+            "Too much rain"
+          ],
+          "answer": 1,
+          "why": "原文第一句提到：faced frequent spring sandstorms。"
+        },
+        {
+          "q": "Why did workers cover tree roots with straw?",
+          "choices": [
+            "To keep moisture in the dry soil",
+            "To attract wild birds",
+            "To make the trees look neat",
+            "To stop people from walking"
+          ],
+          "answer": 0,
+          "why": "原文第三句解释：covered the roots with straw to hold moisture。"
+        },
+        {
+          "q": "What two benefits does the green belt bring today?",
+          "choices": [
+            "It blocks sandstorms and produces sweet apples",
+            "It brings snow and builds roads",
+            "It replaces farms with factories",
+            "It stops all wind completely"
+          ],
+          "answer": 0,
+          "why": "原文最后一句指出：blocks wind and sand, but also produces sweet apples that support local farmers。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-021",
+      "type": "reading",
+      "title": "Why We Keep a Learning Log",
+      "topic": "school",
+      "difficulty": "中考",
+      "knowledgePoint": "推理判断与学习方法",
+      "passage": "When Grade 9 students prepare for final exams, many feel busy all day yet unsure about what they actually mastered. Last term, our English teacher asked us to spend three minutes every evening writing a two-line learning log: one thing understood well today, and one question still unclear. At first, I thought three minutes would waste study time. After a month, however, looking back at my log showed clear patterns—I kept mixing up 'since' and 'for'. Fixing that single habit raised my grammar score noticeably.",
+      "zh": "九年级学生备战期末考时，许多人整天忙碌却不清楚自己到底掌握了什么。上学期，英语老师让我们每晚花三分钟写两行学习日志：今天掌握得很好的一件事，以及仍然不清楚的一个问题。起初我觉得三分钟会浪费学习时间。然而一个月后，翻看日志让我看清了规律——我总是把 since 和 for 弄混。改掉这一个习惯后，我的语法成绩明显提高了。",
+      "qs": [
+        {
+          "q": "How long did the teacher ask students to spend on the daily log?",
+          "choices": [
+            "One minute",
+            "Three minutes",
+            "Ten minutes",
+            "Thirty minutes"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：spend three minutes every evening writing a two-line learning log。"
+        },
+        {
+          "q": "What pattern did the writer discover from the log?",
+          "choices": [
+            "Forgetting to bring textbooks",
+            "Mixing up 'since' and 'for'",
+            "Writing too slowly",
+            "Missing morning classes"
+          ],
+          "answer": 1,
+          "why": "原文第四句指出：I kept mixing up 'since' and 'for'。"
+        },
+        {
+          "q": "What is the main message of the passage?",
+          "choices": [
+            "Short daily reflection helps target weak points",
+            "Long study hours are always enough",
+            "Grammar logs should be written once a year",
+            "Three minutes is too long for homework"
+          ],
+          "answer": 0,
+          "why": "全文说明每天简短复盘能精准发现薄弱点并提升成绩。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-022",
+      "type": "reading",
+      "title": "The Night Market Recycling Bin",
+      "topic": "community",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与环保实践",
+      "passage": "A popular night market in our city attracts hundreds of visitors every evening, leaving behind many bamboo skewers and plastic drink cups. To keep the street clean without slowing down busy stalls, local volunteers designed a two-part bin: a narrow metal tube on the left for wooden skewers, and a wide basket on the right for cups and bottles. Clear picture signs above each opening showed visitors where each item belonged. Within one week, cleaners reported that sorting time dropped by half and fewer skewers tore the rubbish bags.",
+      "zh": "我们城市一个热闹的夜市每晚吸引数百名游客，也留下了许多竹签和塑料饮料杯。为了在不影响摊位忙碌营业的情况下保持街道整洁，当地志愿者设计了一种双格垃圾桶：左边是窄金属管用于放木签，右边是宽篮子用于放杯子和瓶子。每个开口上方清晰的图示提醒游客投放位置。一周内，保洁员反馈分拣时间减少了一半，竹签划破垃圾袋的情况也大大减少。",
+      "qs": [
+        {
+          "q": "Why did volunteers add a narrow metal tube on the left?",
+          "choices": [
+            "For glass bottles",
+            "For wooden skewers",
+            "For paper napkins",
+            "For rainwater"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：a narrow metal tube on the left for wooden skewers。"
+        },
+        {
+          "q": "How did visitors know where to put each item?",
+          "choices": [
+            "Volunteers shouted rules",
+            "Clear picture signs were placed above each opening",
+            "Stall owners sorted everything",
+            "Bins played recorded messages"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：Clear picture signs above each opening showed visitors where each item belonged。"
+        },
+        {
+          "q": "What was one result of the new bin design?",
+          "choices": [
+            "Fewer skewers tore the rubbish bags",
+            "Fewer visitors came to the market",
+            "Cleaners worked twice as long",
+            "Drinks became more expensive"
+          ],
+          "answer": 0,
+          "why": "原文最后一句提到：sorting time dropped by half and fewer skewers tore the rubbish bags。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-023",
+      "type": "reading",
+      "title": "Learning First Aid at School",
+      "topic": "safety",
+      "difficulty": "中考",
+      "knowledgePoint": "细节理解与安全常识",
+      "passage": "Last Friday afternoon, a doctor from the city hospital visited our school to teach basic first aid. Instead of only showing slides, she brought practice models and bandages so every student could try. We learned how to clean a small cut with clean water before covering it, and why ice wrapped in a cloth helps a twisted ankle. She also reminded us never to move an injured person carelessly before trained adults arrive. Knowing calm, practical steps turned fear into confidence.",
+      "zh": "上周五下午，市医院的一位医生来我们学校教授基础急救知识。她没有只放幻灯片，而是带来了练习模型和绷带，让每位学生都能动手尝试。我们学会了在包扎前用清水冲洗小伤口，以及为什么用布包住冰块有助于缓解脚踝扭伤。她还提醒我们在受过训练的成年人赶到前，绝不要随意移动伤者。掌握冷静实用的步骤把恐惧变成了信心。",
+      "qs": [
+        {
+          "q": "How did the doctor make the first-aid lesson practical?",
+          "choices": [
+            "By giving a written test",
+            "By bringing models and bandages for hands-on practice",
+            "By showing a two-hour movie",
+            "By asking students to read alone"
+          ],
+          "answer": 1,
+          "why": "原文第二句提到：brought practice models and bandages so every student could try。"
+        },
+        {
+          "q": "What should you wrap ice in before putting it on a twisted ankle?",
+          "choices": [
+            "A plastic bag only",
+            "A cloth",
+            "Dry leaves",
+            "A paper map"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：ice wrapped in a cloth helps a twisted ankle。"
+        },
+        {
+          "q": "What safety rule did the doctor remind students about?",
+          "choices": [
+            "Always move an injured person immediately",
+            "Never move an injured person carelessly before trained adults arrive",
+            "Never clean small cuts with water",
+            "Run away when someone falls"
+          ],
+          "answer": 1,
+          "why": "原文第四句强调：never to move an injured person carelessly before trained adults arrive。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-024",
+      "type": "reading",
+      "title": "The Old Piano in the Music Room",
+      "topic": "arts",
+      "difficulty": "基础",
+      "knowledgePoint": "细节理解与团队合作",
+      "passage": "For years, an old upright piano stood in the corner of our school music room with three keys that made no sound. Last spring, a local piano tuner offered to repair it while teaching five music-club students how pianos work. He showed them how felt hammers strike tight steel strings and why damp air can make wooden parts stick. After two hours of careful cleaning and tuning, the piano sounded clear again. The club celebrated by playing a cheerful folk song together.",
+      "zh": "多年来，学校音乐室角落里立着一架旧立式钢琴，其中三个琴键按下去没有声音。去年春天，一位当地调音师主动提出免费修理，并顺便给五名音乐社学生讲解钢琴原理。他向大家展示毛毡琴槌如何敲击紧绷的钢弦，以及潮湿空气为何会让木制部件卡住。经过两小时细致的清洁和调音，钢琴又发出了清脆的声音。社团一起弹奏了一首欢快的民歌来庆祝。",
+      "qs": [
+        {
+          "q": "What was wrong with the old piano?",
+          "choices": [
+            "It had no strings",
+            "Three keys made no sound",
+            "Its legs were broken",
+            "It was painted black"
+          ],
+          "answer": 1,
+          "why": "原文第一句提到：with three keys that made no sound。"
+        },
+        {
+          "q": "What can cause wooden parts inside a piano to stick?",
+          "choices": [
+            "Bright sunlight",
+            "Damp air",
+            "Loud singing",
+            "Clean cloths"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：why damp air can make wooden parts stick。"
+        },
+        {
+          "q": "How did the music club celebrate after the repair?",
+          "choices": [
+            "By buying a new piano",
+            "By playing a cheerful folk song together",
+            "By locking the music room",
+            "By painting the walls"
+          ],
+          "answer": 1,
+          "why": "原文最后一句提到：playing a cheerful folk song together。"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "RD-R-025",
+      "type": "reading",
+      "title": "Comparing Paper and Audio Notes",
+      "topic": "technology",
+      "difficulty": "拔高",
+      "knowledgePoint": "推理判断与学习策略",
+      "passage": "Recently, our class tested two ways to review English vocabulary: reading a printed word list silently, or listening to short audio examples while reading. Half the class used silent reading for one week, and the other half used audio plus reading; then the two groups switched. In both weeks, students who heard standard pronunciation alongside written examples remembered meanings and spelling more accurately. Even better, combining audio with writing short sentences of their own gave the highest recall rate.",
+      "zh": "最近，我们班测试了两种复习英语词汇的方法：默读打印词汇表，以及边看边听简短例句音频。半数同学第一周用默读，另一半用“音频+阅读”；随后两组交换。在两周的测试中，同时听到标准发音和看到书面例句的同学，对词义和拼写的记忆都更准确。更棒的是，把音频与自己造简短句子结合起来，记忆保持率最高。",
+      "qs": [
+        {
+          "q": "How did the class make the comparison fair?",
+          "choices": [
+            "Only top students joined",
+            "The two groups switched methods in the second week",
+            "Everyone used audio only",
+            "They tested only five words"
+          ],
+          "answer": 1,
+          "why": "原文第二句说明：then the two groups switched。"
+        },
+        {
+          "q": "Which group remembered spelling and meanings more accurately?",
+          "choices": [
+            "The silent-reading group",
+            "The group using audio alongside written examples",
+            "The group that did not review",
+            "Neither group"
+          ],
+          "answer": 1,
+          "why": "原文第三句指出：students who heard standard pronunciation alongside written examples remembered meanings and spelling more accurately。"
+        },
+        {
+          "q": "What gave the highest recall rate of all?",
+          "choices": [
+            "Reading silently at midnight",
+            "Combining audio with writing short original sentences",
+            "Copying each word fifty times",
+            "Listening without reading"
+          ],
+          "answer": 1,
+          "why": "原文最后一句提到：combining audio with writing short sentences of their own gave the highest recall rate。"
         }
       ],
       "reviewed": true
