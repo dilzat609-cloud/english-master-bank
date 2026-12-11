@@ -1,0 +1,642 @@
+{
+  "batch": "E2.1-01",
+  "status": "reviewed",
+  "modules": {
+    "vocab": [
+      {
+        "id": "WD-E21-001",
+        "type": "vocab",
+        "word": "evidence",
+        "pos": "n.",
+        "meaning": "证据；依据",
+        "example": "The students looked for evidence before they accepted the online claim.",
+        "exampleZh": "学生们在相信网上的说法前先寻找证据。",
+        "difficulty": "中考",
+        "knowledgePoint": "信息判断与不可数名词",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-002",
+        "type": "vocab",
+        "word": "accurate",
+        "pos": "adj.",
+        "meaning": "准确的；精确的",
+        "example": "An accurate map helped the visitors find the old city gate.",
+        "exampleZh": "一张准确的地图帮助游客找到了古城门。",
+        "difficulty": "中考",
+        "knowledgePoint": "形容词修饰名词",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-003",
+        "type": "vocab",
+        "word": "verify",
+        "pos": "v.",
+        "meaning": "核实；验证",
+        "example": "Please verify the opening time on the museum's official website.",
+        "exampleZh": "请在博物馆官方网站上核实开放时间。",
+        "difficulty": "中考",
+        "knowledgePoint": "动词词义与信息核实",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-004",
+        "type": "vocab",
+        "word": "resource",
+        "pos": "n.",
+        "meaning": "资源；资料",
+        "example": "The public library is a useful resource for young readers.",
+        "exampleZh": "公共图书馆是年轻读者的一种有用资源。",
+        "difficulty": "中考",
+        "knowledgePoint": "名词词义与单复数",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-005",
+        "type": "vocab",
+        "word": "predict",
+        "pos": "v.",
+        "meaning": "预测；预言",
+        "example": "It is difficult to predict the weather in the mountains.",
+        "exampleZh": "山里的天气很难预测。",
+        "difficulty": "中考",
+        "knowledgePoint": "动词不定式与词义",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-006",
+        "type": "vocab",
+        "word": "permission",
+        "pos": "n.",
+        "meaning": "许可；允许",
+        "example": "Ask for permission before you share someone else's photograph.",
+        "exampleZh": "分享别人的照片前要先征得许可。",
+        "difficulty": "中考",
+        "knowledgePoint": "不可数名词与 ask for permission",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-007",
+        "type": "vocab",
+        "word": "essential",
+        "pos": "adj.",
+        "meaning": "必不可少的；极其重要的",
+        "example": "Clean drinking water is essential for good health.",
+        "exampleZh": "干净的饮用水对健康至关重要。",
+        "difficulty": "中考",
+        "knowledgePoint": "形容词词义与 be essential for",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-008",
+        "type": "vocab",
+        "word": "recognize",
+        "pos": "v.",
+        "meaning": "认出；识别",
+        "example": "I could not recognize the street after the new trees were planted.",
+        "exampleZh": "种上新树后，我认不出那条街了。",
+        "difficulty": "中考",
+        "knowledgePoint": "动词词义与过去分词语境",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-009",
+        "type": "vocab",
+        "word": "relevant",
+        "pos": "adj.",
+        "meaning": "相关的；切题的",
+        "example": "Choose only relevant facts when you answer the reading question.",
+        "exampleZh": "回答阅读题时只选择相关事实。",
+        "difficulty": "拔高",
+        "knowledgePoint": "形容词词义与阅读信息筛选",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "WD-E21-010",
+        "type": "vocab",
+        "word": "consequence",
+        "pos": "n.",
+        "meaning": "结果；后果",
+        "example": "One consequence of leaving the tap on is a higher water bill.",
+        "exampleZh": "一直开着水龙头的一个后果是水费更高。",
+        "difficulty": "拔高",
+        "knowledgePoint": "因果语篇词汇",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "id": "CL-E21-001",
+        "type": "collocation",
+        "phrase": "take into account",
+        "meaning": "考虑到；把……纳入考虑",
+        "example": "We should take the weather into account when planning the trip.",
+        "exampleZh": "计划旅行时，我们应该把天气考虑进去。",
+        "difficulty": "拔高",
+        "knowledgePoint": "take + 宾语 + into account",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "CL-E21-002",
+        "type": "collocation",
+        "phrase": "make use of",
+        "meaning": "利用",
+        "example": "Our class made use of old boxes to build a book shelf.",
+        "exampleZh": "我们班利用旧箱子做了一个书架。",
+        "difficulty": "中考",
+        "knowledgePoint": "make use of sth.",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "CL-E21-003",
+        "type": "collocation",
+        "phrase": "be aware of",
+        "meaning": "意识到；察觉到",
+        "example": "Students should be aware of the risks of sharing private information.",
+        "exampleZh": "学生应该意识到分享私人信息的风险。",
+        "difficulty": "中考",
+        "knowledgePoint": "be aware of + 名词或动名词",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "CL-E21-004",
+        "type": "collocation",
+        "phrase": "on the one hand",
+        "meaning": "一方面",
+        "example": "On the one hand, online maps save time; on the other hand, we still need to read signs.",
+        "exampleZh": "一方面，在线地图节省时间；另一方面，我们仍需要看路标。",
+        "difficulty": "拔高",
+        "knowledgePoint": "议论文衔接表达",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "CL-E21-005",
+        "type": "collocation",
+        "phrase": "in the long run",
+        "meaning": "从长远来看",
+        "example": "In the long run, a little practice every day is more useful than studying all night once.",
+        "exampleZh": "从长远来看，每天练一点比偶尔通宵学习更有用。",
+        "difficulty": "拔高",
+        "knowledgePoint": "时间状语与观点表达",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "readings": [
+      {
+        "id": "RD-E21-001",
+        "type": "reading",
+        "title": "A Map That Needed a Second Look",
+        "topic": "信息素养",
+        "difficulty": "中考",
+        "knowledgePoint": "细节定位、推断与主旨概括",
+        "passage": "Before a class trip to a wetland park, Rui found a colourful map online. It showed a short path from the bus stop to the visitor centre. His group planned to follow it, but their teacher asked them to check the park's official notice first. The notice said that part of the path had been closed to protect birds during the spring nesting season. Rui called the visitor centre and learned that the longer eastern path was still open. The new route added twenty minutes to the walk, so the group left school earlier and carried extra water. At the park, they saw signs explaining why visitors should stay away from the nests. Rui was glad that they had checked the information. A map can be helpful, he wrote in his trip notes, but it may not show a recent change.",
+        "zh": "去湿地公园班级旅行前，睿在网上找到一张彩色地图。地图标出从公交站到游客中心的一条近路。他的小组打算照着走，但老师让他们先查看公园的官方通知。通知说，为了保护春季筑巢的鸟类，部分道路已经关闭。睿打电话到游客中心，得知较长的东侧路线仍然开放。新路线让步行时间增加了二十分钟，因此小组提前从学校出发，并带上了额外的水。到了公园，他们看到标牌解释游客为何应远离鸟巢。睿很庆幸他们核实了信息。他在游记中写道：地图可能很有用，但未必显示最近的变化。",
+        "qs": [
+          {
+            "q": "Why was part of the shorter path closed?",
+            "choices": [
+              "To repair a bridge.",
+              "To protect nesting birds.",
+              "To build a bus stop.",
+              "To prepare for a sports event."
+            ],
+            "answer": 1,
+            "why": "官方通知说明道路关闭是为了在春季筑巢期保护鸟类；没有提及桥梁维修或建设。"
+          },
+          {
+            "q": "What did Rui do after reading the notice?",
+            "choices": [
+              "He changed the trip date.",
+              "He drew a new map.",
+              "He called the visitor centre.",
+              "He asked his classmates to stay home."
+            ],
+            "answer": 2,
+            "why": "文章明确写到 Rui called the visitor centre，并从那里确认东侧路线开放。"
+          },
+          {
+            "q": "How did the group prepare for the new route?",
+            "choices": [
+              "They left earlier and took more water.",
+              "They rented bicycles.",
+              "They walked to a different park.",
+              "They skipped the visitor centre."
+            ],
+            "answer": 0,
+            "why": "新路线增加二十分钟，因此小组提前出发并多带水。"
+          },
+          {
+            "q": "What is the main lesson of the passage?",
+            "choices": [
+              "Short paths are always unsafe.",
+              "Birds should be moved away from parks.",
+              "Printed maps are better than online maps.",
+              "Check current information before relying on a map."
+            ],
+            "answer": 3,
+            "why": "故事核心是旧地图没有反映临时关闭，出行前应核实最新信息。"
+          }
+        ],
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "fills": [
+      {
+        "id": "FL-E21-001",
+        "type": "fill",
+        "title": "The Borrowed Telescope",
+        "topic": "科学观察",
+        "difficulty": "中考",
+        "knowledgePoint": "语境选词、过去时、形容词与连词",
+        "parts": [
+          "The science club borrowed a telescope for one week. Before the first night, the teacher ",
+          " everyone how to carry it safely. Clouds covered the sky on Monday, so the group ",
+          " their observation until Wednesday. That evening, the sky was ",
+          " enough to see the moon. Each student drew what they saw and ",
+          " their drawing with a photograph. The shapes looked different because the light fell on them from another ",
+          "."
+        ],
+        "answers": [
+          "showed",
+          "delayed",
+          "clear",
+          "compared",
+          "direction"
+        ],
+        "bank": [
+          "showed",
+          "delayed",
+          "clear",
+          "compared",
+          "direction",
+          "noisy",
+          "borrowed"
+        ],
+        "zh": "科学社团借了一架望远镜，借期一周。第一次夜间活动前，老师向大家演示如何安全搬运它。周一乌云遮天，所以小组把观测推迟到周三。那天晚上，天空足够晴朗，可以看见月亮。每个学生画下所见，并把画与照片进行比较。形状看起来不同，因为光从另一个方向照在上面。",
+        "why": [
+          "show sb. how to do sth.；叙述过去事件，show 用 showed。",
+          "周一多云而周三才观测，故活动被推迟，用 delayed。",
+          "clear enough to see the moon 表示天空足够晴朗；noisy 不描述天空能见度。",
+          "compare A with B 表示把画与照片比较，过去时用 compared。",
+          "from another direction 表示光从另一个方向照来，名词 direction 符合语义。"
+        ],
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "grammar1": [
+      {
+        "id": "G1-E21-001",
+        "type": "grammar1",
+        "title": "A Safer Crossing",
+        "topic": "公共安全",
+        "difficulty": "中考",
+        "knowledgePoint": "过去时被动语态、非谓语动词、副词构词、现在完成时",
+        "qualityProfile": "D4.2",
+        "formatVersion": 2,
+        "parts": [
+          "Last year, a new crossing ",
+          " near our school. Before using it, students learned ",
+          " for the green light. Volunteers stood nearby and explained the rules ",
+          ". Since then, more children ",
+          " the safer route to school."
+        ],
+        "blanks": [
+          [
+            "build",
+            [
+              "built",
+              "was built",
+              "is building",
+              "has built"
+            ],
+            1,
+            "crossing 承受建造动作，last year 表示过去，故用 was built。",
+            {
+              "skill": "passive_voice"
+            }
+          ],
+          [
+            "wait",
+            [
+              "wait",
+              "waiting",
+              "to wait",
+              "waited"
+            ],
+            2,
+            "learn to do sth. 表示学会做某事，用 to wait。",
+            {
+              "skill": "infinitive"
+            }
+          ],
+          [
+            "patient",
+            [
+              "patient",
+              "patience",
+              "patiently",
+              "more patient"
+            ],
+            2,
+            "修饰 explained 需用副词 patiently。",
+            {
+              "skill": "word_formation"
+            }
+          ],
+          [
+            "choose",
+            [
+              "chose",
+              "have chosen",
+              "are choosing",
+              "will choose"
+            ],
+            1,
+            "Since then 表示从那时持续到现在，主语 more children 为复数，用 have chosen。",
+            {
+              "skill": "present_perfect"
+            }
+          ]
+        ],
+        "zh": "去年，学校附近建起了一处新的人行横道。使用前，学生们学习等待绿灯。志愿者站在附近，耐心地讲解规则。从那以后，更多孩子选择了这条更安全的上学路线。",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "grammar2": [
+      {
+        "id": "G2-E21-001",
+        "type": "grammar2",
+        "title": "The Repair Table",
+        "topic": "资源节约",
+        "difficulty": "中考",
+        "knowledgePoint": "过去进行时、动名词、比较级、情态动词被动语态",
+        "qualityProfile": "D4.2",
+        "formatVersion": 2,
+        "parts": [
+          "While the repair club ",
+          " an old lamp, one member noticed a loose wire. Instead of ",
+          " the lamp on, they asked a trained adult for help. The adult made the connection ",
+          ". The teacher said that electrical items must ",
+          " by adults before students use them."
+        ],
+        "blanks": [
+          [
+            "check",
+            [
+              "checked",
+              "was checking",
+              "has checked",
+              "checks"
+            ],
+            1,
+            "while 引导过去正在发生的动作，单数主语 the repair club 用 was checking。",
+            {
+              "skill": "past_continuous"
+            }
+          ],
+          [
+            "turn",
+            [
+              "turn",
+              "turned",
+              "turning",
+              "to turn"
+            ],
+            2,
+            "介词 instead of 后接动名词 turning。",
+            {
+              "skill": "gerund"
+            }
+          ],
+          [
+            "safe",
+            [
+              "safe",
+              "safely",
+              "safer",
+              "safest"
+            ],
+            2,
+            "语境表示成人把连接处处理得更安全，make + 宾语 + 形容词补语，用 safer。",
+            {
+              "skill": "comparison"
+            }
+          ],
+          [
+            "inspect",
+            [
+              "inspect",
+              "inspected",
+              "be inspected",
+              "inspecting"
+            ],
+            2,
+            "电器承受检查动作，must 后接 be + 过去分词，故用 be inspected。",
+            {
+              "skill": "modal_passive"
+            }
+          ]
+        ],
+        "zh": "维修社团检查一盏旧台灯时，一名成员发现一根电线松了。他们没有打开台灯，而是向受过训练的成年人求助。那名成年人把连接处处理得更安全。老师说，学生使用电器前必须由成年人检查。",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ],
+    "daily_grammar": [
+      {
+        "id": "DG-E21-001",
+        "type": "daily_grammar",
+        "topic": "过去分词作后置定语",
+        "rule": "过去分词短语可放在名词后，表示该名词承受的动作；常可改写为被动语态的定语从句。",
+        "example": "The photos taken by our class are on the wall.",
+        "exampleZh": "我们班拍的照片贴在墙上。",
+        "tip": "先找被修饰名词，再判断它与动词是主动还是被动关系。",
+        "question": "The books ___ to the village library arrived yesterday.",
+        "choices": [
+          "donating",
+          "donated",
+          "donate",
+          "donates"
+        ],
+        "answer": 1,
+        "why": "books 与 donate 是被动关系，过去分词 donated 作后置定语。教学例句与检测句的主语、动词和场景均不同。",
+        "difficulty": "拔高",
+        "knowledgePoint": "非谓语动词与后置定语",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "DG-E21-002",
+        "type": "daily_grammar",
+        "topic": "by the time 与过去完成时",
+        "rule": "描述过去两个动作时，较早完成的动作可用 had + 过去分词；by the time + 一般过去时常提供参照点。",
+        "example": "By the time the bell rang, Eva had packed her bag.",
+        "exampleZh": "铃响时，伊娃已经收好了书包。",
+        "tip": "先画出两个过去动作的先后顺序，再选择时态。",
+        "question": "By the time the train left, the guide ___ all the tickets.",
+        "choices": [
+          "checked",
+          "has checked",
+          "had checked",
+          "will check"
+        ],
+        "answer": 2,
+        "why": "列车离开是过去参照点；查完票更早发生，用 had checked。与教学例句的场景和动词不同。",
+        "difficulty": "拔高",
+        "knowledgePoint": "过去完成时",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      },
+      {
+        "id": "DG-E21-003",
+        "type": "daily_grammar",
+        "topic": "although 引导让步状语从句",
+        "rule": "although 表示“虽然”，同一句中通常不再与 but 连用；主句表达与从句预期不同的结果。",
+        "example": "Although the road was long, the team reached the village before dark.",
+        "exampleZh": "虽然路很长，队伍仍在天黑前到达了村庄。",
+        "tip": "删去中文直译带来的多余 but，再看两部分是否构成让步关系。",
+        "question": "___ it was raining, the outdoor lesson continued under a roof.",
+        "choices": [
+          "Although",
+          "Because",
+          "Unless",
+          "Until"
+        ],
+        "answer": 0,
+        "why": "下雨却继续上课，前后为让步关系，用 Although；主句没有 but。与教学例句使用不同人物和情境。",
+        "difficulty": "中考",
+        "knowledgePoint": "让步状语从句",
+        "reviewed": true,
+        "source": {
+          "kind": "original",
+          "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+          "rights": "原创，可公开发布",
+          "createdAt": "2026-12-11"
+        }
+      }
+    ]
+  }
+}

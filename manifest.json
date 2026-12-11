@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "bankVersion": "2026.12.11.2",
-  "updatedAt": "2026-12-11T15:25:02+08:00",
+  "bankVersion": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:15:03+08:00",
   "minAppVersion": "3.2",
   "notes": "初三及新疆中考英语远程增量测试题库（已审核）",
   "modules": {
     "vocab": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.3",
       "url": "modules/vocab.json",
-      "count": 100,
-      "sha256": "e8ef768e6765efab2848778171f5b0bc6be2023fc61d0142b3f6a5e18a07e802"
+      "count": 110,
+      "sha256": "aed95892050b93ff09f62be7dbc82f0525c0dd425426d0bb9e360e7248fe22c5"
     },
     "collocations": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.3",
       "url": "modules/collocations.json",
-      "count": 60,
-      "sha256": "805e4f9c4f6b54c17d6fd25f0c6b738f30adefe2ad40561683199ec00574333a"
+      "count": 65,
+      "sha256": "340666501392126293cd7e0059543bda27a9cf7cb2018d3f8f792181686ead76"
     },
     "readings": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.3",
       "url": "modules/readings.json",
-      "count": 25,
-      "sha256": "0ae7c60bad15df10bec532827ec1490cd92ec721dc316560b4bf3a02c853b308"
+      "count": 26,
+      "sha256": "53bf8e6edd9577b83d474b54661c869d15591690e958d64190ff3bdc4d566d26"
     },
     "fills": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.3",
       "url": "modules/fills.json",
-      "count": 25,
-      "sha256": "8c6f98a02737d0fc26f7cfc321727abfdb617faae48274e7f95d0e7f75431ad3"
+      "count": 26,
+      "sha256": "fa171945ddb4147b5ce84a36f21dbcf66b5332f2a0bda1423f5993dbd80ff39a"
     },
     "grammar1": {
-      "version": "2026.12.11.2",
+      "version": "2026.12.11.3",
       "url": "modules/grammar1.json",
-      "count": 25,
-      "sha256": "405ef43873b11df5592c129095607e348d9777c15cd8fbf1b34f4ad4d1d84453"
+      "count": 26,
+      "sha256": "57e7d032149b7bff7fee6a60903b3d2327e03b8830cc6a04119d243a3802f32c"
     },
     "grammar2": {
-      "version": "2026.12.11.2",
+      "version": "2026.12.11.3",
       "url": "modules/grammar2.json",
-      "count": 25,
-      "sha256": "e775cdb18d90912f0a3330ceea8c10ee0becada831646e009770d5f6e1b39943"
+      "count": 26,
+      "sha256": "3441694c0631187d2ad9a98fc8a9639811e26e1e68b7ff43cc01505a489a81c8"
     },
     "daily_grammar": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.3",
       "url": "modules/daily_grammar.json",
-      "count": 45,
-      "sha256": "0d365a85aa4c5f9c4b52f01d1481646b5143f00c46d61697662af47163d96f0a"
+      "count": 48,
+      "sha256": "5fb4e932f4aea9c966bc2dbc2ac3b3cef338b7e2daac40c82ee647f64d18b56b"
     }
   }
 }
