@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "vocab",
-  "version": "2026.12.11.3",
-  "updatedAt": "2026-12-11T16:30:00+08:00",
+  "version": "2026.12.11.4",
+  "updatedAt": "2026-12-11T17:00:00+08:00",
   "items": [
     {
       "id": "WD-R-001",
@@ -1384,6 +1384,186 @@
         "rights": "原创，可公开发布",
         "createdAt": "2026-12-11"
       }
+    },
+    {
+      "id": "WD-E21-011",
+      "type": "vocab",
+      "word": "barrier",
+      "pos": "n.",
+      "meaning": "障碍；隔阂",
+      "example": "The new ramp removed a barrier for wheelchair users.",
+      "exampleZh": "新坡道为轮椅使用者消除了一处障碍。",
+      "difficulty": "拔高",
+      "knowledgePoint": "社会生活语境中的名词词义",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-012",
+      "type": "vocab",
+      "word": "flexible",
+      "pos": "adj.",
+      "meaning": "灵活的；可变通的",
+      "example": "A flexible plan allowed the class to visit the museum after the rain stopped.",
+      "exampleZh": "一份灵活的计划让全班在雨停后参观了博物馆。",
+      "difficulty": "拔高",
+      "knowledgePoint": "形容词修饰名词",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-013",
+      "type": "vocab",
+      "word": "shortage",
+      "pos": "n.",
+      "meaning": "短缺；不足",
+      "example": "A shortage of clean water made the village change its daily habits.",
+      "exampleZh": "清洁水源短缺使村庄改变了日常习惯。",
+      "difficulty": "拔高",
+      "knowledgePoint": "a shortage of 的用法",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-014",
+      "type": "vocab",
+      "word": "temporary",
+      "pos": "adj.",
+      "meaning": "暂时的；临时的",
+      "example": "The school opened a temporary reading room during the library repair.",
+      "exampleZh": "图书馆维修期间，学校开了一间临时阅览室。",
+      "difficulty": "拔高",
+      "knowledgePoint": "形容词词义与时间语境",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-015",
+      "type": "vocab",
+      "word": "factor",
+      "pos": "n.",
+      "meaning": "因素",
+      "example": "Weather is one factor to consider when choosing a hiking route.",
+      "exampleZh": "选择徒步路线时，天气是需要考虑的一个因素。",
+      "difficulty": "拔高",
+      "knowledgePoint": "因果分析词汇",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-016",
+      "type": "vocab",
+      "word": "estimate",
+      "pos": "v.",
+      "meaning": "估计；估算",
+      "example": "We estimated that the walk would take about forty minutes.",
+      "exampleZh": "我们估计步行大约需要四十分钟。",
+      "difficulty": "拔高",
+      "knowledgePoint": "estimate that 从句与过去时",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-017",
+      "type": "vocab",
+      "word": "maintain",
+      "pos": "v.",
+      "meaning": "维持；保养",
+      "example": "Volunteers help maintain the paths in the community garden.",
+      "exampleZh": "志愿者帮助维护社区花园里的小路。",
+      "difficulty": "拔高",
+      "knowledgePoint": "动词词义与公共设施语境",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-018",
+      "type": "vocab",
+      "word": "location",
+      "pos": "n.",
+      "meaning": "位置；地点",
+      "example": "The message gave the exact location of the meeting point.",
+      "exampleZh": "这条消息给出了集合地点的准确位置。",
+      "difficulty": "中考",
+      "knowledgePoint": "地点信息词汇",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-019",
+      "type": "vocab",
+      "word": "context",
+      "pos": "n.",
+      "meaning": "语境；上下文",
+      "example": "Read the whole sentence to understand the word in context.",
+      "exampleZh": "读完整个句子，才能理解这个词在语境中的意思。",
+      "difficulty": "拔高",
+      "knowledgePoint": "阅读理解中的语境猜词",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "WD-E21-020",
+      "type": "vocab",
+      "word": "adjust",
+      "pos": "v.",
+      "meaning": "调整；适应",
+      "example": "The coach adjusted the training plan after listening to the students.",
+      "exampleZh": "教练听取学生意见后调整了训练计划。",
+      "difficulty": "中考",
+      "knowledgePoint": "动词词义与计划调整",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
     }
   ]
 }

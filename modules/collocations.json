@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "collocations",
-  "version": "2026.12.11.3",
-  "updatedAt": "2026-12-11T16:30:00+08:00",
+  "version": "2026.12.11.4",
+  "updatedAt": "2026-12-11T17:00:00+08:00",
   "items": [
     {
       "id": "CL-R-001",
@@ -689,6 +689,91 @@
         "rights": "原创，可公开发布",
         "createdAt": "2026-12-11"
       }
+    },
+    {
+      "id": "CL-E21-006",
+      "type": "collocation",
+      "phrase": "be in charge of",
+      "meaning": "负责；主管",
+      "example": "Mina is in charge of checking the club's equipment.",
+      "exampleZh": "米娜负责检查社团的设备。",
+      "difficulty": "中考",
+      "knowledgePoint": "be in charge of + 名词或动名词",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "CL-E21-007",
+      "type": "collocation",
+      "phrase": "as a result",
+      "meaning": "结果；因此",
+      "example": "The road was closed; as a result, we took another route.",
+      "exampleZh": "道路封闭了，因此我们走了另一条路线。",
+      "difficulty": "中考",
+      "knowledgePoint": "因果衔接短语",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "CL-E21-008",
+      "type": "collocation",
+      "phrase": "take turns",
+      "meaning": "轮流",
+      "example": "The students took turns reading the notice aloud.",
+      "exampleZh": "学生们轮流大声读通知。",
+      "difficulty": "中考",
+      "knowledgePoint": "take turns doing sth.",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "CL-E21-009",
+      "type": "collocation",
+      "phrase": "rather than",
+      "meaning": "而不是",
+      "example": "We repaired the old chairs rather than buying new ones.",
+      "exampleZh": "我们修好了旧椅子，而没有买新的。",
+      "difficulty": "中考",
+      "knowledgePoint": "并列对比表达",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
+    },
+    {
+      "id": "CL-E21-010",
+      "type": "collocation",
+      "phrase": "make an effort",
+      "meaning": "努力；作出努力",
+      "example": "She made an effort to ask one question in English each day.",
+      "exampleZh": "她努力做到每天用英语问一个问题。",
+      "difficulty": "中考",
+      "knowledgePoint": "make an effort to do sth.",
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》词汇与主题；原创语境例句",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      },
+      "reviewed": true
     }
   ]
 }
