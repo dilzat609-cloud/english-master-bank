@@ -96,6 +96,7 @@ jobs:
           Path('manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           subprocess.run(['python3', 'validate_bank.py', '--check-only'], check=True)
           subprocess.run(['python3', 'tests/simulate_d42_long_term.py'], check=True)
+          subprocess.run(['python3', 'tests/check_e21_admission.py'], check=True)
           with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as ef:
               ef.write(f"VERIFIED_SHA={resolved_sha}\n")
               ef.write(f"NEW_BANK_VER={m['bankVersion']}\n")
@@ -110,6 +111,7 @@ jobs:
           git pull --rebase origin main
           python3 validate_bank.py --check-only
           python3 tests/simulate_d42_long_term.py
+          python3 tests/check_e21_admission.py
           git push origin HEAD:main
           git push -f origin HEAD:refs/heads/published
 
@@ -117,6 +119,7 @@ jobs:
         run: |
           python3 validate_bank.py --check-only
           python3 tests/simulate_d42_long_term.py
+          python3 tests/check_e21_admission.py
           mkdir -p _site/modules
           cp manifest.json _site/manifest.json
           cp modules/*.json _site/modules/
