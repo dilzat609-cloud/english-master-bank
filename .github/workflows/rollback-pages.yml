@@ -95,6 +95,7 @@ jobs:
           m['rollbackTargetSha'] = resolved_sha
           Path('manifest.json').write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           subprocess.run(['python3', 'validate_bank.py', '--check-only'], check=True)
+          subprocess.run(['python3', 'tests/simulate_d42_long_term.py'], check=True)
           with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as ef:
               ef.write(f"VERIFIED_SHA={resolved_sha}\n")
               ef.write(f"NEW_BANK_VER={m['bankVersion']}\n")
@@ -108,12 +109,14 @@ jobs:
           git commit -m "revert(bank): rollback to ${VERIFIED_SHA} as ${NEW_BANK_VER} [skip ci]"
           git pull --rebase origin main
           python3 validate_bank.py --check-only
+          python3 tests/simulate_d42_long_term.py
           git push origin HEAD:main
           git push -f origin HEAD:refs/heads/published
 
       - name: Prepare Pages artifact (validated post-rebase)
         run: |
           python3 validate_bank.py --check-only
+          python3 tests/simulate_d42_long_term.py
           mkdir -p _site/modules
           cp manifest.json _site/manifest.json
           cp modules/*.json _site/modules/

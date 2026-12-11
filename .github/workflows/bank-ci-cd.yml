@@ -63,6 +63,7 @@ jobs:
       - name: Strict validation & zero-bypass duplicate check BEFORE rebase
         run: |
           python3 validate_bank.py --check-only
+          python3 tests/simulate_d42_long_term.py
 
       - name: Rebase, re-validate AFTER rebase, and push to main
         if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
@@ -74,6 +75,7 @@ jobs:
             git commit -m "chore(bank): validated 7-module auto-update & candidate staging"
             git pull --rebase origin main
             python3 validate_bank.py --check-only
+            python3 tests/simulate_d42_long_term.py
             git push origin HEAD:main
           fi
 
@@ -81,6 +83,7 @@ jobs:
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           python3 validate_bank.py --check-only
+          python3 tests/simulate_d42_long_term.py
           git push -f origin HEAD:refs/heads/published
 
       - name: Write 7-module staging review summary
