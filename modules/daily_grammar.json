@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "daily_grammar",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "DG-R-001",
@@ -949,6 +949,87 @@
       "difficulty": "基础",
       "knowledgePoint": "比较级与最高级",
       "reviewed": true
+    },
+    {
+      "id": "DG-E21-001",
+      "type": "daily_grammar",
+      "topic": "过去分词作后置定语",
+      "rule": "过去分词短语可放在名词后，表示该名词承受的动作；常可改写为被动语态的定语从句。",
+      "example": "The photos taken by our class are on the wall.",
+      "exampleZh": "我们班拍的照片贴在墙上。",
+      "tip": "先找被修饰名词，再判断它与动词是主动还是被动关系。",
+      "question": "The books ___ to the village library arrived yesterday.",
+      "choices": [
+        "donating",
+        "donated",
+        "donate",
+        "donates"
+      ],
+      "answer": 1,
+      "why": "books 与 donate 是被动关系，过去分词 donated 作后置定语。教学例句与检测句的主语、动词和场景均不同。",
+      "difficulty": "拔高",
+      "knowledgePoint": "非谓语动词与后置定语",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "DG-E21-002",
+      "type": "daily_grammar",
+      "topic": "by the time 与过去完成时",
+      "rule": "描述过去两个动作时，较早完成的动作可用 had + 过去分词；by the time + 一般过去时常提供参照点。",
+      "example": "By the time the bell rang, Eva had packed her bag.",
+      "exampleZh": "铃响时，伊娃已经收好了书包。",
+      "tip": "先画出两个过去动作的先后顺序，再选择时态。",
+      "question": "By the time the train left, the guide ___ all the tickets.",
+      "choices": [
+        "checked",
+        "has checked",
+        "had checked",
+        "will check"
+      ],
+      "answer": 2,
+      "why": "列车离开是过去参照点；查完票更早发生，用 had checked。与教学例句的场景和动词不同。",
+      "difficulty": "拔高",
+      "knowledgePoint": "过去完成时",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "DG-E21-003",
+      "type": "daily_grammar",
+      "topic": "although 引导让步状语从句",
+      "rule": "although 表示“虽然”，同一句中通常不再与 but 连用；主句表达与从句预期不同的结果。",
+      "example": "Although the road was long, the team reached the village before dark.",
+      "exampleZh": "虽然路很长，队伍仍在天黑前到达了村庄。",
+      "tip": "删去中文直译带来的多余 but，再看两部分是否构成让步关系。",
+      "question": "___ it was raining, the outdoor lesson continued under a roof.",
+      "choices": [
+        "Although",
+        "Because",
+        "Unless",
+        "Until"
+      ],
+      "answer": 0,
+      "why": "下雨却继续上课，前后为让步关系，用 Although；主句没有 but。与教学例句使用不同人物和情境。",
+      "difficulty": "中考",
+      "knowledgePoint": "让步状语从句",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "readings",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "RD-R-001",
@@ -1154,6 +1154,69 @@
         }
       ],
       "reviewed": true
+    },
+    {
+      "id": "RD-E21-001",
+      "type": "reading",
+      "title": "A Map That Needed a Second Look",
+      "topic": "信息素养",
+      "difficulty": "中考",
+      "knowledgePoint": "细节定位、推断与主旨概括",
+      "passage": "Before a class trip to a wetland park, Rui found a colourful map online. It showed a short path from the bus stop to the visitor centre. His group planned to follow it, but their teacher asked them to check the park's official notice first. The notice said that part of the path had been closed to protect birds during the spring nesting season. Rui called the visitor centre and learned that the longer eastern path was still open. The new route added twenty minutes to the walk, so the group left school earlier and carried extra water. At the park, they saw signs explaining why visitors should stay away from the nests. Rui was glad that they had checked the information. A map can be helpful, he wrote in his trip notes, but it may not show a recent change.",
+      "zh": "去湿地公园班级旅行前，睿在网上找到一张彩色地图。地图标出从公交站到游客中心的一条近路。他的小组打算照着走，但老师让他们先查看公园的官方通知。通知说，为了保护春季筑巢的鸟类，部分道路已经关闭。睿打电话到游客中心，得知较长的东侧路线仍然开放。新路线让步行时间增加了二十分钟，因此小组提前从学校出发，并带上了额外的水。到了公园，他们看到标牌解释游客为何应远离鸟巢。睿很庆幸他们核实了信息。他在游记中写道：地图可能很有用，但未必显示最近的变化。",
+      "qs": [
+        {
+          "q": "Why was part of the shorter path closed?",
+          "choices": [
+            "To repair a bridge.",
+            "To protect nesting birds.",
+            "To build a bus stop.",
+            "To prepare for a sports event."
+          ],
+          "answer": 1,
+          "why": "官方通知说明道路关闭是为了在春季筑巢期保护鸟类；没有提及桥梁维修或建设。"
+        },
+        {
+          "q": "What did Rui do after reading the notice?",
+          "choices": [
+            "He changed the trip date.",
+            "He drew a new map.",
+            "He called the visitor centre.",
+            "He asked his classmates to stay home."
+          ],
+          "answer": 2,
+          "why": "文章明确写到 Rui called the visitor centre，并从那里确认东侧路线开放。"
+        },
+        {
+          "q": "How did the group prepare for the new route?",
+          "choices": [
+            "They left earlier and took more water.",
+            "They rented bicycles.",
+            "They walked to a different park.",
+            "They skipped the visitor centre."
+          ],
+          "answer": 0,
+          "why": "新路线增加二十分钟，因此小组提前出发并多带水。"
+        },
+        {
+          "q": "What is the main lesson of the passage?",
+          "choices": [
+            "Short paths are always unsafe.",
+            "Birds should be moved away from parks.",
+            "Printed maps are better than online maps.",
+            "Check current information before relying on a map."
+          ],
+          "answer": 3,
+          "why": "故事核心是旧地图没有反映临时关闭，出行前应核实最新信息。"
+        }
+      ],
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

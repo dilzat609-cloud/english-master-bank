@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "fills",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "FL-R-001",
@@ -929,6 +929,53 @@
         "a small action 表示“一个微小的举动”。"
       ],
       "reviewed": true
+    },
+    {
+      "id": "FL-E21-001",
+      "type": "fill",
+      "title": "The Borrowed Telescope",
+      "topic": "科学观察",
+      "difficulty": "中考",
+      "knowledgePoint": "语境选词、过去时、形容词与连词",
+      "parts": [
+        "The science club borrowed a telescope for one week. Before the first night, the teacher ",
+        " everyone how to carry it safely. Clouds covered the sky on Monday, so the group ",
+        " their observation until Wednesday. That evening, the sky was ",
+        " enough to see the moon. Each student drew what they saw and ",
+        " their drawing with a photograph. The shapes looked different because the light fell on them from another ",
+        "."
+      ],
+      "answers": [
+        "showed",
+        "delayed",
+        "clear",
+        "compared",
+        "direction"
+      ],
+      "bank": [
+        "showed",
+        "delayed",
+        "clear",
+        "compared",
+        "direction",
+        "noisy",
+        "borrowed"
+      ],
+      "zh": "科学社团借了一架望远镜，借期一周。第一次夜间活动前，老师向大家演示如何安全搬运它。周一乌云遮天，所以小组把观测推迟到周三。那天晚上，天空足够晴朗，可以看见月亮。每个学生画下所见，并把画与照片进行比较。形状看起来不同，因为光从另一个方向照在上面。",
+      "why": [
+        "show sb. how to do sth.；叙述过去事件，show 用 showed。",
+        "周一多云而周三才观测，故活动被推迟，用 delayed。",
+        "clear enough to see the moon 表示天空足够晴朗；noisy 不描述天空能见度。",
+        "compare A with B 表示把画与照片比较，过去时用 compared。",
+        "from another direction 表示光从另一个方向照来，名词 direction 符合语义。"
+      ],
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

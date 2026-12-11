@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "vocab",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "WD-R-001",
@@ -1204,6 +1204,186 @@
       "difficulty": "拔高",
       "knowledgePoint": "固定搭配 on average",
       "reviewed": true
+    },
+    {
+      "id": "WD-E21-001",
+      "type": "vocab",
+      "word": "evidence",
+      "pos": "n.",
+      "meaning": "证据；依据",
+      "example": "The students looked for evidence before they accepted the online claim.",
+      "exampleZh": "学生们在相信网上的说法前先寻找证据。",
+      "difficulty": "中考",
+      "knowledgePoint": "信息判断与不可数名词",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-002",
+      "type": "vocab",
+      "word": "accurate",
+      "pos": "adj.",
+      "meaning": "准确的；精确的",
+      "example": "An accurate map helped the visitors find the old city gate.",
+      "exampleZh": "一张准确的地图帮助游客找到了古城门。",
+      "difficulty": "中考",
+      "knowledgePoint": "形容词修饰名词",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-003",
+      "type": "vocab",
+      "word": "verify",
+      "pos": "v.",
+      "meaning": "核实；验证",
+      "example": "Please verify the opening time on the museum's official website.",
+      "exampleZh": "请在博物馆官方网站上核实开放时间。",
+      "difficulty": "中考",
+      "knowledgePoint": "动词词义与信息核实",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-004",
+      "type": "vocab",
+      "word": "resource",
+      "pos": "n.",
+      "meaning": "资源；资料",
+      "example": "The public library is a useful resource for young readers.",
+      "exampleZh": "公共图书馆是年轻读者的一种有用资源。",
+      "difficulty": "中考",
+      "knowledgePoint": "名词词义与单复数",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-005",
+      "type": "vocab",
+      "word": "predict",
+      "pos": "v.",
+      "meaning": "预测；预言",
+      "example": "It is difficult to predict the weather in the mountains.",
+      "exampleZh": "山里的天气很难预测。",
+      "difficulty": "中考",
+      "knowledgePoint": "动词不定式与词义",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-006",
+      "type": "vocab",
+      "word": "permission",
+      "pos": "n.",
+      "meaning": "许可；允许",
+      "example": "Ask for permission before you share someone else's photograph.",
+      "exampleZh": "分享别人的照片前要先征得许可。",
+      "difficulty": "中考",
+      "knowledgePoint": "不可数名词与 ask for permission",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-007",
+      "type": "vocab",
+      "word": "essential",
+      "pos": "adj.",
+      "meaning": "必不可少的；极其重要的",
+      "example": "Clean drinking water is essential for good health.",
+      "exampleZh": "干净的饮用水对健康至关重要。",
+      "difficulty": "中考",
+      "knowledgePoint": "形容词词义与 be essential for",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-008",
+      "type": "vocab",
+      "word": "recognize",
+      "pos": "v.",
+      "meaning": "认出；识别",
+      "example": "I could not recognize the street after the new trees were planted.",
+      "exampleZh": "种上新树后，我认不出那条街了。",
+      "difficulty": "中考",
+      "knowledgePoint": "动词词义与过去分词语境",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-009",
+      "type": "vocab",
+      "word": "relevant",
+      "pos": "adj.",
+      "meaning": "相关的；切题的",
+      "example": "Choose only relevant facts when you answer the reading question.",
+      "exampleZh": "回答阅读题时只选择相关事实。",
+      "difficulty": "拔高",
+      "knowledgePoint": "形容词词义与阅读信息筛选",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "WD-E21-010",
+      "type": "vocab",
+      "word": "consequence",
+      "pos": "n.",
+      "meaning": "结果；后果",
+      "example": "One consequence of leaving the tap on is a higher water bill.",
+      "exampleZh": "一直开着水龙头的一个后果是水费更高。",
+      "difficulty": "拔高",
+      "knowledgePoint": "因果语篇词汇",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

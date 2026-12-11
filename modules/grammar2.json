@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "grammar2",
-  "version": "2026.12.11.2",
-  "updatedAt": "2026-12-11T23:30:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "G2-D42-001",
@@ -1929,6 +1929,89 @@
       ],
       "zh": "老师说活动前应该测试采访笔记。Tina主动检查，并在没有求助的情况下完成了工作。老师感谢Tina如此负责。",
       "reviewed": true
+    },
+    {
+      "id": "G2-E21-001",
+      "type": "grammar2",
+      "title": "The Repair Table",
+      "topic": "资源节约",
+      "difficulty": "中考",
+      "knowledgePoint": "过去进行时、动名词、比较级、情态动词被动语态",
+      "qualityProfile": "D4.2",
+      "formatVersion": 2,
+      "parts": [
+        "While the repair club ",
+        " an old lamp, one member noticed a loose wire. Instead of ",
+        " the lamp on, they asked a trained adult for help. The adult made the connection ",
+        ". The teacher said that electrical items must ",
+        " by adults before students use them."
+      ],
+      "blanks": [
+        [
+          "check",
+          [
+            "checked",
+            "was checking",
+            "has checked",
+            "checks"
+          ],
+          1,
+          "while 引导过去正在发生的动作，单数主语 the repair club 用 was checking。",
+          {
+            "skill": "past_continuous"
+          }
+        ],
+        [
+          "turn",
+          [
+            "turn",
+            "turned",
+            "turning",
+            "to turn"
+          ],
+          2,
+          "介词 instead of 后接动名词 turning。",
+          {
+            "skill": "gerund"
+          }
+        ],
+        [
+          "safe",
+          [
+            "safe",
+            "safely",
+            "safer",
+            "safest"
+          ],
+          2,
+          "语境表示成人把连接处处理得更安全，make + 宾语 + 形容词补语，用 safer。",
+          {
+            "skill": "comparison"
+          }
+        ],
+        [
+          "inspect",
+          [
+            "inspect",
+            "inspected",
+            "be inspected",
+            "inspecting"
+          ],
+          2,
+          "电器承受检查动作，must 后接 be + 过去分词，故用 be inspected。",
+          {
+            "skill": "modal_passive"
+          }
+        ]
+      ],
+      "zh": "维修社团检查一盏旧台灯时，一名成员发现一根电线松了。他们没有打开台灯，而是向受过训练的成年人求助。那名成年人把连接处处理得更安全。老师说，学生使用电器前必须由成年人检查。",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

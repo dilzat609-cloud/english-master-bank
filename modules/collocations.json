@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "collocations",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "CL-R-001",
@@ -604,6 +604,91 @@
       "difficulty": "中考",
       "knowledgePoint": "一词多义高频短语",
       "reviewed": true
+    },
+    {
+      "id": "CL-E21-001",
+      "type": "collocation",
+      "phrase": "take into account",
+      "meaning": "考虑到；把……纳入考虑",
+      "example": "We should take the weather into account when planning the trip.",
+      "exampleZh": "计划旅行时，我们应该把天气考虑进去。",
+      "difficulty": "拔高",
+      "knowledgePoint": "take + 宾语 + into account",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "CL-E21-002",
+      "type": "collocation",
+      "phrase": "make use of",
+      "meaning": "利用",
+      "example": "Our class made use of old boxes to build a book shelf.",
+      "exampleZh": "我们班利用旧箱子做了一个书架。",
+      "difficulty": "中考",
+      "knowledgePoint": "make use of sth.",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "CL-E21-003",
+      "type": "collocation",
+      "phrase": "be aware of",
+      "meaning": "意识到；察觉到",
+      "example": "Students should be aware of the risks of sharing private information.",
+      "exampleZh": "学生应该意识到分享私人信息的风险。",
+      "difficulty": "中考",
+      "knowledgePoint": "be aware of + 名词或动名词",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "CL-E21-004",
+      "type": "collocation",
+      "phrase": "on the one hand",
+      "meaning": "一方面",
+      "example": "On the one hand, online maps save time; on the other hand, we still need to read signs.",
+      "exampleZh": "一方面，在线地图节省时间；另一方面，我们仍需要看路标。",
+      "difficulty": "拔高",
+      "knowledgePoint": "议论文衔接表达",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "CL-E21-005",
+      "type": "collocation",
+      "phrase": "in the long run",
+      "meaning": "从长远来看",
+      "example": "In the long run, a little practice every day is more useful than studying all night once.",
+      "exampleZh": "从长远来看，每天练一点比偶尔通宵学习更有用。",
+      "difficulty": "拔高",
+      "knowledgePoint": "时间状语与观点表达",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }

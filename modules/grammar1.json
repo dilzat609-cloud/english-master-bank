@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "minAppVersion": "3.2",
   "module": "grammar1",
-  "version": "2026.12.11.2",
-  "updatedAt": "2026-12-11T23:30:00+08:00",
+  "version": "2026.12.11.3",
+  "updatedAt": "2026-12-11T16:30:00+08:00",
   "items": [
     {
       "id": "G1-D42-001",
@@ -1929,6 +1929,89 @@
       ],
       "zh": "如果Tina下周回到校园广播站，更多采访笔记将准备就绪。Tina希望按时完成工作，让活动更成功。",
       "reviewed": true
+    },
+    {
+      "id": "G1-E21-001",
+      "type": "grammar1",
+      "title": "A Safer Crossing",
+      "topic": "公共安全",
+      "difficulty": "中考",
+      "knowledgePoint": "过去时被动语态、非谓语动词、副词构词、现在完成时",
+      "qualityProfile": "D4.2",
+      "formatVersion": 2,
+      "parts": [
+        "Last year, a new crossing ",
+        " near our school. Before using it, students learned ",
+        " for the green light. Volunteers stood nearby and explained the rules ",
+        ". Since then, more children ",
+        " the safer route to school."
+      ],
+      "blanks": [
+        [
+          "build",
+          [
+            "built",
+            "was built",
+            "is building",
+            "has built"
+          ],
+          1,
+          "crossing 承受建造动作，last year 表示过去，故用 was built。",
+          {
+            "skill": "passive_voice"
+          }
+        ],
+        [
+          "wait",
+          [
+            "wait",
+            "waiting",
+            "to wait",
+            "waited"
+          ],
+          2,
+          "learn to do sth. 表示学会做某事，用 to wait。",
+          {
+            "skill": "infinitive"
+          }
+        ],
+        [
+          "patient",
+          [
+            "patient",
+            "patience",
+            "patiently",
+            "more patient"
+          ],
+          2,
+          "修饰 explained 需用副词 patiently。",
+          {
+            "skill": "word_formation"
+          }
+        ],
+        [
+          "choose",
+          [
+            "chose",
+            "have chosen",
+            "are choosing",
+            "will choose"
+          ],
+          1,
+          "Since then 表示从那时持续到现在，主语 more children 为复数，用 have chosen。",
+          {
+            "skill": "present_perfect"
+          }
+        ]
+      ],
+      "zh": "去年，学校附近建起了一处新的人行横道。使用前，学生们学习等待绿灯。志愿者站在附近，耐心地讲解规则。从那以后，更多孩子选择了这条更安全的上学路线。",
+      "reviewed": true,
+      "source": {
+        "kind": "original",
+        "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+        "rights": "原创，可公开发布",
+        "createdAt": "2026-12-11"
+      }
     }
   ]
 }
