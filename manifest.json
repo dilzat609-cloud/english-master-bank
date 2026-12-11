@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "bankVersion": "2026.12.11.3",
-  "updatedAt": "2026-12-11T16:15:03+08:00",
+  "bankVersion": "2026.12.11.4",
+  "updatedAt": "2026-12-11T16:18:43+08:00",
   "minAppVersion": "3.2",
   "notes": "初三及新疆中考英语远程增量测试题库（已审核）",
   "modules": {
     "vocab": {
-      "version": "2026.12.11.3",
+      "version": "2026.12.11.4",
       "url": "modules/vocab.json",
-      "count": 110,
-      "sha256": "aed95892050b93ff09f62be7dbc82f0525c0dd425426d0bb9e360e7248fe22c5"
+      "count": 120,
+      "sha256": "e528b8ee833d1a5220933b373833245c7440a661310a21a025125304638e1bcb"
     },
     "collocations": {
-      "version": "2026.12.11.3",
+      "version": "2026.12.11.4",
       "url": "modules/collocations.json",
-      "count": 65,
-      "sha256": "340666501392126293cd7e0059543bda27a9cf7cb2018d3f8f792181686ead76"
+      "count": 70,
+      "sha256": "11d8760ca6833cddf861b7c9f3f11fb4283d9cbfbe0ac81605a12960fa3ee696"
     },
     "readings": {
       "version": "2026.12.11.3",
