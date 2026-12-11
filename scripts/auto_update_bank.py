@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-英语提分中心 V3.3 免费可持续7模块自动更新与扩充脚本
+英语提分中心 V3.3.1-D4.2 免费可持续7模块自动更新与扩充脚本
 功能：
   1. --fetch-candidates：突破固定50词限制，按日期轮换20大中考主题调用免费免密钥 Datamuse + FreeDictionaryAPI + MyMemory
      动态抓取词汇（vocab）与高频动词搭配（collocations），以 reviewed: false 写入 staging/。
@@ -329,10 +329,16 @@ def scaffold_module_templates(target: str) -> int:
             }
         elif mod in ('grammar1', 'grammar2'):
             tpl = {
-                'id': nid, 'type': mod, 'title': '【待编写语法填空标题】',
-                'parts': ['【句首 ', ' 句尾。】'],
-                'blanks': [['提示词', ['optA', 'optB', 'optC'], 0, '【语法解析】']],
-                'difficulty': '中考', 'knowledgePoint': '选词填空（待审核）',
+                'id': nid, 'type': mod, 'title': '【待编写 D4.2 语法填空标题】',
+                'qualityProfile': 'D4.2', 'formatVersion': 2,
+                'parts': ['【语境句首 ', ' 句中 ', ' 句中 ', ' 句中 ', ' 句尾。】'],
+                'blanks': [
+                    ['visit', ['visit', 'visited', 'visiting', 'has visited'], 1, '【结合时间标志解释动词时态】', {'skill': 'past_tense'}],
+                    ['help', ['help', 'helping', 'to help', 'helped'], 2, '【解释不定式或动名词规则】', {'skill': 'infinitive'}],
+                    ['careful', ['careful', 'carefully', 'care', 'more careful'], 1, '【解释词形变化及句法位置】', {'skill': 'word_formation'}],
+                    ['share', ['share', 'shared', 'were shared', 'sharing'], 2, '【解释语态或时态】', {'skill': 'passive_voice'}]
+                ],
+                'difficulty': '中考', 'knowledgePoint': 'D4.2 原形提示·时态·非谓语·词形变化（待审核）',
                 'zh': '【待编写全文中文译文】', 'reviewed': False
             }
         elif mod == 'daily_grammar':
