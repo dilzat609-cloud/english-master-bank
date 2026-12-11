@@ -35,6 +35,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：culture，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-104",
+      "type": "vocab",
+      "word": "skinheads",
+      "pos": "n.",
+      "meaning": "光头党",
+      "example": "Students can use the word 'skinheads' naturally in Grade 9 writing.",
+      "exampleZh": "学生在九年级的写作中可以自然地使用“光头党”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：environment，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-105",
+      "type": "vocab",
+      "word": "maddest",
+      "pos": "adj.",
+      "meaning": "最疯狂的",
+      "example": "He's got this mad idea that he's irresistible to women.",
+      "exampleZh": "他有个疯狂的想法，认为自己对女人有不可抗拒的魅力。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：environment，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-106",
+      "type": "vocab",
+      "word": "nontheistic",
+      "pos": "adj.",
+      "meaning": "非神论的",
+      "example": "Students can use the word 'nontheistic' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“非神论”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：environment，待审核）",
+      "reviewed": false
     }
   ]
 }

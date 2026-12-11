@@ -19,6 +19,26 @@
       "difficulty": "中考",
       "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-063",
+      "type": "collocation",
+      "phrase": "take to",
+      "meaning": "带到",
+      "example": "Please remember to take to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-064",
+      "type": "collocation",
+      "phrase": "take not",
+      "meaning": "不服用",
+      "example": "Please remember to take not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
