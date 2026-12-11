@@ -40,6 +40,7 @@ def validate_module(mod_name, data, seen_ids, seen_fingerprints):
     items = data.get('items')
     assert isinstance(items, list) and len(items) > 0, f"{mod_name}: items 必须为非空数组"
 
+    grammar_module_skills = set()
     for idx, item in enumerate(items):
         prefix = f"{mod_name}[{idx}]"
         assert isinstance(item, dict), f"{prefix}: 题目必须为对象"
@@ -107,11 +108,20 @@ def validate_module(mod_name, data, seen_ids, seen_fingerprints):
             blanks = item.get('blanks')
             assert isinstance(parts, list) and isinstance(blanks, list), f"{prefix}: 缺少 parts 或 blanks"
             assert len(parts) == len(blanks) + 1, f"{prefix}: parts 与 blanks 数量不匹配"
+            assert item.get('qualityProfile') == 'D4.2', f"{prefix}: 禁止旧式语法题，qualityProfile 必须为 D4.2"
+            assert item.get('formatVersion') == 2, f"{prefix}: formatVersion 必须为 2"
+            skills = set()
             for bi, b in enumerate(blanks):
-                assert isinstance(b, list) and len(b) == 4, f"{prefix}.blanks[{bi}]: 格式应为 [提示, 选项数组, 答案索引, 解析]"
+                assert isinstance(b, list) and len(b) == 5, f"{prefix}.blanks[{bi}]: 格式应为 [英文原形, 选项数组, 答案索引, 解析, 技能元数据]"
+                assert isinstance(b[0], str) and re.fullmatch(r"[A-Za-z][A-Za-z -]{1,24}", b[0].strip()), f"{prefix}.blanks[{bi}]: 必须提供英文原形提示词"
                 assert isinstance(b[1], list) and len(b[1]) >= 2, f"{prefix}.blanks[{bi}]: 选项不足"
+                assert len(set(b[1])) == len(b[1]), f"{prefix}.blanks[{bi}]: 选项重复"
                 assert isinstance(b[2], int) and 0 <= b[2] < len(b[1]), f"{prefix}.blanks[{bi}]: 答案索引越界"
                 assert isinstance(b[3], str) and b[3].strip(), f"{prefix}.blanks[{bi}]: 缺少解析"
+                assert isinstance(b[4], dict) and isinstance(b[4].get('skill'), str) and b[4]['skill'].strip(), f"{prefix}.blanks[{bi}]: 缺少 skill 元数据"
+                skills.add(b[4]['skill'])
+                grammar_module_skills.add(b[4]['skill'])
+            assert skills & {'infinitive','gerund','bare_infinitive','verb_form'}, f"{prefix}: 缺少非谓语或动词形式训练"
             assert isinstance(item.get('zh'), str) and item['zh'].strip(), f"{prefix}: 缺少中文译文 zh"
             fp = f'{mod_name}:' + norm_text(''.join(parts))
         elif mod_name == 'daily_grammar':
@@ -126,6 +136,10 @@ def validate_module(mod_name, data, seen_ids, seen_fingerprints):
 
         assert fp not in seen_fingerprints, f"{prefix} ({item_id}): 检测到重复内容（仅修改ID的重复题）"
         seen_fingerprints.add(fp)
+    if mod_name in ('grammar1', 'grammar2'):
+        assert grammar_module_skills & {'past_tense','present_perfect','present_perfect_continuous','past_continuous','past_perfect','conditional','passive_voice','future_passive','modal_passive'}, f"{mod_name}: 整个模块缺少动词时态或语态训练"
+        assert grammar_module_skills & {'infinitive','gerund','bare_infinitive','verb_form'}, f"{mod_name}: 整个模块缺少非谓语或动词形式训练"
+        assert grammar_module_skills & {'word_formation','comparison'}, f"{mod_name}: 整个模块缺少词形变化训练"
 
 def main():
     parser = argparse.ArgumentParser(description='英语提分中心远程题库校验与清单生成工具')

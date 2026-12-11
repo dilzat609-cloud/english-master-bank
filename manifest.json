@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "bankVersion": "2026.12.11.1",
-  "updatedAt": "2026-12-11T00:09:47+08:00",
+  "bankVersion": "2026.12.11.2",
+  "updatedAt": "2026-12-11T15:25:02+08:00",
   "minAppVersion": "3.2",
   "notes": "初三及新疆中考英语远程增量测试题库（已审核）",
   "modules": {
@@ -30,16 +30,16 @@
       "sha256": "8c6f98a02737d0fc26f7cfc321727abfdb617faae48274e7f95d0e7f75431ad3"
     },
     "grammar1": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.2",
       "url": "modules/grammar1.json",
       "count": 25,
-      "sha256": "ed43b19c0bdc6650f96c60275fae30d7ffe50e759483097a86da198c1a0d7eff"
+      "sha256": "405ef43873b11df5592c129095607e348d9777c15cd8fbf1b34f4ad4d1d84453"
     },
     "grammar2": {
-      "version": "2026.12.11.1",
+      "version": "2026.12.11.2",
       "url": "modules/grammar2.json",
       "count": 25,
-      "sha256": "b43ccbacafaba22457cf003cf2e20617a80231a92190cc9f5606daf2e59e7127"
+      "sha256": "e775cdb18d90912f0a3330ceea8c10ee0becada831646e009770d5f6e1b39943"
     },
     "daily_grammar": {
       "version": "2026.12.11.1",

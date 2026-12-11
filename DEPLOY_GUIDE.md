@@ -1,4 +1,12 @@
-# 英语提分中心 V3.3 远程题库部署与运维指南
+# 英语提分中心 V3.3.1-D4.2 远程题库部署与运维指南
+
+## 0. D4.2 语法题永久准入规则
+- `grammar1`、`grammar2` 只接受 `qualityProfile: "D4.2"`、`formatVersion: 2` 的题目。
+- 每个空必须使用英文原形提示词并保存技能标签；中文“动词/介词/连词”等旧式提示不能获准发布。
+- 两个语法模块必须持续覆盖动词时态/语态、非谓语和词形变化。
+- 每次发布、自动更新、rebase 后发布及安全回滚都必须同时通过 `validate_bank.py --check-only` 和 `tests/simulate_d42_long_term.py`。
+- 回滚目标若包含旧式语法题会被门禁拒绝，不会污染 `main`、`published` 或 Pages。
+- HTML 只从 D4.2 合格池抽取新题；远程失效、题库耗尽或旧缓存/旧回滚存在时，自动使用内置 D4.2 镜像。历史作答快照仍可回看，但不会重新进入每日新题池。
 
 ## 1. 主备双源严格一致性（仅发布已校验版本）
 - **主源（GitHub Pages）**：`https://dilzat609-cloud.github.io/english-master-bank/manifest.json`
