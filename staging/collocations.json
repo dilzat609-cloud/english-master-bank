@@ -39,6 +39,26 @@
       "difficulty": "中考",
       "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-065",
+      "type": "collocation",
+      "phrase": "keep to",
+      "meaning": "遵守",
+      "example": "Please remember to keep to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "keep 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-066",
+      "type": "collocation",
+      "phrase": "keep and",
+      "meaning": "保留并",
+      "example": "Please remember to keep and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "keep 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

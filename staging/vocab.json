@@ -71,6 +71,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：environment，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-107",
+      "type": "vocab",
+      "word": "troweling",
+      "pos": "v.",
+      "meaning": "抹平",
+      "example": "He troweled the coarse mix with a twist, leaving a pattern of arcs.",
+      "exampleZh": "他用抹刀巧妙地抹平粗糙的混合物，留下了弧形的图案。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：technology，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-108",
+      "type": "vocab",
+      "word": "dissected",
+      "pos": "v.",
+      "meaning": "解剖",
+      "example": "Students can use the word 'dissected' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“剖析”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：technology，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-109",
+      "type": "vocab",
+      "word": "decoys",
+      "pos": "n.",
+      "meaning": "诱饵",
+      "example": "Students can use the word 'decoys' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“诱饵”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：technology，待审核）",
+      "reviewed": false
     }
   ]
 }
