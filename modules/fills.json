@@ -1,934 +1,4205 @@
 {
-  "schemaVersion": 1,
-  "minAppVersion": "3.2",
-  "module": "fills",
-  "version": "2026.12.11.1",
-  "updatedAt": "2026-12-11T06:00:00+08:00",
-  "items": [
-    {
-      "id": "FL-R-001",
-      "type": "fill",
-      "title": "Checking Weather Before Hiking",
-      "topic": "daily_life",
-      "difficulty": "中考",
-      "knowledgePoint": "上下文语境选词与词性搭配",
-      "parts": [
-        "Last Sunday, my cousin and I planned to hike in the hills. Before leaving, we ",
-        " the weather report carefully. It warned that heavy rain might arrive in the afternoon, so we decided to start ",
-        " than usual. We packed light raincoats and enough water. On the way up, the air was fresh and ",
-        ". We reached the top before noon and returned home ",
-        " the rain began."
-      ],
-      "answers": [
-        "checked",
-        "earlier",
-        "cool",
-        "before"
-      ],
-      "bank": [
-        "checked",
-        "earlier",
-        "cool",
-        "before",
-        "forgot",
-        "heavy"
-      ],
-      "zh": "上周日，我和表弟计划去山上徒步。出发前，我们仔细查看了天气预报。预报提醒下午可能有大雨，因此我们决定比平时更早出发。我们带上了轻便雨衣和足够的水。上山路上空气清新凉爽。我们在中午前到达山顶，并在下雨前平安回到了家。",
-      "why": [
-        "根据句意“出发前仔细查看天气预报”，一般过去时用 checked。",
-        "后文有 than usual 提示比较级，为避开下午大雨应更早出发，用 earlier。",
-        "与 fresh 并列描述山间空气，用形容词 cool。",
-        "在雨开始之前回到家，用连词 before。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-002",
-      "type": "fill",
-      "title": "Planting Trees on the Hillside",
-      "topic": "environment",
-      "difficulty": "中考",
-      "knowledgePoint": "动词时态、形容词与副词语境运用",
-      "parts": [
-        "Every March, students in our town join a tree-planting activity. Last Saturday, our class ",
-        " early to catch the school bus to the hillside. The soil was a bit dry, so we ",
-        " deep holes before placing each young tree inside. Working in pairs made the job much ",
-        ". Before leaving, we watered every tree ",
-        " and wrote our class name on a wooden sign."
-      ],
-      "answers": [
-        "started",
-        "dug",
-        "easier",
-        "carefully"
-      ],
-      "bank": [
-        "started",
-        "dug",
-        "easier",
-        "carefully",
-        "lazy",
-        "forgot"
-      ],
-      "zh": "每年三月，我们镇上的学生都会参加植树活动。上周六，我们班早早出发去赶前往山坡的校车。土壤有点干，所以我们在放进每棵小树苗前先挖了深坑。两人一组合作让工作轻松多了。离开前，我们细心地给每棵树浇水，并在木牌上写下了班级名称。",
-      "why": [
-        "Last Saturday 提示一般过去时，表示“早早出发”用 started。",
-        "与后文 placing each young tree inside 衔接，挖坑用 dig 的过去式 dug。",
-        "much 后接形容词比较级，合作使工作“更轻松”用 easier。",
-        "修饰动词 watered 表示“细心地浇水”，用副词 carefully。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-003",
-      "type": "fill",
-      "title": "Preparing for the English Speech",
-      "topic": "school",
-      "difficulty": "中考",
-      "knowledgePoint": "名词、动词不定式与连词辨析",
-      "parts": [
-        "Li Hua felt nervous when she was chosen to give an English speech. Her teacher advised her to ",
-        " the speech in front of a mirror every evening. At first, she spoke too fast and forgot a few ",
-        ". Instead of giving up, she recorded her ",
-        " and listened for unclear words. On the day of the contest, she smiled ",
-        " spoke clearly from beginning to end."
-      ],
-      "answers": [
-        "practise",
-        "sentences",
-        "voice",
-        "and"
-      ],
-      "bank": [
-        "practise",
-        "sentences",
-        "voice",
-        "and",
-        "but",
-        "sleep"
-      ],
-      "zh": "当李华被选中发表英语演讲时，她感到很紧张。老师建议她每天晚上对着镜子练习演讲。起初，她说得太快，忘掉了几句话。她没有放弃，而是录下自己的声音，找出吐字不清的单词。比赛当天，她微笑着从头到尾清晰地完成了演讲。",
-      "why": [
-        "advise sb. to do sth. 后接动词原形，表示“练习演讲”用 practise。",
-        "a few 后接可数名词复数，表示“几句话”用 sentences。",
-        "her 后接名词，录下“声音”用 voice。",
-        "smiled 与 spoke clearly 为并列顺承动作，用连词 and。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-004",
-      "type": "fill",
-      "title": "A Visit to the Science Museum",
-      "topic": "science",
-      "difficulty": "基础",
-      "knowledgePoint": "一般过去时与形容词搭配",
-      "parts": [
-        "Last Friday, our science teacher took us to the city science museum. In the space hall, we saw a ",
-        " model of a space station. A guide explained how astronauts ",
-        " water and food in space. Many students asked ",
-        " questions and took notes in their notebooks. Everyone agreed that the trip was both fun and ",
-        "."
-      ],
-      "answers": [
-        "large",
-        "store",
-        "interesting",
-        "helpful"
-      ],
-      "bank": [
-        "large",
-        "store",
-        "interesting",
-        "helpful",
-        "empty",
-        "angrily"
-      ],
-      "zh": "上周五，我们的科学老师带我们去了市科技馆。在航天展厅，我们看到了一个大型空间站模型。讲解员介绍了宇航员如何在太空中储存水和食物。许多学生提出了有趣的问题并在笔记本上做记录。大家都认为这次参观既有趣又有收获。",
-      "why": [
-        "修饰名词 model 表示“大型模型”，用形容词 large。",
-        "客观事实用一般现在时，主语 astronauts 为复数，“储存”用 store。",
-        "修饰名词 questions 表示“有趣的问题”，用 interesting。",
-        "与 fun 并列作表语，表示“有帮助/有收获的”用 helpful。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-005",
-      "type": "fill",
-      "title": "Helping a Lost Tourist",
-      "topic": "travel",
-      "difficulty": "拔高",
-      "knowledgePoint": "语境推理与动词短语",
-      "parts": [
-        "While walking home from school, Sam saw a tourist looking at a map with a worried face. Sam walked over and asked if he ",
-        " help. The tourist wanted to find the nearest underground station, ",
-        " his phone had no signal. Sam pointed to the traffic lights ahead and explained the ",
-        " clearly in English. The tourist thanked him warmly and praised Sam's ",
-        "."
-      ],
-      "answers": [
-        "needed",
-        "because",
-        "route",
-        "kindness"
-      ],
-      "bank": [
-        "needed",
-        "because",
-        "route",
-        "kindness",
-        "refused",
-        "although"
-      ],
-      "zh": "放学步行回家时，萨姆看到一位游客面带焦急地看着地图。萨姆走过去问他是否需要帮助。这位游客想找最近的地铁站，但因为手机没有信号而找不到。萨姆指着前方的红绿灯，用英语清晰地指明了路线。游客热情地感谢他，并赞扬了萨姆的善意。",
-      "why": [
-        "主句为过去时 walked/asked，宾语从句“是否需要帮助”用一般过去时 needed。",
-        "后半句“手机没信号”解释原因，用连词 because。",
-        "指明去地铁站的“路线”用名词 route。",
-        "praised Sam's 后接名词，表示“善意”用 kindness。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-006",
-      "type": "fill",
-      "title": "The Midnight Reading Lamp",
-      "topic": "school",
-      "difficulty": "中考",
-      "knowledgePoint": "动词时态、代词与连词",
-      "parts": [
-        "Last term, Lin Mei often studied late at night. One evening, her desk lamp suddenly ",
-        " working. She tried changing the bulb, ",
-        " it still stayed dark. Her father checked the plug and found a loose ",
-        ". Ten minutes later, the warm light came back ",
-        "."
-      ],
-      "answers": [
-        "stopped",
-        "but",
-        "wire",
-        "again"
-      ],
-      "bank": [
-        "stopped",
-        "but",
-        "wire",
-        "again",
-        "because",
-        "slowly"
-      ],
-      "zh": "上学期林梅常在深夜学习。一天晚上，她的台灯突然不亮了。她试着换了灯泡，但依然黑着。爸爸检查了插头，发现里面有一根电线松了。十分钟后，温暖的灯光又重新亮了起来。",
-      "why": [
-        "suddenly 提示过去发生的动作，stop working 用一般过去时 stopped。",
-        "前后句为转折关系“换了灯泡但依然不亮”，用 but。",
-        "a loose 后接可数名词单数，插头里松动的“电线”用 wire。",
-        "come back again 表示“重新亮起来”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-007",
-      "type": "fill",
-      "title": "Morning Jogging by the Lake",
-      "topic": "health",
-      "difficulty": "基础",
-      "knowledgePoint": "形容词、副词与介词",
-      "parts": [
-        "Every morning at 6:30, Grandpa Wang jogs along the lake. The air is ",
-        " and birds sing in the trees. He always wears comfortable shoes to ",
-        " his knees. Even in winter, he keeps ",
-        " for thirty minutes. He says regular exercise keeps him ",
-        "."
-      ],
-      "answers": [
-        "fresh",
-        "protect",
-        "running",
-        "healthy"
-      ],
-      "bank": [
-        "fresh",
-        "protect",
-        "running",
-        "healthy",
-        "heavy",
-        "forget"
-      ],
-      "zh": "每天早上六点半，王爷爷都会沿着湖边慢跑。空气清新，树上鸟儿鸣叫。他总是穿着舒适的鞋子来保护膝盖。即使在冬天，他也坚持跑三十分钟。他说规律锻炼让他保持健康。",
-      "why": [
-        "描述清晨湖边空气“清新的”，用形容词 fresh。",
-        "to 后接动词原形，穿舒适的鞋是为了“保护”膝盖，用 protect。",
-        "keep doing sth. 表示“持续做某事”，用 running。",
-        "keep sb. + adj. 表示“使某人保持某种状态”，用 healthy。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-008",
-      "type": "fill",
-      "title": "Making Paper Lanterns",
-      "topic": "culture",
-      "difficulty": "中考",
-      "knowledgePoint": "名词、动词与固定搭配",
-      "parts": [
-        "Before the Lantern Festival, our art teacher taught us how to ",
-        " red paper lanterns. First, we folded the paper carefully along the ",
-        ". Next, we cut small shapes and glued the sides ",
-        ". When we hung the lanterns near the window, the classroom looked ",
-        " and warm."
-      ],
-      "answers": [
-        "make",
-        "lines",
-        "together",
-        "bright"
-      ],
-      "bank": [
-        "make",
-        "lines",
-        "together",
-        "bright",
-        "never",
-        "quietly"
-      ],
-      "zh": "元宵节前，美术老师教我们做红纸灯笼。首先，我们沿着折线细心折叠纸张。接着，我们剪出小图案并把两边粘在一起。当我们把灯笼挂在窗边时，教室看起来明亮又温暖。",
-      "why": [
-        "how to do sth. 后接动词原形，“制作灯笼”用 make。",
-        "along the lines 表示“沿着折线”，用复数 lines。",
-        "glue... together 表示“把……粘在一起”。",
-        "looked 为系动词，后接形容词 bright 与 warm 并列。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-009",
-      "type": "fill",
-      "title": "A Rainy-Day Bookshop",
-      "topic": "daily_life",
-      "difficulty": "中考",
-      "knowledgePoint": "连词、动词与形容词",
-      "parts": [
-        "Yesterday afternoon, heavy rain caught me on my way home. I ran into a small bookshop to stay ",
-        ". The shopkeeper smiled and offered me a ",
-        " cup of tea. While waiting for the rain to stop, I read a story about ",
-        " animals. An hour later, the sun came out ",
-        " I walked home happily."
-      ],
-      "answers": [
-        "dry",
-        "warm",
-        "wild",
-        "and"
-      ],
-      "bank": [
-        "dry",
-        "warm",
-        "wild",
-        "and",
-        "cold",
-        "unless"
-      ],
-      "zh": "昨天下午，回家路上我遇到大雨。我跑进一家小书店避雨保持干爽。店主微笑着递给我一杯热茶。等雨停时，我读了一个关于野生动物的故事。一小时后太阳出来了，我开心地走回家。",
-      "why": [
-        "stay dry 表示“保持干爽，不被雨淋”。",
-        "下雨天递上“温暖的”茶，用 warm。",
-        "修饰名词 animals 表示“野生动物”，用 wild。",
-        "前后句为顺承关系，用连词 and。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-010",
-      "type": "fill",
-      "title": "Sharing Notes Before Exams",
-      "topic": "school",
-      "difficulty": "基础",
-      "knowledgePoint": "动词、名词与副词",
-      "parts": [
-        "Final exams are coming next week. Instead of studying alone, four friends formed a study ",
-        ". Each person reviewed one unit and ",
-        " clear notes for the others. Whenever someone had a question, they discussed it ",
-        ". Studying together saved time and ",
-        " everyone's confidence."
-      ],
-      "answers": [
-        "group",
-        "wrote",
-        "patiently",
-        "built"
-      ],
-      "bank": [
-        "group",
-        "wrote",
-        "patiently",
-        "built",
-        "broke",
-        "loudly"
-      ],
-      "zh": "下周就要期末考试了。四个朋友没有独自复习，而是组成了一个学习小组。每人复习一个单元，并为其他人写下清晰的笔记。每当有人有疑问时，大家都会耐心地讨论。一起学习节省了时间，也增强了每个人的信心。",
-      "why": [
-        "a study group 表示“一个学习小组”。",
-        "与 reviewed 并列的一般过去时，“写笔记”用 wrote。",
-        "修饰动词 discussed 表示“耐心地讨论”，用副词 patiently。",
-        "build confidence 表示“建立/增强信心”，用过去式 built。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-011",
-      "type": "fill",
-      "title": "The School Vegetable Garden",
-      "topic": "environment",
-      "difficulty": "中考",
-      "knowledgePoint": "名词、动词与介词",
-      "parts": [
-        "Behind our teaching building lies a small vegetable garden. Every spring, students ",
-        " tomatoes and cucumbers there. We water the plants in the morning and pull out ",
-        " after school. Last week, we harvested our first basket of ",
-        " tomatoes. Everyone felt proud ",
-        " our hard work."
-      ],
-      "answers": [
-        "plant",
-        "weeds",
-        "red",
-        "of"
-      ],
-      "bank": [
-        "plant",
-        "weeds",
-        "red",
-        "of",
-        "for",
-        "never"
-      ],
-      "zh": "我们教学楼后面有一块小菜园。每年春天，学生们在那里种西红柿和黄瓜。我们早上浇水，放学后拔草。上周，我们收获了第一篮红彤彤的西红柿。每个人都为自己的辛勤劳动感到自豪。",
-      "why": [
-        "Every spring 提示一般现在时，“种植”用 plant。",
-        "在菜园里放学后拔除的是“杂草”，用复数 weeds。",
-        "harvested 后修饰成熟的西红柿，用形容词 red。",
-        "be proud of 为固定搭配，表示“为……感到自豪”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-012",
-      "type": "fill",
-      "title": "A Polite Phone Call",
-      "topic": "communication",
-      "difficulty": "基础",
-      "knowledgePoint": "情态动词、动词与副词",
-      "parts": [
-        "When you call a teacher or an elder, good manners matter. First, greet the person politely and ",
-        " your name clearly. If the person is ",
-        " at the moment, leave a short message instead of calling again and again. Always speak in a calm ",
-        ". Before hanging up, remember to say ",
-        "."
-      ],
-      "answers": [
-        "say",
-        "busy",
-        "voice",
-        "goodbye"
-      ],
-      "bank": [
-        "say",
-        "busy",
-        "voice",
-        "goodbye",
-        "angry",
-        "quiet"
-      ],
-      "zh": "当你给老师或长辈打电话时，礼貌很重要。首先，礼貌问候并清晰说出你的名字。如果对方此刻正忙，留一条简短信息而不是反复拨打。说话时始终保持平静的语气。挂断前，记得说再见。",
-      "why": [
-        "greet... and say your name clearly，用动词原形 say。",
-        "leave a short message 说明对方此刻“很忙”，用 busy。",
-        "in a calm voice 表示“用平静的声音/语气”。",
-        "挂电话前记得说“再见”，用 goodbye。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-013",
-      "type": "fill",
-      "title": "Fixing the Old Bicycle",
-      "topic": "daily_life",
-      "difficulty": "中考",
-      "knowledgePoint": "动词、名词与形容词",
-      "parts": [
-        "My old bicycle made a strange noise whenever I rode it. Last Sunday, my uncle helped me ",
-        " the chain. First, we cleaned off the dark ",
-        " with an old cloth. Then we added a few drops of oil and tightened two ",
-        " screws. After the repair, the bike rode as ",
-        " as a new one."
-      ],
-      "answers": [
-        "check",
-        "dust",
-        "loose",
-        "smoothly"
-      ],
-      "bank": [
-        "check",
-        "dust",
-        "loose",
-        "smoothly",
-        "heavy",
-        "broken"
-      ],
-      "zh": "我的旧自行车一骑就发出奇怪的声音。上周日，叔叔帮我检查了链条。首先，我们用旧布擦掉黑灰尘。接着我们滴了几滴油，并拧紧了两颗松动的螺丝。修好后，自行车骑起来像新车一样顺畅。",
-      "why": [
-        "help sb. (to) do sth.，“检查链条”用 check。",
-        "cleaned off 擦掉链条上的“灰尘”，用 dust。",
-        "tightened 提示螺丝之前是“松动的”，用 loose。",
-        "修饰动词 rode 表示“顺畅地”，用副词 smoothly。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-014",
-      "type": "fill",
-      "title": "Visiting Grandma in the Countryside",
-      "topic": "family",
-      "difficulty": "基础",
-      "knowledgePoint": "形容词、动词与名词",
-      "parts": [
-        "During the winter holiday, I stayed at my grandma's house in the countryside. The village was ",
-        " and peaceful, with snow covering the roofs. Every evening, Grandma cooked delicious ",
-        " in the warm kitchen. I helped her feed the chickens and sweep the ",
-        ". Those simple days gave me ",
-        " memories."
-      ],
-      "answers": [
-        "quiet",
-        "meals",
-        "yard",
-        "sweet"
-      ],
-      "bank": [
-        "quiet",
-        "meals",
-        "yard",
-        "sweet",
-        "noisy",
-        "forgot"
-      ],
-      "zh": "寒假期间，我住在乡下奶奶家。村子安静而祥和，白雪覆盖着屋顶。每天傍晚，奶奶在温暖的厨房里做美味的饭菜。我帮她喂鸡、扫院子。那些简朴的日子给了我美好的回忆。",
-      "why": [
-        "与 peaceful 并列描述乡村环境，“安静的”用 quiet。",
-        "cooked delicious meals 表示“做美味的饭菜”。",
-        "sweep the yard 表示“打扫院子”。",
-        "修饰 memories 表示“甜蜜/美好的回忆”，用 sweet。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-015",
-      "type": "fill",
-      "title": "The Science Fair Poster",
-      "topic": "science",
-      "difficulty": "拔高",
-      "knowledgePoint": "动词、名词与连词",
-      "parts": [
-        "Our team wanted to show how solar cookers work at the science fair. We drew a clear diagram ",
-        " wrote simple steps beside it. To make the poster easy to read from far away, we chose large ",
-        ". During the fair, many visitors stopped to ask ",
-        ". Explaining our project clearly made us ",
-        " the first prize."
-      ],
-      "answers": [
-        "and",
-        "letters",
-        "questions",
-        "win"
-      ],
-      "bank": [
-        "and",
-        "letters",
-        "questions",
-        "win",
-        "lose",
-        "but"
-      ],
-      "zh": "我们小组想在科技节上展示太阳能灶的工作原理。我们画了一张清晰的示意图，并在旁边写下简单步骤。为了让海报从远处也能看清，我们选用了大号字体。科技节期间，许多参观者停下来提问。清晰地讲解项目让我们赢得了第一名。",
-      "why": [
-        "drew... and wrote... 为并列动作，用连词 and。",
-        "为了让远处能看清，选用大号“字母/文字”，用 letters。",
-        "ask questions 为固定搭配，“提问题”。",
-        "make sb. do sth. 后接动词原形，“赢得一等奖”用 win。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-016",
-      "type": "fill",
-      "title": "The School Book Drive",
-      "topic": "community",
-      "difficulty": "中考",
-      "knowledgePoint": "动词、形容词与名词",
-      "parts": [
-        "Last month, our school organized a book drive for a rural primary school. Students brought storybooks they no longer ",
-        ". We checked every book carefully to make sure no pages were ",
-        ". After packing two hundred books into neat boxes, we wrote warm ",
-        " on each box. Helping younger children read made everyone ",
-        "."
-      ],
-      "answers": [
-        "needed",
-        "missing",
-        "wishes",
-        "happy"
-      ],
-      "bank": [
-        "needed",
-        "missing",
-        "wishes",
-        "happy",
-        "broken",
-        "angrily"
-      ],
-      "zh": "上个月，我们学校为乡村小学组织了一次捐书活动。学生们带来了自己不再需要的故事书。我们仔细检查每本书，确保没有缺页。把两百本书装进整洁的箱子后，我们在每个箱子上写下了温暖的祝福。帮助更小的孩子阅读让每个人都很开心。",
-      "why": [
-        "不再需要的故事书，用一般过去时 needed。",
-        "no pages were missing 表示“没有缺页”。",
-        "wrote warm wishes 表示“写下温暖的祝福”。",
-        "make everyone happy 表示“使大家都开心”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-017",
-      "type": "fill",
-      "title": "Baking Bread With Dad",
-      "topic": "family",
-      "difficulty": "基础",
-      "knowledgePoint": "动词、名词与副词",
-      "parts": [
-        "On Sunday morning, Dad taught me how to bake simple bread. First, we mixed flour, warm water, and a little ",
-        " in a large bowl. After the dough grew twice its size, we shaped it into small ",
-        ". Half an hour later, a sweet smell ",
-        " the kitchen. Tasting warm bread made by ourselves felt ",
-        "."
-      ],
-      "answers": [
-        "salt",
-        "balls",
-        "filled",
-        "wonderful"
-      ],
-      "bank": [
-        "salt",
-        "balls",
-        "filled",
-        "wonderful",
-        "empty",
-        "slowly"
-      ],
-      "zh": "周日早上，爸爸教我烤简单的面包。首先，我们在大碗里混合面粉、温水和一点盐。面团发到两倍大后，我们把它捏成小圆球。半小时后，香甜的气味充满了厨房。品尝自己亲手做的热面包感觉棒极了。",
-      "why": [
-        "a little 后接不可数名词，“一点盐”用 salt。",
-        "shaped it into small balls 表示“捏成小圆球”。",
-        "一般过去时，香味“充满”了厨房用 filled。",
-        "系动词 felt 后接形容词 wonderful。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-018",
-      "type": "fill",
-      "title": "Cleaning the Classroom Windows",
-      "topic": "school",
-      "difficulty": "基础",
-      "knowledgePoint": "动词、介词与副词",
-      "parts": [
-        "Before the parents' meeting, our class stayed after school to clean the classroom. Two tall boys wiped the high windows ",
-        " wet cloths. Girls swept the floor and ",
-        " the desks in neat rows. Working together, we finished the whole job in twenty ",
-        ". Our classroom looked bright ",
-        " welcoming."
-      ],
-      "answers": [
-        "with",
-        "placed",
-        "minutes",
-        "and"
-      ],
-      "bank": [
-        "with",
-        "placed",
-        "minutes",
-        "and",
-        "but",
-        "hours"
-      ],
-      "zh": "家长会前，我们班放学后留下来打扫教室。两个高个子男生用湿布擦高处的窗户。女生扫地并把课桌摆成整齐的几排。大家齐心协力，二十分钟就完成了全部工作。我们的教室看起来明亮又温馨。",
-      "why": [
-        "表示使用工具“用湿布”，用介词 with。",
-        "与 swept 并列的一般过去时，“摆放”课桌用 placed。",
-        "in twenty minutes 表示“在二十分钟内”。",
-        "bright 与 welcoming 为并列褒义形容词，用 and。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-019",
-      "type": "fill",
-      "title": "A Walk Through the Autumn Park",
-      "topic": "nature",
-      "difficulty": "中考",
-      "knowledgePoint": "形容词、动词与连词",
-      "parts": [
-        "Last Saturday afternoon, my family walked through the city park. Golden leaves covered the quiet ",
-        " like a soft carpet. A cool breeze blew gently, ",
-        " the sunshine still felt warm. We sat on a wooden bench to ",
-        " the ducks swimming across the pond. Autumn is truly a ",
-        " season for outdoor walks."
-      ],
-      "answers": [
-        "paths",
-        "but",
-        "watch",
-        "lovely"
-      ],
-      "bank": [
-        "paths",
-        "but",
-        "watch",
-        "lovely",
-        "noisy",
-        "forgot"
-      ],
-      "zh": "上周六下午，我们一家在城市公园散步。金黄的树叶像柔软的地毯一样铺满安静的小径。凉风轻轻吹过，但阳光依然让人感到温暖。我们坐在木长椅上观看鸭子游过池塘。秋天真是户外散步的好季节。",
-      "why": [
-        "铺满安静的“小径”，用复数 paths。",
-        "前句“凉风吹”与后句“阳光依然温暖”形成转折，用 but。",
-        "to 后接动词原形，“观看”鸭子游泳用 watch。",
-        "修饰 season 表示“美好的季节”，用 lovely。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-020",
-      "type": "fill",
-      "title": "Learning to Play Chess",
-      "topic": "daily_life",
-      "difficulty": "中考",
-      "knowledgePoint": "动词、名词与连词",
-      "parts": [
-        "During the winter break, my cousin taught me how to play chess. At first, I moved pieces too ",
-        " and lost several games in a row. My cousin advised me to think two ",
-        " ahead before every move. Soon I learned to stay ",
-        " and watch the whole board. Playing chess has ",
-        " my focus a lot."
-      ],
-      "answers": [
-        "quickly",
-        "steps",
-        "calm",
-        "improved"
-      ],
-      "bank": [
-        "quickly",
-        "steps",
-        "calm",
-        "improved",
-        "carelessly",
-        "because"
-      ],
-      "zh": "寒假期间，表哥教我下国际象棋。起初我走棋太快，连输了好几局。表哥建议我每步之前先往前想两步。很快我学会了保持冷静并观察全局。下棋大大提高了我的专注力。",
-      "why": [
-        "修饰动词 moved 表示“太快地”，用副词 quickly。",
-        "think two steps ahead 表示“提前想两步”。",
-        "stay calm 表示“保持冷静”。",
-        "has 后接过去分词构成现在完成时，“提高”专注力用 improved。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-021",
-      "type": "fill",
-      "title": "A Visit to a Tea House",
-      "topic": "culture",
-      "difficulty": "拔高",
-      "knowledgePoint": "名词、动词与形容词",
-      "parts": [
-        "Last weekend, my parents took me to a quiet traditional tea house. The host showed us how to ",
-        " hot water slowly over green tea leaves. Soon, fresh leaves unfolded and a light ",
-        " rose from the cup. We drank slowly while listening to ",
-        " folk music. That peaceful afternoon taught me to slow ",
-        " in a busy week."
-      ],
-      "answers": [
-        "pour",
-        "scent",
-        "soft",
-        "down"
-      ],
-      "bank": [
-        "pour",
-        "scent",
-        "soft",
-        "down",
-        "up",
-        "heavy"
-      ],
-      "zh": "上周末，父母带我去了安静的传统茶馆。茶艺师向我们展示如何缓缓将热水倒在绿茶叶上。很快，嫩叶舒展，杯中升起淡淡的清香。我们一边听着轻柔的民乐一边慢饮。那个宁静的下午教会我在忙碌的一周里放慢脚步。",
-      "why": [
-        "pour... over... 表示“把……倒在……上”。",
-        "a light scent 表示“淡淡的清香”。",
-        "修饰 folk music 表示“轻柔的”，用 soft。",
-        "slow down 为固定搭配，表示“放慢节奏”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-022",
-      "type": "fill",
-      "title": "Packing for a Mountain Hike",
-      "topic": "safety",
-      "difficulty": "中考",
-      "knowledgePoint": "动词、名词与介词",
-      "parts": [
-        "Before hiking in the mountains, careful packing is very important. First, put on shoes ",
-        " good grip so you will not slip on wet stones. Always carry enough drinking water and a ",
-        " jacket in case the wind turns cold. Never leave litter ",
-        " the trail. Respecting nature keeps every ",
-        " safe and enjoyable."
-      ],
-      "answers": [
-        "with",
-        "light",
-        "on",
-        "trip"
-      ],
-      "bank": [
-        "with",
-        "light",
-        "on",
-        "trip",
-        "without",
-        "heavy"
-      ],
-      "zh": "去山区徒步前，认真打包非常重要。首先，穿上防滑性好的鞋子，以免在湿石头上滑倒。务必带够饮用水和一件轻便外套，以防起风变冷。绝不要把垃圾留在小路上。尊重自然能让每一次出行都安全愉快。",
-      "why": [
-        "shoes with good grip 表示“抓地力好的鞋子”。",
-        "a light jacket 表示“一件轻便外套”。",
-        "leave litter on the trail 表示“把垃圾留在小路上”。",
-        "every trip 表示“每一次旅行/出行”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-023",
-      "type": "fill",
-      "title": "The Class English Corner",
-      "topic": "school",
-      "difficulty": "基础",
-      "knowledgePoint": "动词、名词与形容词",
-      "parts": [
-        "Every Thursday afternoon, our class holds a twenty-minute English corner. Students sit in small circles and ",
-        " simple topics like hobbies or favourite books. Nobody laughs when someone makes a ",
-        ". Instead, everyone claps to encourage shy ",
-        ". Speaking a little every week makes us much more ",
-        "."
-      ],
-      "answers": [
-        "discuss",
-        "mistake",
-        "speakers",
-        "confident"
-      ],
-      "bank": [
-        "discuss",
-        "mistake",
-        "speakers",
-        "confident",
-        "afraid",
-        "silent"
-      ],
-      "zh": "每周四下午，我们班都会举办二十分钟的英语角。学生们围成小圈，讨论兴趣爱好或最喜欢的书等简单话题。当有人犯错时，没有人嘲笑。相反，大家都会鼓掌鼓励害羞的发言者。每周说一点让我们变得自信多了。",
-      "why": [
-        "与 sit 并列的一般现在时，“讨论”话题用 discuss。",
-        "make a mistake 为固定搭配，“犯错误”。",
-        "encourage shy speakers 表示“鼓励害羞的发言者”。",
-        "more confident 表示“更自信”。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-024",
-      "type": "fill",
-      "title": "Saving Old Newspapers",
-      "topic": "environment",
-      "difficulty": "基础",
-      "knowledgePoint": "动词、名词与副词",
-      "parts": [
-        "At our home, we never throw old newspapers into the rubbish bin right away. Instead, we stack them ",
-        " in a dry corner of the balcony. Once a month, we tie them up and ",
-        " them to a nearby recycling station. Sometimes we also use clean newspaper sheets to ",
-        " glass windows. Small habits turn waste into ",
-        " things."
-      ],
-      "answers": [
-        "neatly",
-        "carry",
-        "clean",
-        "useful"
-      ],
-      "bank": [
-        "neatly",
-        "carry",
-        "clean",
-        "useful",
-        "messy",
-        "break"
-      ],
-      "zh": "在我们家，从不把旧报纸直接扔进垃圾桶。相反，我们把它们整齐地叠放在阳台干燥的角落。每月一次，我们把报纸捆好送到附近的回收站。有时我们还会用干净的报纸擦玻璃窗。小习惯能把废品变成有用的东西。",
-      "why": [
-        "修饰动词 stack 表示“整齐地叠放”，用副词 neatly。",
-        "与 tie 并列，“搬运/送到”回收站用 carry。",
-        "use... to clean... 表示“用……来擦洗……”。",
-        "修饰 things 表示“有用的东西”，用 useful。"
-      ],
-      "reviewed": true
-    },
-    {
-      "id": "FL-R-025",
-      "type": "fill",
-      "title": "A Kind Bus Driver",
-      "topic": "community",
-      "difficulty": "中考",
-      "knowledgePoint": "动词、形容词与代词",
-      "parts": [
-        "Yesterday evening, an elderly man got on the bus carrying two heavy bags. Seeing that all seats were ",
-        ", a young girl stood up at once to offer hers. The driver waited ",
-        " until the old man sat down safely before starting the bus. Several passengers smiled at the ",
-        " scene. Kindness often begins with a ",
-        " action."
-      ],
-      "answers": [
-        "taken",
-        "patiently",
-        "warm",
-        "small"
-      ],
-      "bank": [
-        "taken",
-        "patiently",
-        "warm",
-        "small",
-        "empty",
-        "angrily"
-      ],
-      "zh": "昨天傍晚，一位老人提着两个沉重的袋子上了公交车。看到所有座位都已坐满，一位年轻女孩立刻起身让座。司机耐心地等老人坐稳后才发动公交车。几位乘客对这一温暖的画面露出了微笑。善意往往始于一个微小的举动。",
-      "why": [
-        "all seats were taken 表示“所有座位都被占了/坐满了”。",
-        "修饰动词 waited 表示“耐心地等待”，用副词 patiently。",
-        "修饰 scene 表示“温暖的画面”，用 warm。",
-        "a small action 表示“一个微小的举动”。"
-      ],
-      "reviewed": true
-    }
-  ]
+ "schemaVersion": 1,
+ "minAppVersion": "3.2",
+ "module": "fills",
+ "version": "2026.12.14.1",
+ "updatedAt": "2026-12-14T00:00:00+08:00",
+ "items": [
+  {
+   "id": "FL-R-001",
+   "type": "fills",
+   "title": "Checking Weather Before Hiking",
+   "topic": "daily_life",
+   "difficulty": "中考",
+   "knowledgePoint": "上下文语境选词与词性搭配",
+   "parts": [
+    "Last Sunday, my cousin and I planned to hike in the hills. Before leaving, we ",
+    " the weather report carefully. It warned that heavy rain might arrive in the afternoon, so we decided to start ",
+    " than usual. We packed light raincoats and enough water. On the way up, the air was fresh and ",
+    ". We reached the top before noon and returned home ",
+    " the rain began."
+   ],
+   "answers": [
+    "checked",
+    "earlier",
+    "cool",
+    "before"
+   ],
+   "bank": [
+    "checked",
+    "earlier",
+    "cool",
+    "before",
+    "forgot",
+    "heavy"
+   ],
+   "zh": "上周日，我和表弟计划去山上徒步。出发前，我们仔细查看了天气预报。预报提醒下午可能有大雨，因此我们决定比平时更早出发。我们带上了轻便雨衣和足够的水。上山路上空气清新凉爽。我们在中午前到达山顶，并在下雨前平安回到了家。",
+   "why": [
+    "根据句意“出发前仔细查看天气预报”，一般过去时用 checked。",
+    "后文有 than usual 提示比较级，为避开下午大雨应更早出发，用 earlier。",
+    "与 fresh 并列描述山间空气，用形容词 cool。",
+    "在雨开始之前回到家，用连词 before。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-002",
+   "type": "fills",
+   "title": "Planting Trees on the Hillside",
+   "topic": "environment",
+   "difficulty": "中考",
+   "knowledgePoint": "动词时态、形容词与副词语境运用",
+   "parts": [
+    "Every March, students in our town join a tree-planting activity. Last Saturday, our class ",
+    " early to catch the school bus to the hillside. The soil was a bit dry, so we ",
+    " deep holes before placing each young tree inside. Working in pairs made the job much ",
+    ". Before leaving, we watered every tree ",
+    " and wrote our class name on a wooden sign."
+   ],
+   "answers": [
+    "started",
+    "dug",
+    "easier",
+    "carefully"
+   ],
+   "bank": [
+    "started",
+    "dug",
+    "easier",
+    "carefully",
+    "lazy",
+    "forgot"
+   ],
+   "zh": "每年三月，我们镇上的学生都会参加植树活动。上周六，我们班早早出发去赶前往山坡的校车。土壤有点干，所以我们在放进每棵小树苗前先挖了深坑。两人一组合作让工作轻松多了。离开前，我们细心地给每棵树浇水，并在木牌上写下了班级名称。",
+   "why": [
+    "Last Saturday 提示一般过去时，表示“早早出发”用 started。",
+    "与后文 placing each young tree inside 衔接，挖坑用 dig 的过去式 dug。",
+    "much 后接形容词比较级，合作使工作“更轻松”用 easier。",
+    "修饰动词 watered 表示“细心地浇水”，用副词 carefully。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-003",
+   "type": "fills",
+   "title": "Preparing for the English Speech",
+   "topic": "school",
+   "difficulty": "中考",
+   "knowledgePoint": "名词、动词不定式与连词辨析",
+   "parts": [
+    "Li Hua felt nervous when she was chosen to give an English speech. Her teacher advised her to ",
+    " the speech in front of a mirror every evening. At first, she spoke too fast and forgot a few ",
+    ". Instead of giving up, she recorded her ",
+    " and listened for unclear words. On the day of the contest, she smiled ",
+    " spoke clearly from beginning to end."
+   ],
+   "answers": [
+    "practise",
+    "sentences",
+    "voice",
+    "and"
+   ],
+   "bank": [
+    "practise",
+    "sentences",
+    "voice",
+    "and",
+    "but",
+    "sleep"
+   ],
+   "zh": "当李华被选中发表英语演讲时，她感到很紧张。老师建议她每天晚上对着镜子练习演讲。起初，她说得太快，忘掉了几句话。她没有放弃，而是录下自己的声音，找出吐字不清的单词。比赛当天，她微笑着从头到尾清晰地完成了演讲。",
+   "why": [
+    "advise sb. to do sth. 后接动词原形，表示“练习演讲”用 practise。",
+    "a few 后接可数名词复数，表示“几句话”用 sentences。",
+    "her 后接名词，录下“声音”用 voice。",
+    "smiled 与 spoke clearly 为并列顺承动作，用连词 and。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-004",
+   "type": "fills",
+   "title": "A Visit to the Science Museum",
+   "topic": "science",
+   "difficulty": "基础",
+   "knowledgePoint": "一般过去时与形容词搭配",
+   "parts": [
+    "Last Friday, our science teacher took us to the city science museum. In the space hall, we saw a ",
+    " model of a space station. A guide explained how astronauts ",
+    " water and food in space. Many students asked ",
+    " questions and took notes in their notebooks. Everyone agreed that the trip was both fun and ",
+    "."
+   ],
+   "answers": [
+    "large",
+    "store",
+    "interesting",
+    "helpful"
+   ],
+   "bank": [
+    "large",
+    "store",
+    "interesting",
+    "helpful",
+    "empty",
+    "angrily"
+   ],
+   "zh": "上周五，我们的科学老师带我们去了市科技馆。在航天展厅，我们看到了一个大型空间站模型。讲解员介绍了宇航员如何在太空中储存水和食物。许多学生提出了有趣的问题并在笔记本上做记录。大家都认为这次参观既有趣又有收获。",
+   "why": [
+    "修饰名词 model 表示“大型模型”，用形容词 large。",
+    "客观事实用一般现在时，主语 astronauts 为复数，“储存”用 store。",
+    "修饰名词 questions 表示“有趣的问题”，用 interesting。",
+    "与 fun 并列作表语，表示“有帮助/有收获的”用 helpful。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-005",
+   "type": "fills",
+   "title": "Helping a Lost Tourist",
+   "topic": "travel",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境推理与动词短语",
+   "parts": [
+    "While walking home from school, Sam saw a tourist looking at a map with a worried face. Sam walked over and asked if he ",
+    " help. The tourist wanted to find the nearest underground station, ",
+    " his phone had no signal. Sam pointed to the traffic lights ahead and explained the ",
+    " clearly in English. The tourist thanked him warmly and praised Sam's ",
+    "."
+   ],
+   "answers": [
+    "needed",
+    "because",
+    "route",
+    "kindness"
+   ],
+   "bank": [
+    "needed",
+    "because",
+    "route",
+    "kindness",
+    "refused",
+    "although"
+   ],
+   "zh": "放学步行回家时，萨姆看到一位游客面带焦急地看着地图。萨姆走过去问他是否需要帮助。这位游客想找最近的地铁站，但因为手机没有信号而找不到。萨姆指着前方的红绿灯，用英语清晰地指明了路线。游客热情地感谢他，并赞扬了萨姆的善意。",
+   "why": [
+    "主句为过去时 walked/asked，宾语从句“是否需要帮助”用一般过去时 needed。",
+    "后半句“手机没信号”解释原因，用连词 because。",
+    "指明去地铁站的“路线”用名词 route。",
+    "praised Sam's 后接名词，表示“善意”用 kindness。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-006",
+   "type": "fills",
+   "title": "The Midnight Reading Lamp",
+   "topic": "school",
+   "difficulty": "中考",
+   "knowledgePoint": "动词时态、代词与连词",
+   "parts": [
+    "Last term, Lin Mei often studied late at night. One evening, her desk lamp suddenly ",
+    " working. She tried changing the bulb, ",
+    " it still stayed dark. Her father checked the plug and found a loose ",
+    ". Ten minutes later, the warm light came back ",
+    "."
+   ],
+   "answers": [
+    "stopped",
+    "but",
+    "wire",
+    "again"
+   ],
+   "bank": [
+    "stopped",
+    "but",
+    "wire",
+    "again",
+    "because",
+    "slowly"
+   ],
+   "zh": "上学期林梅常在深夜学习。一天晚上，她的台灯突然不亮了。她试着换了灯泡，但依然黑着。爸爸检查了插头，发现里面有一根电线松了。十分钟后，温暖的灯光又重新亮了起来。",
+   "why": [
+    "suddenly 提示过去发生的动作，stop working 用一般过去时 stopped。",
+    "前后句为转折关系“换了灯泡但依然不亮”，用 but。",
+    "a loose 后接可数名词单数，插头里松动的“电线”用 wire。",
+    "come back again 表示“重新亮起来”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-007",
+   "type": "fills",
+   "title": "Morning Jogging by the Lake",
+   "topic": "health",
+   "difficulty": "基础",
+   "knowledgePoint": "形容词、副词与介词",
+   "parts": [
+    "Every morning at 6:30, Grandpa Wang jogs along the lake. The air is ",
+    " and birds sing in the trees. He always wears comfortable shoes to ",
+    " his knees. Even in winter, he keeps ",
+    " for thirty minutes. He says regular exercise keeps him ",
+    "."
+   ],
+   "answers": [
+    "fresh",
+    "protect",
+    "running",
+    "healthy"
+   ],
+   "bank": [
+    "fresh",
+    "protect",
+    "running",
+    "healthy",
+    "heavy",
+    "forget"
+   ],
+   "zh": "每天早上六点半，王爷爷都会沿着湖边慢跑。空气清新，树上鸟儿鸣叫。他总是穿着舒适的鞋子来保护膝盖。即使在冬天，他也坚持跑三十分钟。他说规律锻炼让他保持健康。",
+   "why": [
+    "描述清晨湖边空气“清新的”，用形容词 fresh。",
+    "to 后接动词原形，穿舒适的鞋是为了“保护”膝盖，用 protect。",
+    "keep doing sth. 表示“持续做某事”，用 running。",
+    "keep sb. + adj. 表示“使某人保持某种状态”，用 healthy。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-008",
+   "type": "fills",
+   "title": "Making Paper Lanterns",
+   "topic": "culture",
+   "difficulty": "中考",
+   "knowledgePoint": "名词、动词与固定搭配",
+   "parts": [
+    "Before the Lantern Festival, our art teacher taught us how to ",
+    " red paper lanterns. First, we folded the paper carefully along the ",
+    ". Next, we cut small shapes and glued the sides ",
+    ". When we hung the lanterns near the window, the classroom looked ",
+    " and warm."
+   ],
+   "answers": [
+    "make",
+    "lines",
+    "together",
+    "bright"
+   ],
+   "bank": [
+    "make",
+    "lines",
+    "together",
+    "bright",
+    "never",
+    "quietly"
+   ],
+   "zh": "元宵节前，美术老师教我们做红纸灯笼。首先，我们沿着折线细心折叠纸张。接着，我们剪出小图案并把两边粘在一起。当我们把灯笼挂在窗边时，教室看起来明亮又温暖。",
+   "why": [
+    "how to do sth. 后接动词原形，“制作灯笼”用 make。",
+    "along the lines 表示“沿着折线”，用复数 lines。",
+    "glue... together 表示“把……粘在一起”。",
+    "looked 为系动词，后接形容词 bright 与 warm 并列。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-009",
+   "type": "fills",
+   "title": "A Rainy-Day Bookshop",
+   "topic": "daily_life",
+   "difficulty": "中考",
+   "knowledgePoint": "连词、动词与形容词",
+   "parts": [
+    "Yesterday afternoon, heavy rain caught me on my way home. I ran into a small bookshop to stay ",
+    ". The shopkeeper smiled and offered me a ",
+    " cup of tea. While waiting for the rain to stop, I read a story about ",
+    " animals. An hour later, the sun came out ",
+    " I walked home happily."
+   ],
+   "answers": [
+    "dry",
+    "warm",
+    "wild",
+    "and"
+   ],
+   "bank": [
+    "dry",
+    "warm",
+    "wild",
+    "and",
+    "cold",
+    "unless"
+   ],
+   "zh": "昨天下午，回家路上我遇到大雨。我跑进一家小书店避雨保持干爽。店主微笑着递给我一杯热茶。等雨停时，我读了一个关于野生动物的故事。一小时后太阳出来了，我开心地走回家。",
+   "why": [
+    "stay dry 表示“保持干爽，不被雨淋”。",
+    "下雨天递上“温暖的”茶，用 warm。",
+    "修饰名词 animals 表示“野生动物”，用 wild。",
+    "前后句为顺承关系，用连词 and。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-010",
+   "type": "fills",
+   "title": "Sharing Notes Before Exams",
+   "topic": "school",
+   "difficulty": "基础",
+   "knowledgePoint": "动词、名词与副词",
+   "parts": [
+    "Final exams are coming next week. Instead of studying alone, four friends formed a study ",
+    ". Each person reviewed one unit and ",
+    " clear notes for the others. Whenever someone had a question, they discussed it ",
+    ". Studying together saved time and ",
+    " everyone's confidence."
+   ],
+   "answers": [
+    "group",
+    "wrote",
+    "patiently",
+    "built"
+   ],
+   "bank": [
+    "group",
+    "wrote",
+    "patiently",
+    "built",
+    "broke",
+    "loudly"
+   ],
+   "zh": "下周就要期末考试了。四个朋友没有独自复习，而是组成了一个学习小组。每人复习一个单元，并为其他人写下清晰的笔记。每当有人有疑问时，大家都会耐心地讨论。一起学习节省了时间，也增强了每个人的信心。",
+   "why": [
+    "a study group 表示“一个学习小组”。",
+    "与 reviewed 并列的一般过去时，“写笔记”用 wrote。",
+    "修饰动词 discussed 表示“耐心地讨论”，用副词 patiently。",
+    "build confidence 表示“建立/增强信心”，用过去式 built。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-011",
+   "type": "fills",
+   "title": "The School Vegetable Garden",
+   "topic": "environment",
+   "difficulty": "中考",
+   "knowledgePoint": "名词、动词与介词",
+   "parts": [
+    "Behind our teaching building lies a small vegetable garden. Every spring, students ",
+    " tomatoes and cucumbers there. We water the plants in the morning and pull out ",
+    " after school. Last week, we harvested our first basket of ",
+    " tomatoes. Everyone felt proud ",
+    " our hard work."
+   ],
+   "answers": [
+    "plant",
+    "weeds",
+    "red",
+    "of"
+   ],
+   "bank": [
+    "plant",
+    "weeds",
+    "red",
+    "of",
+    "for",
+    "never"
+   ],
+   "zh": "我们教学楼后面有一块小菜园。每年春天，学生们在那里种西红柿和黄瓜。我们早上浇水，放学后拔草。上周，我们收获了第一篮红彤彤的西红柿。每个人都为自己的辛勤劳动感到自豪。",
+   "why": [
+    "Every spring 提示一般现在时，“种植”用 plant。",
+    "在菜园里放学后拔除的是“杂草”，用复数 weeds。",
+    "harvested 后修饰成熟的西红柿，用形容词 red。",
+    "be proud of 为固定搭配，表示“为……感到自豪”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-012",
+   "type": "fills",
+   "title": "A Polite Phone Call",
+   "topic": "communication",
+   "difficulty": "基础",
+   "knowledgePoint": "情态动词、动词与副词",
+   "parts": [
+    "When you call a teacher or an elder, good manners matter. First, greet the person politely and ",
+    " your name clearly. If the person is ",
+    " at the moment, leave a short message instead of calling again and again. Always speak in a calm ",
+    ". Before hanging up, remember to say ",
+    "."
+   ],
+   "answers": [
+    "say",
+    "busy",
+    "voice",
+    "goodbye"
+   ],
+   "bank": [
+    "say",
+    "busy",
+    "voice",
+    "goodbye",
+    "angry",
+    "quiet"
+   ],
+   "zh": "当你给老师或长辈打电话时，礼貌很重要。首先，礼貌问候并清晰说出你的名字。如果对方此刻正忙，留一条简短信息而不是反复拨打。说话时始终保持平静的语气。挂断前，记得说再见。",
+   "why": [
+    "greet... and say your name clearly，用动词原形 say。",
+    "leave a short message 说明对方此刻“很忙”，用 busy。",
+    "in a calm voice 表示“用平静的声音/语气”。",
+    "挂电话前记得说“再见”，用 goodbye。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-013",
+   "type": "fills",
+   "title": "Fixing the Old Bicycle",
+   "topic": "daily_life",
+   "difficulty": "中考",
+   "knowledgePoint": "动词、名词与形容词",
+   "parts": [
+    "My old bicycle made a strange noise whenever I rode it. Last Sunday, my uncle helped me ",
+    " the chain. First, we cleaned off the dark ",
+    " with an old cloth. Then we added a few drops of oil and tightened two ",
+    " screws. After the repair, the bike rode as ",
+    " as a new one."
+   ],
+   "answers": [
+    "check",
+    "dust",
+    "loose",
+    "smoothly"
+   ],
+   "bank": [
+    "check",
+    "dust",
+    "loose",
+    "smoothly",
+    "heavy",
+    "broken"
+   ],
+   "zh": "我的旧自行车一骑就发出奇怪的声音。上周日，叔叔帮我检查了链条。首先，我们用旧布擦掉黑灰尘。接着我们滴了几滴油，并拧紧了两颗松动的螺丝。修好后，自行车骑起来像新车一样顺畅。",
+   "why": [
+    "help sb. (to) do sth.，“检查链条”用 check。",
+    "cleaned off 擦掉链条上的“灰尘”，用 dust。",
+    "tightened 提示螺丝之前是“松动的”，用 loose。",
+    "修饰动词 rode 表示“顺畅地”，用副词 smoothly。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-014",
+   "type": "fills",
+   "title": "Visiting Grandma in the Countryside",
+   "topic": "family",
+   "difficulty": "基础",
+   "knowledgePoint": "形容词、动词与名词",
+   "parts": [
+    "During the winter holiday, I stayed at my grandma's house in the countryside. The village was ",
+    " and peaceful, with snow covering the roofs. Every evening, Grandma cooked delicious ",
+    " in the warm kitchen. I helped her feed the chickens and sweep the ",
+    ". Those simple days gave me ",
+    " memories."
+   ],
+   "answers": [
+    "quiet",
+    "meals",
+    "yard",
+    "sweet"
+   ],
+   "bank": [
+    "quiet",
+    "meals",
+    "yard",
+    "sweet",
+    "noisy",
+    "forgot"
+   ],
+   "zh": "寒假期间，我住在乡下奶奶家。村子安静而祥和，白雪覆盖着屋顶。每天傍晚，奶奶在温暖的厨房里做美味的饭菜。我帮她喂鸡、扫院子。那些简朴的日子给了我美好的回忆。",
+   "why": [
+    "与 peaceful 并列描述乡村环境，“安静的”用 quiet。",
+    "cooked delicious meals 表示“做美味的饭菜”。",
+    "sweep the yard 表示“打扫院子”。",
+    "修饰 memories 表示“甜蜜/美好的回忆”，用 sweet。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-015",
+   "type": "fills",
+   "title": "The Science Fair Poster",
+   "topic": "science",
+   "difficulty": "拔高",
+   "knowledgePoint": "动词、名词与连词",
+   "parts": [
+    "Our team wanted to show how solar cookers work at the science fair. We drew a clear diagram ",
+    " wrote simple steps beside it. To make the poster easy to read from far away, we chose large ",
+    ". During the fair, many visitors stopped to ask ",
+    ". Explaining our project clearly made us ",
+    " the first prize."
+   ],
+   "answers": [
+    "and",
+    "letters",
+    "questions",
+    "win"
+   ],
+   "bank": [
+    "and",
+    "letters",
+    "questions",
+    "win",
+    "lose",
+    "but"
+   ],
+   "zh": "我们小组想在科技节上展示太阳能灶的工作原理。我们画了一张清晰的示意图，并在旁边写下简单步骤。为了让海报从远处也能看清，我们选用了大号字体。科技节期间，许多参观者停下来提问。清晰地讲解项目让我们赢得了第一名。",
+   "why": [
+    "drew... and wrote... 为并列动作，用连词 and。",
+    "为了让远处能看清，选用大号“字母/文字”，用 letters。",
+    "ask questions 为固定搭配，“提问题”。",
+    "make sb. do sth. 后接动词原形，“赢得一等奖”用 win。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-016",
+   "type": "fills",
+   "title": "The School Book Drive",
+   "topic": "community",
+   "difficulty": "中考",
+   "knowledgePoint": "动词、形容词与名词",
+   "parts": [
+    "Last month, our school organized a book drive for a rural primary school. Students brought storybooks they no longer ",
+    ". We checked every book carefully to make sure no pages were ",
+    ". After packing two hundred books into neat boxes, we wrote warm ",
+    " on each box. Helping younger children read made everyone ",
+    "."
+   ],
+   "answers": [
+    "needed",
+    "missing",
+    "wishes",
+    "happy"
+   ],
+   "bank": [
+    "needed",
+    "missing",
+    "wishes",
+    "happy",
+    "broken",
+    "angrily"
+   ],
+   "zh": "上个月，我们学校为乡村小学组织了一次捐书活动。学生们带来了自己不再需要的故事书。我们仔细检查每本书，确保没有缺页。把两百本书装进整洁的箱子后，我们在每个箱子上写下了温暖的祝福。帮助更小的孩子阅读让每个人都很开心。",
+   "why": [
+    "不再需要的故事书，用一般过去时 needed。",
+    "no pages were missing 表示“没有缺页”。",
+    "wrote warm wishes 表示“写下温暖的祝福”。",
+    "make everyone happy 表示“使大家都开心”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-017",
+   "type": "fills",
+   "title": "Baking Bread With Dad",
+   "topic": "family",
+   "difficulty": "基础",
+   "knowledgePoint": "动词、名词与副词",
+   "parts": [
+    "On Sunday morning, Dad taught me how to bake simple bread. First, we mixed flour, warm water, and a little ",
+    " in a large bowl. After the dough grew twice its size, we shaped it into small ",
+    ". Half an hour later, a sweet smell ",
+    " the kitchen. Tasting warm bread made by ourselves felt ",
+    "."
+   ],
+   "answers": [
+    "salt",
+    "balls",
+    "filled",
+    "wonderful"
+   ],
+   "bank": [
+    "salt",
+    "balls",
+    "filled",
+    "wonderful",
+    "empty",
+    "slowly"
+   ],
+   "zh": "周日早上，爸爸教我烤简单的面包。首先，我们在大碗里混合面粉、温水和一点盐。面团发到两倍大后，我们把它捏成小圆球。半小时后，香甜的气味充满了厨房。品尝自己亲手做的热面包感觉棒极了。",
+   "why": [
+    "a little 后接不可数名词，“一点盐”用 salt。",
+    "shaped it into small balls 表示“捏成小圆球”。",
+    "一般过去时，香味“充满”了厨房用 filled。",
+    "系动词 felt 后接形容词 wonderful。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-018",
+   "type": "fills",
+   "title": "Cleaning the Classroom Windows",
+   "topic": "school",
+   "difficulty": "基础",
+   "knowledgePoint": "动词、介词与副词",
+   "parts": [
+    "Before the parents' meeting, our class stayed after school to clean the classroom. Two tall boys wiped the high windows ",
+    " wet cloths. Girls swept the floor and ",
+    " the desks in neat rows. Working together, we finished the whole job in twenty ",
+    ". Our classroom looked bright ",
+    " welcoming."
+   ],
+   "answers": [
+    "with",
+    "placed",
+    "minutes",
+    "and"
+   ],
+   "bank": [
+    "with",
+    "placed",
+    "minutes",
+    "and",
+    "but",
+    "hours"
+   ],
+   "zh": "家长会前，我们班放学后留下来打扫教室。两个高个子男生用湿布擦高处的窗户。女生扫地并把课桌摆成整齐的几排。大家齐心协力，二十分钟就完成了全部工作。我们的教室看起来明亮又温馨。",
+   "why": [
+    "表示使用工具“用湿布”，用介词 with。",
+    "与 swept 并列的一般过去时，“摆放”课桌用 placed。",
+    "in twenty minutes 表示“在二十分钟内”。",
+    "bright 与 welcoming 为并列褒义形容词，用 and。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-019",
+   "type": "fills",
+   "title": "A Walk Through the Autumn Park",
+   "topic": "nature",
+   "difficulty": "中考",
+   "knowledgePoint": "形容词、动词与连词",
+   "parts": [
+    "Last Saturday afternoon, my family walked through the city park. Golden leaves covered the quiet ",
+    " like a soft carpet. A cool breeze blew gently, ",
+    " the sunshine still felt warm. We sat on a wooden bench to ",
+    " the ducks swimming across the pond. Autumn is truly a ",
+    " season for outdoor walks."
+   ],
+   "answers": [
+    "paths",
+    "but",
+    "watch",
+    "lovely"
+   ],
+   "bank": [
+    "paths",
+    "but",
+    "watch",
+    "lovely",
+    "noisy",
+    "forgot"
+   ],
+   "zh": "上周六下午，我们一家在城市公园散步。金黄的树叶像柔软的地毯一样铺满安静的小径。凉风轻轻吹过，但阳光依然让人感到温暖。我们坐在木长椅上观看鸭子游过池塘。秋天真是户外散步的好季节。",
+   "why": [
+    "铺满安静的“小径”，用复数 paths。",
+    "前句“凉风吹”与后句“阳光依然温暖”形成转折，用 but。",
+    "to 后接动词原形，“观看”鸭子游泳用 watch。",
+    "修饰 season 表示“美好的季节”，用 lovely。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-020",
+   "type": "fills",
+   "title": "Learning to Play Chess",
+   "topic": "daily_life",
+   "difficulty": "中考",
+   "knowledgePoint": "动词、名词与连词",
+   "parts": [
+    "During the winter break, my cousin taught me how to play chess. At first, I moved pieces too ",
+    " and lost several games in a row. My cousin advised me to think two ",
+    " ahead before every move. Soon I learned to stay ",
+    " and watch the whole board. Playing chess has ",
+    " my focus a lot."
+   ],
+   "answers": [
+    "quickly",
+    "steps",
+    "calm",
+    "improved"
+   ],
+   "bank": [
+    "quickly",
+    "steps",
+    "calm",
+    "improved",
+    "carelessly",
+    "because"
+   ],
+   "zh": "寒假期间，表哥教我下国际象棋。起初我走棋太快，连输了好几局。表哥建议我每步之前先往前想两步。很快我学会了保持冷静并观察全局。下棋大大提高了我的专注力。",
+   "why": [
+    "修饰动词 moved 表示“太快地”，用副词 quickly。",
+    "think two steps ahead 表示“提前想两步”。",
+    "stay calm 表示“保持冷静”。",
+    "has 后接过去分词构成现在完成时，“提高”专注力用 improved。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-021",
+   "type": "fills",
+   "title": "A Visit to a Tea House",
+   "topic": "culture",
+   "difficulty": "拔高",
+   "knowledgePoint": "名词、动词与形容词",
+   "parts": [
+    "Last weekend, my parents took me to a quiet traditional tea house. The host showed us how to ",
+    " hot water slowly over green tea leaves. Soon, fresh leaves unfolded and a light ",
+    " rose from the cup. We drank slowly while listening to ",
+    " folk music. That peaceful afternoon taught me to slow ",
+    " in a busy week."
+   ],
+   "answers": [
+    "pour",
+    "scent",
+    "soft",
+    "down"
+   ],
+   "bank": [
+    "pour",
+    "scent",
+    "soft",
+    "down",
+    "up",
+    "heavy"
+   ],
+   "zh": "上周末，父母带我去了安静的传统茶馆。茶艺师向我们展示如何缓缓将热水倒在绿茶叶上。很快，嫩叶舒展，杯中升起淡淡的清香。我们一边听着轻柔的民乐一边慢饮。那个宁静的下午教会我在忙碌的一周里放慢脚步。",
+   "why": [
+    "pour... over... 表示“把……倒在……上”。",
+    "a light scent 表示“淡淡的清香”。",
+    "修饰 folk music 表示“轻柔的”，用 soft。",
+    "slow down 为固定搭配，表示“放慢节奏”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-022",
+   "type": "fills",
+   "title": "Packing for a Mountain Hike",
+   "topic": "safety",
+   "difficulty": "中考",
+   "knowledgePoint": "动词、名词与介词",
+   "parts": [
+    "Before hiking in the mountains, careful packing is very important. First, put on shoes ",
+    " good grip so you will not slip on wet stones. Always carry enough drinking water and a ",
+    " jacket in case the wind turns cold. Never leave litter ",
+    " the trail. Respecting nature keeps every ",
+    " safe and enjoyable."
+   ],
+   "answers": [
+    "with",
+    "light",
+    "on",
+    "trip"
+   ],
+   "bank": [
+    "with",
+    "light",
+    "on",
+    "trip",
+    "without",
+    "heavy"
+   ],
+   "zh": "去山区徒步前，认真打包非常重要。首先，穿上防滑性好的鞋子，以免在湿石头上滑倒。务必带够饮用水和一件轻便外套，以防起风变冷。绝不要把垃圾留在小路上。尊重自然能让每一次出行都安全愉快。",
+   "why": [
+    "shoes with good grip 表示“抓地力好的鞋子”。",
+    "a light jacket 表示“一件轻便外套”。",
+    "leave litter on the trail 表示“把垃圾留在小路上”。",
+    "every trip 表示“每一次旅行/出行”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-023",
+   "type": "fills",
+   "title": "The Class English Corner",
+   "topic": "school",
+   "difficulty": "基础",
+   "knowledgePoint": "动词、名词与形容词",
+   "parts": [
+    "Every Thursday afternoon, our class holds a twenty-minute English corner. Students sit in small circles and ",
+    " simple topics like hobbies or favourite books. Nobody laughs when someone makes a ",
+    ". Instead, everyone claps to encourage shy ",
+    ". Speaking a little every week makes us much more ",
+    "."
+   ],
+   "answers": [
+    "discuss",
+    "mistake",
+    "speakers",
+    "confident"
+   ],
+   "bank": [
+    "discuss",
+    "mistake",
+    "speakers",
+    "confident",
+    "afraid",
+    "silent"
+   ],
+   "zh": "每周四下午，我们班都会举办二十分钟的英语角。学生们围成小圈，讨论兴趣爱好或最喜欢的书等简单话题。当有人犯错时，没有人嘲笑。相反，大家都会鼓掌鼓励害羞的发言者。每周说一点让我们变得自信多了。",
+   "why": [
+    "与 sit 并列的一般现在时，“讨论”话题用 discuss。",
+    "make a mistake 为固定搭配，“犯错误”。",
+    "encourage shy speakers 表示“鼓励害羞的发言者”。",
+    "more confident 表示“更自信”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-024",
+   "type": "fills",
+   "title": "Saving Old Newspapers",
+   "topic": "environment",
+   "difficulty": "基础",
+   "knowledgePoint": "动词、名词与副词",
+   "parts": [
+    "At our home, we never throw old newspapers into the rubbish bin right away. Instead, we stack them ",
+    " in a dry corner of the balcony. Once a month, we tie them up and ",
+    " them to a nearby recycling station. Sometimes we also use clean newspaper sheets to ",
+    " glass windows. Small habits turn waste into ",
+    " things."
+   ],
+   "answers": [
+    "neatly",
+    "carry",
+    "clean",
+    "useful"
+   ],
+   "bank": [
+    "neatly",
+    "carry",
+    "clean",
+    "useful",
+    "messy",
+    "break"
+   ],
+   "zh": "在我们家，从不把旧报纸直接扔进垃圾桶。相反，我们把它们整齐地叠放在阳台干燥的角落。每月一次，我们把报纸捆好送到附近的回收站。有时我们还会用干净的报纸擦玻璃窗。小习惯能把废品变成有用的东西。",
+   "why": [
+    "修饰动词 stack 表示“整齐地叠放”，用副词 neatly。",
+    "与 tie 并列，“搬运/送到”回收站用 carry。",
+    "use... to clean... 表示“用……来擦洗……”。",
+    "修饰 things 表示“有用的东西”，用 useful。"
+   ],
+   "reviewed": true
+  },
+  {
+   "id": "FL-R-025",
+   "type": "fills",
+   "title": "A Kind Bus Driver",
+   "topic": "community",
+   "difficulty": "中考",
+   "knowledgePoint": "动词、形容词与代词",
+   "parts": [
+    "Yesterday evening, an elderly man got on the bus carrying two heavy bags. Seeing that all seats were ",
+    ", a young girl stood up at once to offer hers. The driver waited ",
+    " until the old man sat down safely before starting the bus. Several passengers smiled at the ",
+    " scene. Kindness often begins with a ",
+    " action."
+   ],
+   "answers": [
+    "taken",
+    "patiently",
+    "warm",
+    "small"
+   ],
+   "bank": [
+    "taken",
+    "patiently",
+    "warm",
+    "small",
+    "empty",
+    "angrily"
+   ],
+   "zh": "昨天傍晚，一位老人提着两个沉重的袋子上了公交车。看到所有座位都已坐满，一位年轻女孩立刻起身让座。司机耐心地等老人坐稳后才发动公交车。几位乘客对这一温暖的画面露出了微笑。善意往往始于一个微小的举动。",
+   "why": [
+    "all seats were taken 表示“所有座位都被占了/坐满了”。",
+    "修饰动词 waited 表示“耐心地等待”，用副词 patiently。",
+    "修饰 scene 表示“温暖的画面”，用 warm。",
+    "a small action 表示“一个微小的举动”。"
+   ],
+   "reviewed": true
+  },
+  {
+   "title": "A Map for New Students",
+   "topic": "校园生活",
+   "parts": [
+    "When our school welcomed students from another town, Kai noticed that several of them could not find the science building. Rather than simply pointing, he ",
+    " to draw a map. He marked the main ",
+    " and added arrows to show the correct ",
+    ". His friend suggested using different colours to make the information easier to ",
+    ". They asked two newcomers to ",
+    " it before printing copies. One student pointed out a missing flight of stairs on the floor plan: a whole ",
+    " connecting two floors was absent. After fixing the problem, the team placed the maps beside the school ",
+    ". Now new students can reach their classrooms more ",
+    "."
+   ],
+   "bank": [
+    "entrances",
+    "offered",
+    "easily",
+    "direction",
+    "staircase",
+    "test",
+    "understand",
+    "gate"
+   ],
+   "answers": [
+    "offered",
+    "entrances",
+    "direction",
+    "understand",
+    "test",
+    "staircase",
+    "gate",
+    "easily"
+   ],
+   "why": [
+    "offer to do sth. 表示主动提出做某事",
+    "学校各建筑的入口用 entrances",
+    "箭头用来指示方向",
+    "make sth. easier to do，此处指理解地图信息",
+    "请新生试用地图，test 表示测试",
+    "楼层间的通道为 staircase 楼梯",
+    "school gate 指校门",
+    "副词 easily 修饰 reach，表示更轻松"
+   ],
+   "zh": "学校迎来来自另一座城镇的学生时，凯注意到其中几人找不到科学楼。他没有简单指路，而是主动提出绘制地图。他标出主要入口，添加箭头指示正确方向。朋友建议用不同颜色让信息更易理解。他们请两位新生试用地图，再印制副本。一位学生指出平面图漏画了一处连接两层楼的楼梯。解决问题后，团队把地图放在校门旁。现在新生可以更轻松地到达教室。",
+   "id": "E21-30D-FILLS-0001",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Missing Seedlings",
+   "topic": "环境保护",
+   "parts": [
+    "On Monday, a group of children found that several young plants in their school garden had disappeared. They first ",
+    " that someone had taken them. However, small marks in the soil looked like animal ",
+    ". Their teacher encouraged them to examine the ",
+    " instead of blaming anyone. They discovered that birds had pulled the plants out while looking for ",
+    ". To protect the remaining plants, the children placed a light ",
+    " over the beds. They checked it every morning to make sure no bird was ",
+    ". A week later, the garden was full of new ",
+    ". The children learned that a good solution begins with careful ",
+    "."
+   ],
+   "bank": [
+    "observation",
+    "footprints",
+    "evidence",
+    "trapped",
+    "growth",
+    "net",
+    "suspected",
+    "worms"
+   ],
+   "answers": [
+    "suspected",
+    "footprints",
+    "evidence",
+    "worms",
+    "net",
+    "trapped",
+    "growth",
+    "observation"
+   ],
+   "why": [
+    "suspect 表示怀疑，此处根据现场推测原因",
+    "土中的动物脚印为 footprints",
+    "examine the evidence 指检查证据",
+    "鸟类在土里寻找的虫子为 worms",
+    "用网罩住植物，net 表示网",
+    "be trapped 表示被困住",
+    "new growth 指新生植物或新长出的部分",
+    "careful observation 表示仔细观察"
+   ],
+   "zh": "周一，一群孩子发现学校花园里几株幼苗不见了。他们起初怀疑有人拿走了它们。然而，土里的小印记看起来像动物脚印。老师鼓励他们检查证据，而不是责怪别人。他们发现鸟儿寻找虫子时把幼苗拔了出来。为了保护剩下的植物，孩子们在苗床上罩了一层轻网。他们每天早上检查，以确保没有鸟被困住。一周后，花园里长满新苗。孩子们懂得了好的解决办法始于仔细观察。",
+   "id": "E21-30D-FILLS-0002",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Voice on the Train",
+   "topic": "社会生活",
+   "parts": [
+    "During a train journey, Nora heard a little girl crying because she could not find her grandmother. Nora stayed ",
+    " and asked the girl to describe her grandmother's ",
+    ". Rather than leaving the girl alone, Nora contacted a member of the train ",
+    ". The worker made an ",
+    " over the loudspeaker. Within minutes, an elderly woman came running towards them and held the child ",
+    ". She wanted to give Nora some money as a ",
+    ". Nora politely refused and returned to her ",
+    ". The experience reminded her how important it is to respond ",
+    " when someone needs help."
+   ],
+   "bank": [
+    "reward",
+    "seat",
+    "kindly",
+    "staff",
+    "appearance",
+    "announcement",
+    "tightly",
+    "calm"
+   ],
+   "answers": [
+    "calm",
+    "appearance",
+    "staff",
+    "announcement",
+    "tightly",
+    "reward",
+    "seat",
+    "kindly"
+   ],
+   "why": [
+    "stay calm 是保持冷静",
+    "describe one's appearance 指描述外貌",
+    "train staff 指列车工作人员",
+    "make an announcement 表示发布广播通知",
+    "tightly 修饰 held，表示紧紧地抱住",
+    "reward 表示对帮助的酬谢",
+    "列车上回到自己的座位用 seat",
+    "kindly 修饰 respond，表示善意地回应"
+   ],
+   "zh": "一次火车旅行中，诺拉听见一个小女孩哭泣，因为她找不到奶奶。诺拉保持冷静，让女孩描述奶奶的外貌。诺拉没有让女孩独处，而是联系列车工作人员。工作人员通过扬声器广播通知。几分钟内，一位老妇人跑过来紧紧抱住孩子。她想给诺拉一些钱作为酬谢。诺拉礼貌拒绝，回到自己的座位。这段经历提醒她，当别人需要帮助时，善意回应十分重要。",
+   "id": "E21-30D-FILLS-0003",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Reading the Labels",
+   "topic": "健康生活",
+   "parts": [
+    "At a supermarket, Jun compared two boxes of breakfast cereal. Both packages looked ",
+    ". However, their labels showed very different amounts of ",
+    ". He also checked the serving ",
+    " because one box used a smaller serving in its table. His sister pointed out that the most colourful package was not ",
+    " the healthiest choice. They decided to compare the products using the same ",
+    ". In the end, they selected one with more whole grains and less added sweetener. At home, Jun wrote a short ",
+    " on the shopping list. It said that good decisions depend on useful ",
+    " rather than clever ",
+    "."
+   ],
+   "bank": [
+    "reminder",
+    "weight",
+    "advertising",
+    "size",
+    "information",
+    "attractive",
+    "necessarily",
+    "sugar"
+   ],
+   "answers": [
+    "attractive",
+    "sugar",
+    "size",
+    "necessarily",
+    "weight",
+    "reminder",
+    "information",
+    "advertising"
+   ],
+   "why": [
+    "look 后接形容词 attractive，表示有吸引力",
+    "营养标签上显示含糖量",
+    "serving size 指每份食用量",
+    "not necessarily 表示不一定",
+    "按相同重量进行比较用 weight",
+    "reminder 表示提醒事项",
+    "营养标签提供有效信息",
+    "clever advertising 指巧妙的广告宣传"
+   ],
+   "zh": "在超市里，俊比较了两盒早餐谷物。两种包装看起来都很吸引人。然而，标签显示它们的含糖量很不一样。他还检查了每份食用量，因为其中一盒的表格使用了较小的份量。姐姐指出，颜色最鲜艳的包装不一定是最健康的选择。他们决定用相同重量来比较产品。最终，他们选了全谷物更多、添加甜味剂更少的一种。回家后，俊在购物清单上写了一条提醒：好的决定依靠有用的信息，而不是巧妙的广告。",
+   "id": "E21-30D-FILLS-0004",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Museum's Quiet Hour",
+   "topic": "文化生活",
+   "parts": [
+    "A small museum introduced a quiet hour for visitors who find loud sounds uncomfortable. During this hour, staff ",
+    " the volume of the videos and turned off flashing lights. Visitors could explore at their own ",
+    ". A volunteer prepared a simple floor ",
+    " so that families could choose where to go. The museum also provided a resting ",
+    " near the entrance. Parents said the changes helped their children feel more ",
+    ". The museum director invited visitors to share their ",
+    ". She used their suggestions to improve future ",
+    ". The programme showed that small changes can make public spaces more ",
+    "."
+   ],
+   "bank": [
+    "welcoming",
+    "feedback",
+    "visits",
+    "lowered",
+    "area",
+    "plan",
+    "relaxed",
+    "pace"
+   ],
+   "answers": [
+    "lowered",
+    "pace",
+    "plan",
+    "area",
+    "relaxed",
+    "feedback",
+    "visits",
+    "welcoming"
+   ],
+   "why": [
+    "lower the volume 表示调低音量",
+    "at one's own pace 表示按自己的节奏",
+    "floor plan 指建筑平面图",
+    "resting area 指休息区",
+    "feel relaxed 指感到放松",
+    "share feedback 表示提供反馈",
+    "future visits 指今后的参观活动",
+    "形容词 welcoming 表示友好、让人愿意进入"
+   ],
+   "zh": "一家小博物馆为觉得噪音不舒服的游客推出安静参观时段。在这一时段，工作人员降低视频音量并关闭闪烁灯光。游客可以按照自己的节奏参观。一名志愿者准备了简明平面图，让家庭选择去哪里。博物馆还在入口附近提供休息区。家长说这些变化让孩子感觉更放松。馆长邀请游客分享反馈，并用建议改善未来的参观体验。该项目表明，小改变也能让公共空间更加友好。",
+   "id": "E21-30D-FILLS-0005",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Clock That Stopped",
+   "topic": "科技探索",
+   "parts": [
+    "An old clock in the school hall stopped working. Mei's science teacher suggested checking it before buying a new one. First, the students removed the dead ",
+    ". Then they examined the metal ",
+    ". One of them was covered in dust. After cleaning it, they inserted a fresh battery and waited for the clock's second ",
+    " to move. Nothing happened at first, but Mei noticed that the hands were ",
+    " each other. The teacher adjusted them with a small ",
+    ". Soon the clock began ticking ",
+    ". Repairing it saved money and reduced electronic ",
+    ". Mei learned not to replace an object before understanding the ",
+    "."
+   ],
+   "bank": [
+    "hand",
+    "waste",
+    "battery",
+    "regularly",
+    "contacts",
+    "tool",
+    "touching",
+    "fault"
+   ],
+   "answers": [
+    "battery",
+    "contacts",
+    "hand",
+    "touching",
+    "tool",
+    "regularly",
+    "waste",
+    "fault"
+   ],
+   "why": [
+    "电池耗尽时需取出 battery",
+    "电池接触的金属触点为 contacts",
+    "second hand 指秒针",
+    "指针相碰会阻碍转动，touch 表示接触",
+    "调节指针所用的工具为 tool",
+    "regularly 修饰 ticking，表示规律地响动",
+    "electronic waste 指电子垃圾",
+    "fault 指设备的故障"
+   ],
+   "zh": "学校礼堂里一座旧钟停止运转。梅的科学老师建议先检查，再买新的。首先学生们取出没电的电池，然后检查金属触点。其中一个触点布满灰尘。清理后，他们装入新电池，等待秒针移动。起初没有动静，但梅发现指针互相碰到了。老师用小工具调整它们。很快，时钟开始有规律地滴答作响。修好它既省钱，又减少电子垃圾。梅明白了，在弄清故障前不要急着更换物品。",
+   "id": "E21-30D-FILLS-0006",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Letters Across Generations",
+   "topic": "家庭生活",
+   "parts": [
+    "When Sam's grandmother moved to a smaller flat, she found a box of letters from her youth. Sam offered to put them in date ",
+    ". Some letters had become very ",
+    ". He washed and dried his hands before handling them and made digital ",
+    ". His grandmother explained the people and places mentioned in each letter. Sam recorded her words with her ",
+    ". Later, he wrote captions to identify the ",
+    ". He shared the files only with family members to protect their ",
+    ". At the next family meal, everyone gathered to read the stories ",
+    ". The letters became a valuable record of family ",
+    "."
+   ],
+   "bank": [
+    "fragile",
+    "history",
+    "permission",
+    "writers",
+    "order",
+    "together",
+    "copies",
+    "privacy"
+   ],
+   "answers": [
+    "order",
+    "fragile",
+    "copies",
+    "permission",
+    "writers",
+    "privacy",
+    "together",
+    "history"
+   ],
+   "why": [
+    "in date order 表示按日期顺序",
+    "fragile 表示易损坏，适合形容老旧纸张",
+    "make digital copies 指制作数字副本",
+    "with one's permission 指经某人允许",
+    "writer 指信件的写信人",
+    "protect privacy 指保护隐私",
+    "together 修饰 read，表示一起阅读",
+    "family history 指家族历史"
+   ],
+   "zh": "山姆的奶奶搬进较小的公寓时，发现一盒年轻时的信件。山姆主动提出按日期整理它们。有些信纸已经很脆弱。他先洗净擦干双手，再接触信件并制作数字副本。奶奶解释了每封信中提到的人和地点。山姆经奶奶允许记录她的话。后来他写下说明，标明写信人。他只和家庭成员分享文件，以保护他们的隐私。在下一次家庭聚餐时，大家聚在一起阅读故事。这些信成了宝贵的家族历史记录。",
+   "id": "E21-30D-FILLS-0007",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Testing the Paper Bridge",
+   "topic": "科技探索",
+   "parts": [
+    "Three classmates wanted to build a bridge from paper. Their first design collapsed under a few coins. Instead of calling the experiment a ",
+    ", they examined where the paper had bent. One student suggested folding the paper into a series of ",
+    ". They built a second model using the same amount of ",
+    " so that the comparison would be fair. This time the bridge held many more ",
+    ". They recorded the maximum load in a ",
+    ". Each student explained one part of their bridge ",
+    ". The teacher praised their willingness to revise several of their original ",
+    ". The most important lesson was that mistakes can lead to ",
+    "."
+   ],
+   "bank": [
+    "table",
+    "failure",
+    "ideas",
+    "triangles",
+    "design",
+    "improvement",
+    "material",
+    "coins"
+   ],
+   "answers": [
+    "failure",
+    "triangles",
+    "material",
+    "coins",
+    "table",
+    "design",
+    "ideas",
+    "improvement"
+   ],
+   "why": [
+    "call sth. a failure 指认为某事失败",
+    "triangles 为三角形，常用于支撑结构",
+    "same amount of material 指相同材料用量",
+    "前文用硬币加载，此处指承重的硬币",
+    "将数据记录到表格中用 table",
+    "design 指桥梁的结构设计",
+    "revise one's ideas 表示调整原先的想法",
+    "lead to improvement 表示带来改进"
+   ],
+   "zh": "三名同学想用纸搭一座桥。他们的第一种设计在几枚硬币的重量下塌了。他们没有把实验视为失败，而是查看纸在哪里弯曲。一名学生建议把纸折成一系列三角形。他们使用同样数量的材料搭建第二个模型，以使比较公平。这次桥承受了更多硬币。他们把最大承重记录在表格中。每名学生解释设计的一部分。老师表扬他们愿意修改想法。最重要的教训是，错误可以带来改进。",
+   "id": "E21-30D-FILLS-0008",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Slow Morning Run",
+   "topic": "运动健康",
+   "parts": [
+    "After joining a running club, Li wanted to finish every practice faster than the others. Soon his legs felt ",
+    ". His coach advised him to reduce his ",
+    " and pay attention to his breathing. At the next session, Li started with gentle walking as a ",
+    ". He then ran at a comfortable pace instead of trying to ",
+    " the other runners. After training, he drank water and allowed time for ",
+    ". He kept a diary to record how he ",
+    " rather than only recording his time. Gradually, he was able to run a longer ",
+    ". He discovered that steady progress is often more important than immediate ",
+    "."
+   ],
+   "bank": [
+    "victory",
+    "speed",
+    "distance",
+    "warm-up",
+    "recovery",
+    "sore",
+    "felt",
+    "overtake"
+   ],
+   "answers": [
+    "sore",
+    "speed",
+    "warm-up",
+    "overtake",
+    "recovery",
+    "felt",
+    "distance",
+    "victory"
+   ],
+   "why": [
+    "feel sore 表示感到酸痛",
+    "reduce speed 表示降低跑步速度",
+    "warm-up 指热身活动",
+    "overtake other runners 表示超过其他跑者",
+    "recovery 指运动后身体恢复",
+    "过去时 felt 表示当时的身体感受",
+    "run a longer distance 指跑更长距离",
+    "victory 表示胜利，与短期追求速度的结果相对"
+   ],
+   "zh": "加入跑步俱乐部后，小李希望每次练习都比别人快。很快，他双腿感到酸痛。教练建议他降低速度并注意呼吸。下次训练时，小李先轻松步行热身。随后，他按照舒适节奏跑步，而不是努力超越其他跑者。训练后，他喝水并留出恢复时间。他记日记记录自己的感受，而不只记录用时。渐渐地，他能跑更长的距离。他发现，稳定进步通常比眼前的胜利更重要。",
+   "id": "E21-30D-FILLS-0009",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Bowl at the Market",
+   "topic": "传统文化",
+   "parts": [
+    "At a weekend market, Aya met a craftsman who made wooden bowls. She asked why each bowl had a different ",
+    ". He explained that the marks came from the tree itself. Some pieces of wood were too soft, while others were very ",
+    ". Aya watched him use sandpaper to smooth the ",
+    ". Before applying oil, he checked the bowl for tiny ",
+    ". He told her that wasting wood would be a poor use of natural ",
+    ". Even the small leftover pieces could become useful ",
+    ". Aya bought a bowl and asked how to care for it ",
+    ". She left the market with a deeper appreciation of traditional ",
+    "."
+   ],
+   "bank": [
+    "resources",
+    "surface",
+    "cracks",
+    "pattern",
+    "craftsmanship",
+    "objects",
+    "durable",
+    "properly"
+   ],
+   "answers": [
+    "pattern",
+    "durable",
+    "surface",
+    "cracks",
+    "resources",
+    "objects",
+    "properly",
+    "craftsmanship"
+   ],
+   "why": [
+    "pattern 指木材天然纹路形成的图案",
+    "durable 表示耐用，和材质选择有关",
+    "smooth the surface 表示打磨表面",
+    "cracks 指木材上的细小裂缝",
+    "natural resources 指自然资源",
+    "objects 指可使用的小物品",
+    "properly 修饰 care for，表示正确保养",
+    "traditional craftsmanship 指传统手工技艺"
+   ],
+   "zh": "周末集市上，阿雅遇到一位制作木碗的工匠。她问为什么每个木碗都有不同的纹路。他解释说这些纹路来自树木本身。有些木料过软，有些则非常耐用。阿雅看着他用砂纸磨光表面。涂油前，他检查碗上是否有细小裂缝。他告诉她，浪费木材是不善用自然资源。即使剩下的小木块也可以变成有用的物品。阿雅买了一个碗并询问正确保养的方法。离开集市时，她对传统手工技艺有了更深的认识。",
+   "id": "E21-30D-FILLS-0010",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Empty Lunchbox",
+   "topic": "校园生活",
+   "parts": [
+    "One day, Tom noticed that a classmate never ate lunch at school. Instead of asking about the situation in front of everyone, he spoke to the teacher in ",
+    ". The teacher listened carefully and helped arrange a school meal without drawing ",
+    ". Tom realised that offering help should not make another person feel ",
+    ". Later, the class started a project to reduce food ",
+    ". They encouraged students to take only the amount they could ",
+    ". Unopened items were handled according to the school's safety ",
+    ". The teacher reminded them that everyone deserves to be treated with ",
+    ". The project taught the students to handle private matters with great ",
+    "."
+   ],
+   "bank": [
+    "rules",
+    "finish",
+    "waste",
+    "attention",
+    "ashamed",
+    "care",
+    "respect",
+    "private"
+   ],
+   "answers": [
+    "private",
+    "attention",
+    "ashamed",
+    "waste",
+    "finish",
+    "rules",
+    "respect",
+    "care"
+   ],
+   "why": [
+    "in private 表示私下地",
+    "draw attention 表示引起注意",
+    "feel ashamed 表示感到羞愧",
+    "food waste 指食物浪费",
+    "finish the food 指吃完食物",
+    "safety rules 指安全规定",
+    "be treated with respect 表示受到尊重。",
+    "care 表示谨慎与体贴"
+   ],
+   "zh": "一天，汤姆发现一名同学从不在学校吃午饭。他没有当众询问情况，而是私下和老师交谈。老师认真倾听，并在不引人注意的情况下帮助安排学校餐食。汤姆意识到，提供帮助不应该让他人感到羞愧。后来，全班开展减少食物浪费的项目。他们鼓励学生只拿自己能吃完的份量。未开封的食品按学校安全规定处理。老师提醒他们每个人都值得尊重。该项目教会学生非常谨慎地处理隐私问题。",
+   "id": "E21-30D-FILLS-0011",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Safe Place for Books",
+   "topic": "社区生活",
+   "parts": [
+    "A neighbourhood reading shelf stood outdoors near a bus stop. After several rainy days, volunteers discovered that many books were ",
+    ". They did not want to throw the books away, so they moved them into a dry ",
+    ". The volunteers installed a small roof and a waterproof ",
+    ". They also added tiny holes to allow air to ",
+    ". A sign asked visitors to close the shelf after every ",
+    ". Children helped sort books according to their ",
+    ". A month later, the shelf received more books from local ",
+    ". The volunteers found that taking responsibility for a shared space builds a sense of ",
+    "."
+   ],
+   "bank": [
+    "room",
+    "donors",
+    "subjects",
+    "door",
+    "use",
+    "damp",
+    "belonging",
+    "circulate"
+   ],
+   "answers": [
+    "damp",
+    "room",
+    "door",
+    "circulate",
+    "use",
+    "subjects",
+    "donors",
+    "belonging"
+   ],
+   "why": [
+    "damp 表示潮湿",
+    "room 指室内房间",
+    "防水门用来封闭书架，door 符合语境",
+    "air circulates 指空气流通",
+    "after every use 表示每次使用后",
+    "按书籍主题分类用 subjects",
+    "donors 指捐赠者",
+    "a sense of belonging 指归属感"
+   ],
+   "zh": "社区里一个户外读书架设在公交站附近。连续几天下雨后，志愿者发现许多书都潮湿了。他们不想把书扔掉，就把书搬进干燥房间。他们安装了小屋顶和防水门，还开了一些小孔让空气流通。标牌提醒游客每次使用后关好书架。孩子们帮助按主题分类图书。一个月后，书架收到当地捐赠者送来的更多书籍。志愿者发现，为共享空间承担责任可以建立归属感。",
+   "id": "E21-30D-FILLS-0012",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Different Kind of Gift",
+   "topic": "家庭生活",
+   "parts": [
+    "For his father's birthday, Ben wanted to buy an expensive watch. His sister suggested preparing something more ",
+    " to their father, such as a collection of his own stories. They asked relatives to send short messages about their favourite ",
+    ". Ben collected the messages and arranged them in a small ",
+    ". He added old photos, careful not to damage the original ",
+    ". On his birthday, his father read each page in ",
+    ". Then he smiled and told the children that their effort meant more than the ",
+    ". Ben realised that a gift does not need to be costly to be ",
+    ". Sometimes the time we spend on others is the most valuable ",
+    "."
+   ],
+   "bank": [
+    "meaningful",
+    "price",
+    "prints",
+    "silence",
+    "personal",
+    "album",
+    "present",
+    "memories"
+   ],
+   "answers": [
+    "personal",
+    "memories",
+    "album",
+    "prints",
+    "silence",
+    "price",
+    "meaningful",
+    "present"
+   ],
+   "why": [
+    "personal 表示体现个人情感的",
+    "favourite memories 指美好的回忆",
+    "album 指相册或纪念册",
+    "original prints 指原始纸质照片",
+    "in silence 表示默默地",
+    "price 指物品的价格",
+    "meaningful 表示有意义的",
+    "present 指礼物"
+   ],
+   "zh": "为了给爸爸过生日，本想买一块昂贵的手表。姐姐建议准备一份与爸爸个人经历有关的礼物，比如他的故事集。他们请亲属发来关于最美好回忆的简短留言。本收集留言，整理成一本小纪念册。他加上旧照片，注意不损坏原始纸质照片。生日当天，爸爸默默地阅读每一页。随后他微笑着告诉孩子们，他们付出的努力比价格更重要。本意识到，礼物不必昂贵也能有意义。有时，我们为别人付出的时间就是最珍贵的礼物。",
+   "id": "E21-30D-FILLS-0013",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "What the Clouds Tell Us",
+   "topic": "自然探索",
+   "parts": [
+    "A geography teacher asked the class to keep a weather diary. Each morning, students noted the temperature and the cloud ",
+    ". They drew simple shapes to describe what the clouds looked ",
+    ". On several days, dark clouds appeared shortly before heavy ",
+    ". However, the students found that clouds did not always bring rain. They compared their notes with local weather ",
+    ". The teacher explained that weather depends on many ",
+    ". Instead of making a prediction from one sign, they learned to consider several pieces of ",
+    ". The diary helped them distinguish a useful observation from a certain ",
+    ". They now understood why scientific predictions sometimes need to be ",
+    "."
+   ],
+   "bank": [
+    "cover",
+    "data",
+    "like",
+    "rainfall",
+    "updated",
+    "factors",
+    "forecasts",
+    "conclusion"
+   ],
+   "answers": [
+    "cover",
+    "like",
+    "rainfall",
+    "forecasts",
+    "factors",
+    "data",
+    "conclusion",
+    "updated"
+   ],
+   "why": [
+    "cloud cover 指云层覆盖状况",
+    "look like 表示看起来像",
+    "heavy rainfall 指强降雨",
+    "weather forecasts 指天气预报",
+    "many factors 指多种影响因素",
+    "pieces of data 指多项数据",
+    "conclusion 指根据证据得出的结论",
+    "be updated 表示需要更新"
+   ],
+   "zh": "地理老师要求全班记录天气日记。每天早上，学生记录气温和云层覆盖状况。他们画简单的图形描述云的形状。有几天，乌云在强降雨前不久出现。然而，学生发现云并不总带来雨。他们将笔记与当地天气预报进行比较。老师解释说天气取决于很多因素。他们学会不只根据一种迹象预测，而要考虑多项数据。日记帮助他们区分有用的观察和确定的结论。他们现在明白科学预测有时为什么需要更新。",
+   "id": "E21-30D-FILLS-0014",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Ticket for Tomorrow",
+   "topic": "城市交通",
+   "parts": [
+    "Annie planned to visit her cousin by bus. At the station, she read the electronic timetable and bought a ticket from a machine. Before paying, she checked the departure ",
+    ". To her surprise, the machine had automatically selected tomorrow instead of today. She pressed the ",
+    " button and corrected the selection. The machine printed a ",
+    " as well as the ticket. Annie placed both in a safe ",
+    ". When the bus arrived, she showed her ticket to the ",
+    ". An elderly passenger beside her needed help reading the timetable. Annie explained the route and the expected ",
+    " time. She found that checking small ",
+    " can prevent unnecessary trouble. Her careful preparation made the journey much more ",
+    "."
+   ],
+   "bank": [
+    "back",
+    "details",
+    "receipt",
+    "driver",
+    "pocket",
+    "arrival",
+    "date",
+    "pleasant"
+   ],
+   "answers": [
+    "date",
+    "back",
+    "receipt",
+    "pocket",
+    "driver",
+    "arrival",
+    "details",
+    "pleasant"
+   ],
+   "why": [
+    "departure date 指出发日期",
+    "back button 指返回按钮",
+    "receipt 指付款后凭证",
+    "pocket 指衣物上可安全放票的口袋",
+    "公交车驾驶员为 driver",
+    "arrival time 指到达时间",
+    "details 指日期等细节",
+    "pleasant 表示令人愉快的"
+   ],
+   "zh": "安妮计划乘公交车去看望表亲。到车站后，她查看电子时刻表并在机器上买票。付款前，她核对了出发日期。令她惊讶的是，机器自动选择了明天而不是今天。她按返回键修改选择。机器打印了收据和车票。安妮把两者放在安全的口袋里。公交车到来后，她向司机出示车票。身边一位老人需要帮忙看时刻表。安妮解释了路线和预计到达时间。她发现核对小细节可以避免不必要的麻烦。充分准备让旅程更愉快。",
+   "id": "E21-30D-FILLS-0015",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Music Without a Stage",
+   "topic": "艺术生活",
+   "parts": [
+    "The school choir planned to perform in the hall, but a broken sound system made the room unavailable. The music teacher asked the singers whether they could perform without a single piece of sound ",
+    ". They chose a sheltered courtyard instead of cancelling the ",
+    ". Because there were no microphones, they stood closer together to hear one ",
+    ". A student rearranged the song order to suit the outdoor ",
+    ". Some younger children sat nearby and listened ",
+    ". As the final song ended, the audience clapped with ",
+    ". The choir learned to adapt to an unexpected ",
+    ". They also discovered that a good performance depends on cooperation, not just advances in digital ",
+    "."
+   ],
+   "bank": [
+    "equipment",
+    "change",
+    "quietly",
+    "technology",
+    "space",
+    "concert",
+    "another",
+    "enthusiasm"
+   ],
+   "answers": [
+    "equipment",
+    "concert",
+    "another",
+    "space",
+    "quietly",
+    "enthusiasm",
+    "change",
+    "technology"
+   ],
+   "why": [
+    "sound equipment 指音响设备。",
+    "cancel the concert 指取消音乐会",
+    "one another 表示互相",
+    "outdoor space 指户外空间",
+    "quietly 修饰 listened",
+    "with enthusiasm 表示热情地",
+    "unexpected change 指意外变化",
+    "advances in digital technology 指数字技术的进步。"
+   ],
+   "zh": "学校合唱团计划在礼堂演出，但音响系统损坏，礼堂无法使用。音乐老师问歌手们能否不依赖音响设备演出。他们选择有遮蔽的庭院，而不是取消音乐会。因为没有麦克风，他们站得更近以便互相听见。一名学生调整曲目顺序，使之适合户外空间。一些年龄较小的孩子坐在附近安静聆听。最后一首歌结束时，观众热情鼓掌。合唱团学会了适应意外变化，也发现好的演出依靠合作，而不只是数字技术的进步。",
+   "id": "E21-30D-FILLS-0016",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Keeping a Promise",
+   "topic": "人际交往",
+   "parts": [
+    "Rui promised to return a friend's novel on Friday. On Thursday evening, he realised that his younger brother had accidentally spilled juice on its ",
+    ". He tried to clean it carefully, but a mark remained. He considered buying another copy without saying anything, then decided to tell the ",
+    ". He explained what had happened and offered to ",
+    " the book. His friend appreciated his ",
+    " and said the novel still could be read. They agreed that Rui would buy a protective ",
+    " for it instead. Rui felt ",
+    " that they had found a solution. He learned that taking responsibility for a mistake can build ",
+    ". Keeping a promise includes dealing with problems ",
+    "."
+   ],
+   "bank": [
+    "relieved",
+    "sleeve",
+    "openly",
+    "honesty",
+    "replace",
+    "truth",
+    "cover",
+    "trust"
+   ],
+   "answers": [
+    "cover",
+    "truth",
+    "replace",
+    "honesty",
+    "sleeve",
+    "relieved",
+    "trust",
+    "openly"
+   ],
+   "why": [
+    "书的封面为 cover",
+    "tell the truth 表示说实话",
+    "replace 表示更换损坏物品",
+    "honesty 指坦诚诚实",
+    "sleeve 指保护套",
+    "feel relieved 表示感到如释重负",
+    "build trust 表示建立信任",
+    "openly 修饰 dealing with，表示公开坦诚地"
+   ],
+   "zh": "小瑞答应周五归还朋友的小说。周四晚上，他发现弟弟不小心把果汁洒在了封面上。他试着仔细清洁，但仍留下污渍。他考虑不说任何话就买一本新的，后来决定说出实情。他解释发生了什么并主动提出更换书籍。朋友欣赏他的诚实，说小说仍然可以阅读。他们商定改为由小瑞购买一个保护套。小瑞因为找到解决办法而松了口气。他懂得了为错误承担责任可以建立信任。遵守承诺也包括坦诚面对问题。",
+   "id": "E21-30D-FILLS-0017",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Water for the Trees",
+   "topic": "环境保护",
+   "parts": [
+    "During a dry summer, a community group wanted to keep young street trees alive. Instead of watering randomly, volunteers made a weekly ",
+    ". They collected rainwater in clean containers when it was available and checked the soil's ",
+    " before adding more water. They watered near the roots to reduce ",
+    " from the surface. On very hot days, they worked in the early morning to avoid the strongest ",
+    ". Each volunteer recorded which trees had been ",
+    ". This helped prevent the same tree from receiving too much ",
+    ". Residents thanked the group for protecting the neighbourhood's ",
+    ". The project proved that careful planning makes limited resources go ",
+    "."
+   ],
+   "bank": [
+    "water",
+    "moisture",
+    "further",
+    "greenery",
+    "schedule",
+    "watered",
+    "sunlight",
+    "loss"
+   ],
+   "answers": [
+    "schedule",
+    "moisture",
+    "loss",
+    "sunlight",
+    "watered",
+    "water",
+    "greenery",
+    "further"
+   ],
+   "why": [
+    "weekly schedule 指每周安排表",
+    "soil moisture 指土壤含水量",
+    "reduce water loss 指减少水分流失",
+    "strong sunlight 指强烈日照",
+    "had been watered 指已经浇过水",
+    "receive too much water 指水量过多",
+    "greenery 指绿色植物、绿化",
+    "make resources go further 表示使有限资源发挥更大作用"
+   ],
+   "zh": "干燥的夏天，一个社区小组想让街道上的幼树存活下来。志愿者没有随意浇水，而是制订每周安排表。有雨水时，他们用干净容器收集雨水，并在加水前检查土壤湿度。他们在根部浇水，减少表面水分流失。特别炎热时，他们清晨工作，避开最强烈的阳光。每位志愿者记录哪些树已经浇过水，这有助于防止同一棵树获得过多的水。居民感谢小组保护社区绿化。该项目证明，认真规划能使有限资源发挥更大作用。",
+   "id": "E21-30D-FILLS-0018",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Finding a Lost Word",
+   "topic": "语言学习",
+   "parts": [
+    "Lena often stopped reading whenever she saw an unfamiliar English word. Her teacher suggested looking at the words ",
+    " it first. In one story, the phrase \"a narrow path\" appeared beside a description of two people unable to walk side by side. Lena guessed the meaning from the ",
+    ". She then checked a dictionary to ",
+    " her guess. Instead of copying every meaning, she wrote down the one that ",
+    " the sentence. She added a short example of her own to help her ",
+    ". Later, she found the same word in another article and recognised it ",
+    ". Over time, her reading became less ",
+    ". She learned that vocabulary is most useful when connected to real ",
+    "."
+   ],
+   "bank": [
+    "interrupted",
+    "around",
+    "confirm",
+    "immediately",
+    "fit",
+    "context",
+    "remember",
+    "language"
+   ],
+   "answers": [
+    "around",
+    "context",
+    "confirm",
+    "fit",
+    "remember",
+    "immediately",
+    "interrupted",
+    "language"
+   ],
+   "why": [
+    "words around the unfamiliar word 指周围的词",
+    "guess from context 指根据上下文猜词",
+    "confirm a guess 指确认猜测",
+    "fit the sentence 指适合该句语境",
+    "help sb. remember 指帮助记住",
+    "immediately 修饰 recognised，表示立即认出",
+    "less interrupted 表示较少被打断",
+    "real language 指真实语言使用情境"
+   ],
+   "zh": "莉娜每次看到陌生英语单词就停下来。老师建议先观察它周围的词。在一个故事里，短语“a narrow path”出现在描述两个人无法并排走的句子旁。莉娜根据上下文猜出意思，然后查词典确认。她没有抄下所有释义，而是记下符合句子的那一个。她加上自己写的简短例句来帮助记忆。后来，她在另一篇文章中遇到同一个词，立刻认了出来。逐渐地，她的阅读较少被打断了。她明白，词汇与真实语言情境结合时最有用。",
+   "id": "E21-30D-FILLS-0019",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Bus Stop Interview",
+   "topic": "社会调查",
+   "parts": [
+    "For a school report, a group of students wanted to know why people chose buses instead of cars. They prepared five simple ",
+    ". At a bus stop, they asked adults if they had time to take part and explained the ",
+    " of the interview. Some people agreed, while others politely ",
+    ". The students did not record anyone's name or phone ",
+    ". They counted how often people mentioned cost, convenience and the environment, then drew a bar ",
+    ". The teacher reminded them that a small sample could not represent the whole ",
+    ". Their report clearly explained this ",
+    ". They learned that an honest report includes both results and ",
+    "."
+   ],
+   "bank": [
+    "number",
+    "purpose",
+    "questions",
+    "chart",
+    "city",
+    "limitation",
+    "refused",
+    "uncertainty"
+   ],
+   "answers": [
+    "questions",
+    "purpose",
+    "refused",
+    "number",
+    "chart",
+    "city",
+    "limitation",
+    "uncertainty"
+   ],
+   "why": [
+    "调查问卷中的问题为 questions",
+    "explain the purpose 指说明调查目的",
+    "与 agreed 相对，refused 表示拒绝",
+    "phone number 指电话号码",
+    "bar chart 指条形统计图",
+    "whole city 指整座城市",
+    "limitation 指研究局限",
+    "uncertainty 指结果仍存在的不确定性"
+   ],
+   "zh": "为了完成学校报告，一组学生想知道人们为什么选择公交车而不是汽车。他们准备了五个简单问题。在公交站，他们询问成年人是否有时间参与，并解释采访目的。有些人同意，另一些人礼貌拒绝。学生没有记录任何人的名字或电话号码。他们统计人们提到费用、便利性和环境的次数，再画出条形统计图。老师提醒他们，小样本无法代表整座城市。他们的报告清楚解释了这一局限。他们懂得，诚实的报告既包括结果，也包括不确定性。",
+   "id": "E21-30D-FILLS-0020",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Workshop in Winter",
+   "topic": "劳动实践",
+   "parts": [
+    "A school workshop taught students how to sew a small cloth bag. At first, some students cut the fabric without checking the ",
+    ". Their pieces were different sizes and did not match. The teacher showed them how to use a paper ",
+    " to mark the shape before cutting. Students also learned to leave extra fabric along the ",
+    ". When the thread got tangled, they stopped to untangle it rather than pulling ",
+    ". The teacher demonstrated how to finish a seam ",
+    ". Students helped one another without doing the entire task for their ",
+    ". By the end of class, each student had a useful bag to ",
+    ". They felt proud because they had gained a practical ",
+    "."
+   ],
+   "bank": [
+    "neatly",
+    "carry",
+    "skill",
+    "harder",
+    "pattern",
+    "measurements",
+    "partners",
+    "edges"
+   ],
+   "answers": [
+    "measurements",
+    "pattern",
+    "edges",
+    "harder",
+    "neatly",
+    "partners",
+    "carry",
+    "skill"
+   ],
+   "why": [
+    "measurements 指测量尺寸",
+    "paper pattern 指纸样",
+    "edges 指布料边缘，便于缝合",
+    "pull harder 指更用力地拉扯",
+    "neatly 修饰 finish a seam，表示整齐地收缝",
+    "partners 指搭档",
+    "carry a bag 指携带袋子",
+    "practical skill 指实用技能"
+   ],
+   "zh": "学校的手工课教学生缝制小布袋。起初，有些学生没核对尺寸就剪布料，导致布片大小不一，无法匹配。老师展示了如何在裁剪前用纸样标记形状。学生还学会沿布料边缘留出多余部分。线缠住时，他们停下来解开，而不是更用力拉扯。老师示范如何整齐地完成缝合。学生互相帮助，却不替搭档完成整个任务。下课时，每人都有了一个可以携带的实用布袋。他们为获得一项实用技能感到自豪。",
+   "id": "E21-30D-FILLS-0021",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Puzzle of the Shadow",
+   "topic": "科学实验",
+   "parts": [
+    "During an outdoor lesson, the teacher asked students to mark the end of a stick's shadow every hour. They recorded the ",
+    " and direction of the shadow. At noon, they noticed it was much shorter than it had been earlier in the ",
+    ". In the afternoon, the shadow grew longer again. They wondered whether the stick had ",
+    ". After checking the base, they knew it had remained in the same ",
+    ". The teacher helped them connect the changes to the sun's apparent ",
+    ". They drew their results on graph ",
+    ". Instead of memorising a fact, they had discovered a pattern through repeated ",
+    ". This experience made science feel more ",
+    "."
+   ],
+   "bank": [
+    "measurements",
+    "real",
+    "morning",
+    "moved",
+    "length",
+    "paper",
+    "position",
+    "movement"
+   ],
+   "answers": [
+    "length",
+    "morning",
+    "moved",
+    "position",
+    "movement",
+    "paper",
+    "measurements",
+    "real"
+   ],
+   "why": [
+    "length 指影子的长度",
+    "earlier in the morning 指当天早晨较早时候",
+    "had moved 表示此前是否移动过",
+    "remain in the same position 表示保持原位",
+    "apparent movement 指视运动",
+    "graph paper 指方格纸",
+    "repeated measurements 指重复测量",
+    "feel real 表示变得真实可感"
+   ],
+   "zh": "一次户外课上，老师让学生每小时标记木棍影子的末端。他们记录影子的长度和方向。中午，他们注意到影子比早晨短很多。下午影子又变长了。他们想知道木棍是否移动过。检查底座后，他们知道木棍保持原位。老师帮助他们把这些变化与太阳的视运动联系起来。他们把结果画在方格纸上。他们没有单纯背诵事实，而是通过重复测量发现规律。这段经历让科学变得更真实可感。",
+   "id": "E21-30D-FILLS-0022",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Notice for the Park",
+   "topic": "社区生活",
+   "parts": [
+    "The local park had a beautiful flower bed, but visitors often walked across it to save time. A volunteer group considered putting up a strict ",
+    ". Then a student suggested explaining why the plants needed ",
+    ". They designed a friendly sign with a clear ",
+    ": young flowers could be damaged by footsteps. They also marked an alternative ",
+    " using arrows on the path. After several weeks, fewer people crossed the flower bed. The volunteers measured the number of broken ",
+    " and found a clear decrease. They thanked visitors for their ",
+    ". The park became a place where people shared a common ",
+    ". The experience showed that positive communication can change ",
+    "."
+   ],
+   "bank": [
+    "behaviour",
+    "message",
+    "protection",
+    "responsibility",
+    "route",
+    "warning",
+    "cooperation",
+    "stems"
+   ],
+   "answers": [
+    "warning",
+    "protection",
+    "message",
+    "route",
+    "stems",
+    "cooperation",
+    "responsibility",
+    "behaviour"
+   ],
+   "why": [
+    "warning 指警告标语",
+    "need protection 表示需要保护",
+    "clear message 指清楚传达的信息",
+    "alternative route 指替代路线",
+    "stems 指植物茎秆",
+    "cooperation 指配合与合作",
+    "common responsibility 指共同责任",
+    "change behaviour 指改变行为"
+   ],
+   "zh": "当地公园有一个漂亮花坛，但游客常为省时间而穿过它。志愿者小组考虑竖起严厉的警告标志。后来一名学生建议解释植物为什么需要保护。他们设计了友好的标牌，清楚说明幼花可能因踩踏受损。他们还用小路上的箭头标出替代路线。几周后，穿过花坛的人减少了。志愿者统计折断的茎秆数量，发现明显下降。他们感谢游客的配合。公园成了人们承担共同责任的地方。这段经历表明，积极的沟通可以改变行为。",
+   "id": "E21-30D-FILLS-0023",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Recipe with No Oven",
+   "topic": "生活技能",
+   "parts": [
+    "A cooking club wanted to make a snack, but its oven was being repaired. The students looked for a recipe that did not require ",
+    ". They chose fruit cups with yogurt and wrote a shopping ",
+    ". At the market, they checked the fruit for freshness and compared the ",
+    ". Back at school, they washed their hands and cleaned every ",
+    ". They cut the fruit into similar ",
+    " so that each cup contained an equal amount. One student checked whether anyone had a food ",
+    ". The group prepared separate portions when necessary and labelled them ",
+    ". Their snack was popular, and the club learned to make good use of available ",
+    "."
+   ],
+   "bank": [
+    "baking",
+    "prices",
+    "ingredients",
+    "clearly",
+    "surface",
+    "pieces",
+    "list",
+    "allergy"
+   ],
+   "answers": [
+    "baking",
+    "list",
+    "prices",
+    "surface",
+    "pieces",
+    "allergy",
+    "clearly",
+    "ingredients"
+   ],
+   "why": [
+    "require baking 指需要烘烤",
+    "shopping list 指购物清单",
+    "compare prices 指比较价格",
+    "surface 指操作台等表面",
+    "cut into pieces 指切成小块",
+    "food allergy 指食物过敏",
+    "clearly 修饰 labelled，表示清楚标注",
+    "ingredients 指食材"
+   ],
+   "zh": "烹饪俱乐部想制作点心，但烤箱正在维修。学生寻找不需要烘烤的食谱。他们选择酸奶水果杯并列出购物清单。在市场里，他们检查水果是否新鲜并比较价格。回到学校后，他们洗手并清洁所有操作台面。他们把水果切成大小相近的块，以使每杯份量相等。一名学生检查是否有人食物过敏。必要时，小组准备单独份量并清楚标注。点心很受欢迎，俱乐部学会了充分利用现有食材。",
+   "id": "E21-30D-FILLS-0024",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Chair by the Window",
+   "topic": "尊重差异",
+   "parts": [
+    "A new student preferred to sit near the window because bright light from the classroom lamps made him uncomfortable. His classmates wondered why he chose a different ",
+    ". The teacher explained that people sometimes have different ",
+    " and can still learn together. Rather than asking the student to explain personal details, the class agreed to respect his ",
+    ". They moved a tall cupboard that had blocked the natural ",
+    ". During group work, partners made sure everyone could see the board ",
+    ". The new student became more comfortable joining discussions and sharing his ",
+    ". His classmates learned that fairness does not always mean treating everyone ",
+    " the same. A supportive classroom gives each student a chance to ",
+    "."
+   ],
+   "bank": [
+    "ideas",
+    "seat",
+    "choice",
+    "exactly",
+    "clearly",
+    "light",
+    "succeed",
+    "needs"
+   ],
+   "answers": [
+    "seat",
+    "needs",
+    "choice",
+    "light",
+    "clearly",
+    "ideas",
+    "exactly",
+    "succeed"
+   ],
+   "why": [
+    "seat 指座位",
+    "different needs 指不同需求",
+    "respect one's choice 指尊重选择",
+    "natural light 指自然光",
+    "clearly 修饰 see，表示看得清楚",
+    "share ideas 指分享想法",
+    "exactly the same 表示完全相同",
+    "a chance to succeed 指取得成功的机会"
+   ],
+   "zh": "一名新生喜欢坐在窗边，因为教室灯光太亮让他不舒服。班里的同学想知道他为什么选不同的座位。老师解释说，人们有时有不同需求，却仍能一起学习。全班没有要求新生解释个人细节，而是同意尊重他的选择。他们移动了挡住自然光的高柜。小组合作时，搭档确保每个人都能看清黑板。新生参与讨论、分享想法时变得更自在。同学们懂得，公平并不总意味着完全相同地对待每个人。一个支持性的课堂让每个学生都有成功的机会。",
+   "id": "E21-30D-FILLS-0025",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Two Routes to School",
+   "topic": "城市交通",
+   "parts": [
+    "A teacher asked pupils to compare two possible walking routes to school. One route was shorter, but it crossed a busy ",
+    ". The other passed through a park with marked pedestrian ",
+    ". Students timed both journeys at the same time of day to make the comparison ",
+    ". They noticed that waiting for traffic lights sometimes caused an unexpected ",
+    ". They also recorded where pavements were narrow or ",
+    ". After discussing the results, they decided that safety mattered more than saving a few ",
+    ". They drew a map showing the safer route and shared it with their ",
+    ". The project helped them make better decisions about daily ",
+    "."
+   ],
+   "bank": [
+    "parents",
+    "road",
+    "delay",
+    "travel",
+    "uneven",
+    "minutes",
+    "crossings",
+    "fair"
+   ],
+   "answers": [
+    "road",
+    "crossings",
+    "fair",
+    "delay",
+    "uneven",
+    "minutes",
+    "parents",
+    "travel"
+   ],
+   "why": [
+    "busy road 指交通繁忙的道路",
+    "pedestrian crossings 指人行横道",
+    "make the comparison fair 表示确保比较公平",
+    "delay 指延误",
+    "uneven 指路面不平整",
+    "a few minutes 指几分钟",
+    "parents 指需要了解上学路线的家长",
+    "daily travel 指日常出行"
+   ],
+   "zh": "老师让学生比较两条可能的步行上学路线。一条较短，但要穿过繁忙道路。另一条经过一个有人行横道的公园。学生在一天的同一时段测量两条路线所需时间，以保证公平比较。他们注意到等红绿灯有时会造成意外延误，还记录了人行道狭窄或不平整的位置。讨论结果后，他们认为安全比节省几分钟更重要。他们画出标有安全路线的地图，与家长分享。该项目帮助他们更好地决定日常出行方式。",
+   "id": "E21-30D-FILLS-0026",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Message in Two Languages",
+   "topic": "语言文化",
+   "parts": [
+    "A visitor came to a school exhibition but could not read the Chinese signs. A student offered to translate the main ",
+    " into English. She first checked what each sign was meant to ",
+    ". A direct translation of some phrases sounded unnatural, so she chose simpler ",
+    ". Another student checked the translation for spelling and ",
+    ". They asked the visitor whether the instructions were easy to ",
+    ". He suggested adding an arrow near the exit. The team revised both versions so that their meanings were ",
+    ". The exhibition became easier to enjoy for people from different ",
+    ". The students learned that good translation begins with understanding the reader's ",
+    "."
+   ],
+   "bank": [
+    "follow",
+    "needs",
+    "expressions",
+    "instructions",
+    "backgrounds",
+    "communicate",
+    "grammar",
+    "consistent"
+   ],
+   "answers": [
+    "instructions",
+    "communicate",
+    "expressions",
+    "grammar",
+    "follow",
+    "consistent",
+    "backgrounds",
+    "needs"
+   ],
+   "why": [
+    "main instructions 指主要说明",
+    "be meant to communicate 指旨在传达的信息",
+    "expressions 指表达方式",
+    "spelling and grammar 指拼写和语法",
+    "easy to follow 指易于理解并遵循",
+    "consistent 表示一致的",
+    "different backgrounds 指不同背景",
+    "reader's needs 指读者需求"
+   ],
+   "zh": "一位游客来到学校展览，却看不懂中文标志。一名学生主动提出把主要说明翻译成英文。她先弄清楚每个标志想传达什么。有些短语直译听起来不自然，于是她选择更简单的表达。另一名学生检查译文的拼写和语法。他们询问游客说明是否容易理解并遵循。游客建议在出口附近加箭头。团队修改了两个语言版本，使含义一致。不同背景的人更容易欣赏展览。学生明白，好的翻译始于理解读者需求。",
+   "id": "E21-30D-FILLS-0027",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Colour of a Lake",
+   "topic": "自然探索",
+   "parts": [
+    "During a visit to a mountain lake, students noticed that the water looked green from one side and blue from another. Their teacher explained that colour can depend on how light is ",
+    ". They took photographs from different ",
+    ". Instead of changing the pictures with filters, they kept the original ",
+    ". They also noted the time and weather in a field ",
+    ". On returning to school, they compared their photographs with the conditions they had ",
+    ". Some differences were caused by shadows from nearby ",
+    ". The teacher explained that photographs are useful evidence only when their context is ",
+    ". The class learned to describe what they saw before offering an ",
+    "."
+   ],
+   "bank": [
+    "angles",
+    "known",
+    "notebook",
+    "images",
+    "reflected",
+    "explanation",
+    "recorded",
+    "mountains"
+   ],
+   "answers": [
+    "reflected",
+    "angles",
+    "images",
+    "notebook",
+    "recorded",
+    "mountains",
+    "known",
+    "explanation"
+   ],
+   "why": [
+    "light is reflected 指光被反射",
+    "from different angles 指从不同角度",
+    "original images 指原始图像",
+    "field notebook 指野外记录本",
+    "had recorded 指之前已记录的数据",
+    "mountains 指湖边的山峰",
+    "is known 表示背景信息已知",
+    "offer an explanation 指提出解释"
+   ],
+   "zh": "参观山间湖泊时，学生注意到从一侧看湖水是绿色，从另一侧看却是蓝色。老师解释说，颜色可能取决于光的反射方式。他们从不同角度拍摄照片。他们没有用滤镜改变照片，而是保留原图。他们还在野外记录本上记下时间和天气。回校后，他们把照片与已记录的条件进行比较。有些差异由附近山峰的阴影造成。老师解释说，只有知道背景条件，照片才能成为有用的证据。全班学会先描述所见，再提出解释。",
+   "id": "E21-30D-FILLS-0028",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Day Without Notifications",
+   "topic": "数字生活",
+   "parts": [
+    "For a study experiment, Leo decided to turn off unnecessary phone notifications for one afternoon. Before starting, he wrote down three ",
+    ". He placed his phone out of ",
+    " and worked in twenty-minute blocks. When he wanted to check his messages, he made a small ",
+    " on paper instead. He discovered that these urges became less frequent with ",
+    ". During each break, he stood up and stretched his ",
+    ". At the end, he checked how much work he had ",
+    ". He still answered important messages later, but he found that his attention was less ",
+    ". He decided to keep this simple habit whenever he needed to ",
+    "."
+   ],
+   "bank": [
+    "time",
+    "reach",
+    "divided",
+    "tasks",
+    "completed",
+    "mark",
+    "concentrate",
+    "legs"
+   ],
+   "answers": [
+    "tasks",
+    "reach",
+    "mark",
+    "time",
+    "legs",
+    "completed",
+    "divided",
+    "concentrate"
+   ],
+   "why": [
+    "write down tasks 指列出待完成的任务",
+    "out of reach 表示够不到",
+    "make a mark 指做记号",
+    "with time 表示随着时间推移",
+    "stretch one's legs 指活动腿脚",
+    "had completed 表示此前已经完成",
+    "divided attention 指注意力被分散",
+    "concentrate 指集中注意力"
+   ],
+   "zh": "为了做学习实验，利奥决定一下午关闭不必要的手机通知。开始前，他写下三项任务。他把手机放在够不到的地方，按二十分钟一段的方式学习。想查看消息时，他在纸上做一个小记号。他发现随着时间推移，这种冲动变少了。每次休息时，他起身活动腿脚。结束时，他检查完成了多少工作。后来他仍回复重要消息，但发现注意力较少被分散。他决定在需要集中注意力时保留这一简单习惯。",
+   "id": "E21-30D-FILLS-0029",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Visit to the Fire Station",
+   "topic": "公共安全",
+   "parts": [
+    "A class visited a local fire station to learn about everyday safety. The firefighters showed them the protective ",
+    " used at work. They explained that checking equipment is part of their daily ",
+    ". Students asked why smoke could be especially ",
+    ". The instructor said smoke can make it hard to breathe and see, so people should follow emergency ",
+    ". The group practised identifying the emergency ",
+    " on a building plan. They also learned that false emergency calls waste valuable ",
+    ". Back at school, the class checked that signs were clearly ",
+    ". The visit helped students understand that safety depends on preparation and responsible ",
+    "."
+   ],
+   "bank": [
+    "action",
+    "instructions",
+    "routine",
+    "clothing",
+    "exits",
+    "dangerous",
+    "visible",
+    "time"
+   ],
+   "answers": [
+    "clothing",
+    "routine",
+    "dangerous",
+    "instructions",
+    "exits",
+    "time",
+    "visible",
+    "action"
+   ],
+   "why": [
+    "protective clothing 指防护服",
+    "daily routine 指日常惯例",
+    "dangerous 表示危险的",
+    "emergency instructions 指应急指引",
+    "emergency exits 指紧急出口",
+    "waste valuable time 指浪费宝贵时间",
+    "visible 表示看得见的",
+    "responsible action 指负责任的行动"
+   ],
+   "zh": "一个班参观当地消防站，学习日常安全知识。消防员展示了工作中使用的防护服，解释检查设备是他们日常工作的一部分。学生问烟为什么特别危险。教员说烟雾会让呼吸和视线变困难，因此人们应遵循应急指引。小组练习在建筑平面图上辨认紧急出口。他们还了解到虚假紧急电话会浪费宝贵时间。回校后，全班检查标志是否清楚可见。参观帮助学生理解，安全依靠准备和负责任的行动。",
+   "id": "E21-30D-FILLS-0030",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Saving a Seat at Lunch",
+   "topic": "人际交往",
+   "parts": [
+    "At lunch, Mia usually sat with two close friends. One day she noticed a new student looking for somewhere to sit. Mia moved her bag and offered an empty ",
+    ". Her friends started a conversation about favourite school ",
+    ". At first, the newcomer answered in very short ",
+    ". Rather than asking too many questions, they gave him time to become ",
+    ". He eventually told them about his interest in chess. One friend invited him to the school chess ",
+    ". Over the following weeks, he made several new ",
+    ". Mia realised that small gestures can reduce feelings of ",
+    ". She decided to be more aware of people who might feel ",
+    "."
+   ],
+   "bank": [
+    "chair",
+    "sentences",
+    "excluded",
+    "club",
+    "subjects",
+    "comfortable",
+    "loneliness",
+    "friends"
+   ],
+   "answers": [
+    "chair",
+    "subjects",
+    "sentences",
+    "comfortable",
+    "club",
+    "friends",
+    "loneliness",
+    "excluded"
+   ],
+   "why": [
+    "chair 指可供新生坐下的椅子",
+    "school subjects 指学校学科",
+    "short sentences 指简短句子",
+    "become comfortable 指逐渐放松自在",
+    "chess club 指国际象棋俱乐部",
+    "make new friends 指结交新朋友",
+    "feelings of loneliness 指孤独感",
+    "feel excluded 指感到被排斥"
+   ],
+   "zh": "午饭时，米娅通常和两位好友坐在一起。一天，她注意到一名新生正在寻找座位。米娅移开书包，让出一把空椅子。她的朋友们开始谈论最喜欢的学校学科。起初，新生用很短的句子回答。他们没有问太多问题，而是给他时间慢慢放松。他最终告诉大家自己喜欢国际象棋。一位朋友邀请他加入学校国际象棋俱乐部。接下来的几周，他交了几位新朋友。米娅意识到，小小的善意可以减少孤独感。她决定更留意可能感到被排斥的人。",
+   "id": "E21-30D-FILLS-0031",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "Checking the Online Story",
+   "topic": "媒介素养",
+   "parts": [
+    "A surprising story about a wild animal appeared in a class chat. Some students wanted to share it immediately, but Lin noticed that the post gave no ",
+    ". She searched for the original ",
+    ". The photograph had actually appeared several years earlier in a different ",
+    ". Lin compared the dates and found that the new caption was ",
+    ". She showed her classmates the evidence without making fun of anyone's ",
+    ". Together, they discussed how to identify reliable ",
+    ". The teacher reminded them to check information before they ",
+    " it. The experience taught the class that online reading requires careful ",
+    "."
+   ],
+   "bank": [
+    "websites",
+    "share",
+    "source",
+    "judgement",
+    "country",
+    "mistake",
+    "misleading",
+    "report"
+   ],
+   "answers": [
+    "source",
+    "report",
+    "country",
+    "misleading",
+    "mistake",
+    "websites",
+    "share",
+    "judgement"
+   ],
+   "why": [
+    "source 指消息来源",
+    "original report 指最初报道",
+    "different country 指另一国家",
+    "misleading 表示具有误导性的",
+    "mistake 指误信消息的错误",
+    "reliable websites 指可靠网站",
+    "share information 指转发信息",
+    "careful judgement 指谨慎判断"
+   ],
+   "zh": "班级聊天群里出现一条关于野生动物的惊人消息。有些学生想立刻转发，但小林发现帖子没有注明来源。她搜索原始报道，发现照片其实在几年前就出现在另一个国家。小林比较日期，发现新配文具有误导性。她把证据展示给同学，没有嘲笑任何人的错误。大家一起讨论如何辨认可靠网站。老师提醒他们在转发前核实信息。这段经历教会全班，网络阅读需要谨慎判断。",
+   "id": "E21-30D-FILLS-0032",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Last Box of Tiles",
+   "topic": "艺术劳动",
+   "parts": [
+    "A group of pupils was making a mosaic for the school garden. They had only one box of coloured tiles left, so they needed to plan the ",
+    ". They counted the tiles of each ",
+    ". Instead of copying a complicated picture, they chose a simple design with a central ",
+    ". They arranged the tiles on a table before fixing them in ",
+    ". A teacher helped them check that none had sharp ",
+    ". When the design was complete, the pupils wrote a brief description explaining its ",
+    ". They used almost every tile and saved the remaining pieces for future ",
+    ". The project taught them to combine creativity with careful use of ",
+    "."
+   ],
+   "bank": [
+    "materials",
+    "colour",
+    "meaning",
+    "edges",
+    "layout",
+    "repairs",
+    "flower",
+    "place"
+   ],
+   "answers": [
+    "layout",
+    "colour",
+    "flower",
+    "place",
+    "edges",
+    "meaning",
+    "repairs",
+    "materials"
+   ],
+   "why": [
+    "layout 指图案的整体布局",
+    "each colour 指每种颜色",
+    "central flower 指图案中心的花朵",
+    "in place 表示在正确的位置",
+    "sharp edges 指锋利的边缘",
+    "meaning 指艺术图案的含义",
+    "repairs 指以后的修补",
+    "materials 指制作所用材料"
+   ],
+   "zh": "一群学生为学校花园制作马赛克。他们只剩一盒彩色瓷片，因此需要规划整体布局。他们统计每种颜色的瓷片数量。学生没有复制复杂图画，而是选了以花朵为中心的简单设计。他们先在桌上排列瓷片，再把它们固定到位。老师帮他们检查是否有锋利边缘。设计完成后，学生写了简短说明解释图案含义。他们几乎用完所有瓷片，把剩下的留作日后修补。该项目教会他们把创意与合理使用材料结合起来。",
+   "id": "E21-30D-FILLS-0033",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Walk with a Ranger",
+   "topic": "自然保护",
+   "parts": [
+    "On a forest walk, a ranger asked visitors to stay on the marked ",
+    ". He explained that walking off the path could damage small plants and disturb animals' ",
+    ". When the group saw a bird's nest, they watched from a safe ",
+    ". A child wanted to pick up a feather, but the ranger asked everyone to leave natural objects where they ",
+    ". He explained how fallen leaves return nutrients to the ",
+    ". The visitors carried their own rubbish back to the ",
+    ". At the end, they wrote down one thing they could do to protect local ",
+    ". They learned that enjoying nature also means showing it ",
+    "."
+   ],
+   "bank": [
+    "trail",
+    "entrance",
+    "soil",
+    "respect",
+    "distance",
+    "habitats",
+    "wildlife",
+    "belonged"
+   ],
+   "answers": [
+    "trail",
+    "habitats",
+    "distance",
+    "belonged",
+    "soil",
+    "entrance",
+    "wildlife",
+    "respect"
+   ],
+   "why": [
+    "marked trail 指有标记的步道",
+    "habitats 指动物栖息地",
+    "from a safe distance 指在安全距离外",
+    "where they belonged 指它们原本所在之处",
+    "nutrients return to the soil 指养分回到土壤",
+    "entrance 指步道入口",
+    "local wildlife 指当地野生生物",
+    "show nature respect 指尊重自然"
+   ],
+   "zh": "森林徒步时，护林员要求游客留在有标记的步道上。他解释，离开小路可能损坏小植物并打扰动物栖息地。团队看到鸟巢时，在安全距离外观察。一名孩子想捡起羽毛，但护林员要求大家把自然物品留在原处。他解释落叶如何把养分归还土壤。游客把自己的垃圾带回入口。活动最后，他们写下一件可以保护当地野生生物的事。他们明白，享受自然也意味着尊重自然。",
+   "id": "E21-30D-FILLS-0034",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "A Plan for the Exam Week",
+   "topic": "学习方法",
+   "parts": [
+    "As exam week approached, Han felt overwhelmed by the number of subjects he needed to review. His teacher suggested dividing the work into smaller ",
+    ". Han listed the topics he found most ",
+    ". He chose two for each evening and prepared a set of practice ",
+    ". After answering, he checked his mistakes and wrote down the ",
+    ". He avoided spending the whole evening on a single ",
+    ". Instead, he returned to it after a short break or asked for ",
+    ". At the end of the week, he could explain ideas he had previously ",
+    ". He found that a clear plan reduced stress and improved his ",
+    "."
+   ],
+   "bank": [
+    "problem",
+    "misunderstood",
+    "difficult",
+    "confidence",
+    "reasons",
+    "sections",
+    "questions",
+    "help"
+   ],
+   "answers": [
+    "sections",
+    "difficult",
+    "questions",
+    "reasons",
+    "problem",
+    "help",
+    "misunderstood",
+    "confidence"
+   ],
+   "why": [
+    "sections 指学习内容划分的部分",
+    "most difficult 指最难掌握的",
+    "practice questions 指练习题",
+    "reasons 指错误原因",
+    "problem 指一道难题",
+    "ask for help 指寻求帮助",
+    "had misunderstood 指此前理解错误",
+    "improve confidence 指增强信心"
+   ],
+   "zh": "考试周临近时，小韩因为需要复习很多学科而感到压力很大。老师建议把任务分成较小的部分。小韩列出自己觉得最难的主题，每晚选两个，准备一组练习题。答完后，他检查错误并写下错因。他避免整晚只做一道难题，而是短暂休息后再回来做，或寻求帮助。一周结束时，他能解释此前理解错误的概念。他发现，清晰的计划减轻了压力，也增强了信心。",
+   "id": "E21-30D-FILLS-0035",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "title": "The Community Clockmaker",
+   "topic": "传统职业",
+   "parts": [
+    "A watch repairer in a small town had worked in the same shop for forty years. When students interviewed him, they noticed a row of tiny ",
+    " behind his desk. Each contained screws or other small ",
+    ". He explained that repairing a watch required good eyesight and great ",
+    ". He showed them how a magnifying glass helped him see minute details. Before replacing any piece, he tried to discover the real ",
+    " of the problem. Some customers brought watches that had been passed down through their ",
+    ". Their value was often emotional rather than ",
+    ". The repairer said that keeping old objects working could preserve important ",
+    ". The students left with a new respect for skilled ",
+    "."
+   ],
+   "bank": [
+    "drawers",
+    "patience",
+    "workers",
+    "financial",
+    "families",
+    "parts",
+    "cause",
+    "memories"
+   ],
+   "answers": [
+    "drawers",
+    "parts",
+    "patience",
+    "cause",
+    "families",
+    "financial",
+    "memories",
+    "workers"
+   ],
+   "why": [
+    "drawers 指存放零件的抽屉",
+    "parts 指钟表零件",
+    "great patience 指极大的耐心",
+    "real cause 指真正的故障原因",
+    "passed down through families 指在家族中代代相传",
+    "financial 表示金钱上的",
+    "preserve memories 指保存回忆",
+    "skilled workers 指技术熟练的劳动者"
+   ],
+   "zh": "小镇一名钟表修理师在同一家店工作了四十年。学生采访他时，注意到书桌后面一排小抽屉。每个抽屉都装着螺丝或其他小零件。他解释，修表需要良好的视力和极大的耐心。他展示放大镜怎样帮助他看清微小细节。在更换任何零件前，他试图弄清真正的故障原因。有些顾客带来的手表在家族中代代相传。它们的价值通常是情感上的，而不是金钱上的。修理师说，让旧物继续使用可以保存重要回忆。学生离开时，对技术熟练的劳动者有了新的尊重。",
+   "id": "E21-30D-FILLS-0036",
+   "difficulty": "拔高",
+   "knowledgePoint": "语境选词",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "type": "fills",
+   "reviewMethod": "AI语义复核"
+  },
+  {
+   "id": "FL-E21-001",
+   "type": "fills",
+   "title": "The Borrowed Telescope",
+   "topic": "科学观察",
+   "difficulty": "中考",
+   "knowledgePoint": "语境选词、过去时、形容词与连词",
+   "parts": [
+    "The science club borrowed a telescope for one week. Before the first night, the teacher ",
+    " everyone how to carry it safely. Clouds covered the sky on Monday, so the group ",
+    " their observation until Wednesday. That evening, the sky was ",
+    " enough to see the moon. Each student drew what they saw and ",
+    " their drawing with a photograph. The shapes looked different because the light fell on them from another ",
+    "."
+   ],
+   "answers": [
+    "showed",
+    "delayed",
+    "clear",
+    "compared",
+    "direction"
+   ],
+   "bank": [
+    "showed",
+    "delayed",
+    "clear",
+    "compared",
+    "direction",
+    "noisy",
+    "borrowed"
+   ],
+   "zh": "科学社团借了一架望远镜，借期一周。第一次夜间活动前，老师向大家演示如何安全搬运它。周一乌云遮天，所以小组把观测推迟到周三。那天晚上，天空足够晴朗，可以看见月亮。每个学生画下所见，并把画与照片进行比较。形状看起来不同，因为光从另一个方向照在上面。",
+   "why": [
+    "show sb. how to do sth.；叙述过去事件，show 用 showed。",
+    "周一多云而周三才观测，故活动被推迟，用 delayed。",
+    "clear enough to see the moon 表示天空足够晴朗；noisy 不描述天空能见度。",
+    "compare A with B 表示把画与照片比较，过去时用 compared。",
+    "from another direction 表示光从另一个方向照来，名词 direction 符合语义。"
+   ],
+   "reviewed": true,
+   "source": {
+    "kind": "original",
+    "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+    "rights": "原创，可公开发布",
+    "createdAt": "2026-12-11"
+   }
+  },
+  {
+   "id": "E214-fills-001",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Bent Key",
+   "title": "A Bent Key",
+   "topic": "生活与学习",
+   "zh": "钥匙在锁里转不动。我拿爸爸的备用钥匙一比，发现自己的有点弯。我没有再使劲，而是叫来爸爸。他开了门，把我的钥匙送去修理店。",
+   "parts": [
+    "My key would not ",
+    " in the lock. I compared it with Dad's ",
+    " key and noticed a slight ",
+    ". Instead of pushing ",
+    ", I called Dad. He opened the ",
+    " and took my key to a repair shop."
+   ],
+   "answers": [
+    "turn",
+    "spare",
+    "bend",
+    "harder",
+    "door"
+   ],
+   "bank": [
+    "harder",
+    "carelessly",
+    "factories",
+    "bend",
+    "turn",
+    "door",
+    "spare"
+   ],
+   "why": [
+    "结合“key would not turn in the lock.”，turn 在这里表示“转动”。",
+    "结合“it with Dad's spare key and noticed”，spare 在这里表示“备用的”。",
+    "结合“noticed a slight bend . Instead of”，bend 在这里表示“弯曲”。",
+    "结合“Instead of pushing harder , I called”，harder 在这里表示“更用力”。",
+    "结合“He opened the door and took my”，door 在这里表示“门”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-002",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Two Prices",
+   "title": "Two Prices",
+   "topic": "生活与学习",
+   "zh": "大袋米看似更便宜，直到梅核对了重量。它只装了四公斤。小袋装得更紧，有五公斤。梅把各自的价格除以公斤数，买了小袋。",
+   "parts": [
+    "A large bag of rice seemed ",
+    " until Mei checked its ",
+    ". It held only four kilos. The smaller bag held five because it was packed more ",
+    ". Mei divided each price by the number of ",
+    " and bought the smaller ",
+    "."
+   ],
+   "answers": [
+    "cheaper",
+    "weight",
+    "tightly",
+    "kilos",
+    "bag"
+   ],
+   "bank": [
+    "tightly",
+    "kilos",
+    "weight",
+    "bag",
+    "borrowed",
+    "cheaper",
+    "difficult"
+   ],
+   "why": [
+    "结合“of rice seemed cheaper until Mei checked”，cheaper 在这里表示“更便宜”。",
+    "结合“Mei checked its weight . It held”，weight 在这里表示“重量”。",
+    "结合“was packed more tightly . Mei divided”，tightly 在这里表示“紧密地”。",
+    "结合“the number of kilos and bought the”，kilos 在这里表示“公斤”。",
+    "结合“bought the smaller bag .”，bag 在这里表示“袋子”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-003",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Lost in Sound",
+   "title": "Lost in Sound",
+   "topic": "生活与学习",
+   "zh": "第一版广播剧听起来很奇怪。听众能听到雨声却听不清演员说话。我们把话筒移近说话的人，调低风暴声。这次连最后的耳语也很清楚。",
+   "parts": [
+    "Our first radio play sounded ",
+    ". Listeners could hear the ",
+    " but not the actors. We moved the microphone ",
+    " to the speakers and made the storm ",
+    ". This time even the final ",
+    " was clear."
+   ],
+   "answers": [
+    "strange",
+    "rain",
+    "closer",
+    "quieter",
+    "whisper"
+   ],
+   "bank": [
+    "strange",
+    "closer",
+    "quieter",
+    "jump",
+    "factories",
+    "whisper",
+    "rain"
+   ],
+   "why": [
+    "结合“radio play sounded strange . Listeners could”，strange 在这里表示“奇怪的”。",
+    "结合“could hear the rain but not the”，rain 在这里表示“雨声”。",
+    "结合“moved the microphone closer to the speakers”，closer 在这里表示“更近”。",
+    "结合“made the storm quieter . This time”，quieter 在这里表示“更轻”。",
+    "结合“even the final whisper was clear.”，whisper 在这里表示“耳语”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-004",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Short Shadow",
+   "title": "A Short Shadow",
+   "topic": "生活与学习",
+   "zh": "九点我用粉笔标出木棍影子的末端。中午影子短多了。我差点移动木棍去对齐标记，后来明白太阳的位置变了。我又画了一条线。",
+   "parts": [
+    "At nine I marked the ",
+    " of a stick's shadow with chalk. By noon the shadow was much ",
+    ". I nearly moved the ",
+    " to match the mark. Then I understood that the sun's ",
+    " had changed. I drew another ",
+    "."
+   ],
+   "answers": [
+    "end",
+    "shorter",
+    "stick",
+    "position",
+    "line"
+   ],
+   "bank": [
+    "jump",
+    "line",
+    "beautifully",
+    "position",
+    "end",
+    "stick",
+    "shorter"
+   ],
+   "why": [
+    "结合“I marked the end of a stick's”，end 在这里表示“末端”。",
+    "结合“shadow was much shorter . I nearly”，shorter 在这里表示“更短”。",
+    "结合“nearly moved the stick to match the”，stick 在这里表示“木棍”。",
+    "结合“that the sun's position had changed. I”，position 在这里表示“位置”。",
+    "结合“I drew another line .”，line 在这里表示“线”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-005",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Last Bus",
+   "title": "The Last Bus",
+   "topic": "生活与学习",
+   "zh": "公交应用显示要等十分钟。站牌上的纸质通知却另有说法。修路使车站搬到了两条街外。我们沿着黄色箭头走，及时到了新站。",
+   "parts": [
+    "The bus app showed a ten-minute ",
+    ". A paper notice on the stop told a different ",
+    ". Road work had moved the stop two streets ",
+    ". We followed the yellow ",
+    " and reached the new stop just in ",
+    "."
+   ],
+   "answers": [
+    "wait",
+    "story",
+    "away",
+    "arrows",
+    "time"
+   ],
+   "bank": [
+    "guests",
+    "arrows",
+    "story",
+    "wait",
+    "beautifully",
+    "away",
+    "time"
+   ],
+   "why": [
+    "结合“showed a ten-minute wait . A paper”，wait 在这里表示“等待”。",
+    "结合“told a different story . Road work”，story 在这里表示“情况”。",
+    "结合“stop two streets away . We followed”，away 在这里表示“远”。",
+    "结合“followed the yellow arrows and reached the”，arrows 在这里表示“箭头”。",
+    "结合“stop just in time .”，time 在这里表示“时间”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-006",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Quiet Wheels",
+   "title": "Quiet Wheels",
+   "topic": "生活与学习",
+   "zh": "每天早上推车都会吵醒宝宝。一个轮子每次转动都发出刺耳声。妈妈发现上面缠了铁丝，取下后车子滚动顺畅。下次送货时弟弟一直睡着。",
+   "parts": [
+    "Every morning a cart woke the ",
+    ". One wheel made a sharp ",
+    " whenever it turned. Mum found a piece of ",
+    " around it. Once she removed the wire, the cart rolled ",
+    ". My brother slept through the next ",
+    "."
+   ],
+   "answers": [
+    "baby",
+    "noise",
+    "wire",
+    "smoothly",
+    "delivery"
+   ],
+   "bank": [
+    "wire",
+    "guests",
+    "noise",
+    "smoothly",
+    "baby",
+    "delivery",
+    "reduce"
+   ],
+   "why": [
+    "结合“cart woke the baby . One wheel”，baby 在这里表示“宝宝”。",
+    "结合“made a sharp noise whenever it turned.”，noise 在这里表示“噪声”。",
+    "结合“a piece of wire around it. Once”，wire 在这里表示“铁丝”。",
+    "结合“the cart rolled smoothly . My brother”，smoothly 在这里表示“顺畅地”。",
+    "结合“through the next delivery .”，delivery 在这里表示“送货”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-007",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Missing Page",
+   "title": "The Missing Page",
+   "topic": "生活与学习",
+   "zh": "班刊缺了第十二页。打印机把两张纸一起卷了进去。我们重印那一页并夹进每本班刊。一位读者后来感谢我们保住了她最喜欢的故事的结尾。",
+   "parts": [
+    "Page twelve was ",
+    " from our class magazine. The printer had pulled two ",
+    " through together. We printed the page ",
+    " and slipped it into every ",
+    ". A reader later thanked us for saving the ",
+    " of her favorite story."
+   ],
+   "answers": [
+    "missing",
+    "sheets",
+    "again",
+    "copy",
+    "ending"
+   ],
+   "bank": [
+    "reduce",
+    "silent",
+    "ending",
+    "missing",
+    "copy",
+    "sheets",
+    "again"
+   ],
+   "why": [
+    "结合“Page twelve was missing from our class”，missing 在这里表示“缺失的”。",
+    "结合“had pulled two sheets through together. We”，sheets 在这里表示“纸张”。",
+    "结合“printed the page again and slipped it”，again 在这里表示“再次”。",
+    "结合“it into every copy . A reader”，copy 在这里表示“册”。",
+    "结合“for saving the ending of her favorite”，ending 在这里表示“结尾”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-008",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Cold Water",
+   "title": "Cold Water",
+   "topic": "生活与学习",
+   "zh": "两个瓶子放在阳光下，一个裹着湿布。一小时后它里面的水摸起来更凉。水从布上蒸发到空气中时带走了热量。我们用干布重复实验作比较。",
+   "parts": [
+    "Two bottles stood in the ",
+    ". One was wrapped in a wet ",
+    ". After an hour its water felt ",
+    ". As water left the cloth and entered the ",
+    ", it carried heat away. We repeated the test with a ",
+    " cloth for comparison."
+   ],
+   "answers": [
+    "sun",
+    "cloth",
+    "cooler",
+    "air",
+    "dry"
+   ],
+   "bank": [
+    "dry",
+    "politely",
+    "sun",
+    "factories",
+    "air",
+    "cooler",
+    "cloth"
+   ],
+   "why": [
+    "结合“stood in the sun . One was”，sun 在这里表示“阳光”。",
+    "结合“in a wet cloth . After an”，cloth 在这里表示“布”。",
+    "结合“its water felt cooler . As water”，cooler 在这里表示“更凉”。",
+    "结合“and entered the air , it carried”，air 在这里表示“空气”。",
+    "结合“test with a dry cloth for comparison.”，dry 在这里表示“干的”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-009",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Seat for Two",
+   "title": "A Seat for Two",
+   "topic": "生活与学习",
+   "zh": "剧院卖给我六号座的票。一个男孩已经坐在那里。我们把排和座号核对了两遍，都一样。他接着指了指日期。我的演出是第二天晚上。",
+   "parts": [
+    "The theatre sold me a ",
+    " for seat six. A boy was already sitting ",
+    ". We checked the row and the seat ",
+    " twice. Both matched. Then he pointed to the ",
+    ". My show was the following ",
+    "."
+   ],
+   "answers": [
+    "ticket",
+    "there",
+    "number",
+    "date",
+    "night"
+   ],
+   "bank": [
+    "there",
+    "carelessly",
+    "ticket",
+    "factories",
+    "number",
+    "night",
+    "date"
+   ],
+   "why": [
+    "结合“sold me a ticket for seat six.”，ticket 在这里表示“票”。",
+    "结合“was already sitting there . We checked”，there 在这里表示“那里”。",
+    "结合“and the seat number twice. Both matched.”，number 在这里表示“号码”。",
+    "结合“pointed to the date . My show”，date 在这里表示“日期”。",
+    "结合“was the following night .”，night 在这里表示“晚上”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-010",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Different Finish",
+   "title": "A Different Finish",
+   "topic": "生活与学习",
+   "zh": "大家都以为小李会赢。临近终点时朋友摔伤了脚踝。小李停下来叫教练。他最后一个冲线，朋友却对他露出了当天最灿烂的笑容。",
+   "parts": [
+    "Everyone expected Li to ",
+    " the race. Near the finish, his friend fell and hurt an ",
+    ". Li stopped to call the ",
+    ". He crossed the line ",
+    ", but his friend gave him the biggest ",
+    " of the day."
+   ],
+   "answers": [
+    "win",
+    "ankle",
+    "coach",
+    "last",
+    "smile"
+   ],
+   "bank": [
+    "ankle",
+    "borrowed",
+    "coach",
+    "difficult",
+    "last",
+    "win",
+    "smile"
+   ],
+   "why": [
+    "结合“expected Li to win the race. Near”，win 在这里表示“获胜”。",
+    "结合“and hurt an ankle . Li stopped”，ankle 在这里表示“脚踝”。",
+    "结合“to call the coach . He crossed”，coach 在这里表示“教练”。",
+    "结合“crossed the line last , but his”，last 在这里表示“最后”。",
+    "结合“him the biggest smile of the day.”，smile 在这里表示“微笑”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-011",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Map in Pieces",
+   "title": "A Map in Pieces",
+   "topic": "生活与学习",
+   "zh": "爷爷凭记忆画了旧街地图。他妹妹在邮局旁添了一家面包店，他记得的却是鞋店。旧照片解开了疑问，两家店原来在同一栋楼里。",
+   "parts": [
+    "Grandpa drew a ",
+    " of his old street from memory. His sister added a ",
+    " beside the post office. He remembered a shoe shop ",
+    ". An old photograph settled the ",
+    ". The two shops had shared one ",
+    "."
+   ],
+   "answers": [
+    "map",
+    "bakery",
+    "instead",
+    "question",
+    "building"
+   ],
+   "bank": [
+    "bakery",
+    "map",
+    "instead",
+    "factories",
+    "jump",
+    "building",
+    "question"
+   ],
+   "why": [
+    "结合“Grandpa drew a map of his old”，map 在这里表示“地图”。",
+    "结合“sister added a bakery beside the post”，bakery 在这里表示“面包店”。",
+    "结合“a shoe shop instead . An old”，instead 在这里表示“却”。",
+    "结合“photograph settled the question . The two”，question 在这里表示“疑问”。",
+    "结合“had shared one building .”，building 在这里表示“楼房”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-012",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Empty Bowl",
+   "title": "The Empty Bowl",
+   "topic": "生活与学习",
+   "zh": "狗没理食物，一直盯着厨房地板。我弯下腰听到微弱的叫声。小猫藏在橱柜下。我们叫来了住隔壁的主人。狗这才开始吃东西。",
+   "parts": [
+    "Our dog ignored his ",
+    " but kept looking at the kitchen floor. I bent ",
+    " and heard a faint cry. A kitten was hiding ",
+    " the cupboard. We called its ",
+    ", who lived next door. Only then did our dog start to ",
+    "."
+   ],
+   "answers": [
+    "food",
+    "down",
+    "under",
+    "owner",
+    "eat"
+   ],
+   "bank": [
+    "beautifully",
+    "down",
+    "food",
+    "jump",
+    "eat",
+    "under",
+    "owner"
+   ],
+   "why": [
+    "结合“dog ignored his food but kept looking”，food 在这里表示“食物”。",
+    "结合“floor. I bent down and heard a”，down 在这里表示“向下”。",
+    "结合“kitten was hiding under the cupboard. We”，under 在这里表示“在下方”。",
+    "结合“We called its owner , who lived”，owner 在这里表示“主人”。",
+    "结合“dog start to eat .”，eat 在这里表示“吃”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-013",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Wrong Color",
+   "title": "Wrong Color",
+   "topic": "生活与学习",
+   "zh": "我想调出青草的颜色。我在黄灯下画了绿色山丘。在日光下它却几乎和晴朗的夏日天空一样蓝。老师建议在窗边核对颜色。为了把蓝色颜料调成绿色，我又加了一点黄色试了试。山丘终于和室外的草地颜色一样了。",
+   "parts": [
+    "I tried to match the color of fresh grass. I painted a ",
+    " hill under a yellow lamp. In daylight it looked almost as ",
+    " as the clear summer sky. My teacher suggested checking colors beside a ",
+    ". To turn blue paint green, I mixed in a little more ",
+    " and tried again. The hill finally matched the ",
+    " outside."
+   ],
+   "answers": [
+    "green",
+    "blue",
+    "window",
+    "yellow",
+    "grass"
+   ],
+   "bank": [
+    "yellow",
+    "green",
+    "beautifully",
+    "grass",
+    "blue",
+    "guests",
+    "window"
+   ],
+   "why": [
+    "fresh grass 和末句草地的颜色提示目标色为 green。",
+    "as ... as 表示同样，晴朗的天空提示 blue。",
+    "结合“colors beside a window . I mixed”，window 在这里表示“窗户”。",
+    "蓝色颜料加入黄色可调成绿色，故选 yellow。",
+    "结合“finally matched the grass outside.”，grass 在这里表示“草”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-014",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Shared Tune",
+   "title": "A Shared Tune",
+   "topic": "生活与学习",
+   "zh": "火车上一个女孩哼起曲子。我看得懂她膝上的乐谱却记不起歌词。过道对面一位老人唱出第一句。女孩立刻跟唱。到站前我学会了整首歌。",
+   "parts": [
+    "A girl on the train began to ",
+    " a tune. I could read the sheet ",
+    " on her lap but could not remember the words. Across the aisle an old man sang the first ",
+    ". The girl joined in ",
+    ". Before my stop, I had learned the whole ",
+    "."
+   ],
+   "answers": [
+    "hum",
+    "music",
+    "line",
+    "immediately",
+    "song"
+   ],
+   "bank": [
+    "reduce",
+    "line",
+    "immediately",
+    "music",
+    "guests",
+    "song",
+    "hum"
+   ],
+   "why": [
+    "结合“train began to hum a tune. I”，hum 在这里表示“哼唱”。",
+    "sheet music 指乐谱，不能用 song 代替 music。",
+    "结合“sang the first line . The girl”，line 在这里表示“一句”。",
+    "结合“girl joined in immediately . Before my”，immediately 在这里表示“立刻”。",
+    "结合“learned the whole song .”，song 在这里表示“歌曲”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-015",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "One Red Thread",
+   "title": "One Red Thread",
+   "topic": "生活与学习",
+   "zh": "我的黑手套和姐姐的一模一样。我们经常拿错手套去学校。奶奶在我的左手套里缝了一小段红线。现在不用写名字我也知道哪副是我的。",
+   "parts": [
+    "My black gloves looked ",
+    " like my sister's. We often took the ",
+    " pair to school. Grandma put a short red ",
+    " inside my left glove. Now I can tell which gloves are ",
+    " without writing my ",
+    " on them."
+   ],
+   "answers": [
+    "exactly",
+    "wrong",
+    "thread",
+    "mine",
+    "name"
+   ],
+   "bank": [
+    "silent",
+    "thread",
+    "mine",
+    "reduce",
+    "name",
+    "exactly",
+    "wrong"
+   ],
+   "why": [
+    "结合“black gloves looked exactly like my sister's.”，exactly 在这里表示“完全地”。",
+    "结合“often took the wrong pair to school.”，wrong 在这里表示“错误的”。",
+    "结合“a short red thread inside my left”，thread 在这里表示“线”。",
+    "结合“which gloves are mine without writing my”，mine 在这里表示“我的”。",
+    "结合“without writing my name on them.”，name 在这里表示“名字”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-016",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Fewer Steps",
+   "title": "Fewer Steps",
+   "topic": "生活与学习",
+   "zh": "厨师做午饭时数了步数。她大多在水槽和远处的架子之间走动。她把盘子移近水槽。第二天她走的路程只有一半，提前十分钟做好午饭。",
+   "parts": [
+    "A cook counted her ",
+    " while making lunch. Most trips were between the sink and a distant ",
+    ". She moved the plates ",
+    " to the sink. The next day she walked half as ",
+    " and finished lunch ten minutes ",
+    "."
+   ],
+   "answers": [
+    "steps",
+    "shelf",
+    "nearer",
+    "far",
+    "earlier"
+   ],
+   "bank": [
+    "earlier",
+    "steps",
+    "shelf",
+    "factories",
+    "politely",
+    "far",
+    "nearer"
+   ],
+   "why": [
+    "结合“cook counted her steps while making lunch.”，steps 在这里表示“步数”。",
+    "结合“and a distant shelf . She moved”，shelf 在这里表示“架子”。",
+    "结合“moved the plates nearer to the sink.”，nearer 在这里表示“更近”。",
+    "结合“walked half as far and finished lunch”，far 在这里表示“远”。",
+    "结合“lunch ten minutes earlier .”，earlier 在这里表示“更早”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-017",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Small Hole",
+   "title": "A Small Hole",
+   "topic": "生活与学习",
+   "zh": "足球慢慢漏气。我们把它放进一盆水里转动。小气泡从一处冒出。球还没干，我就用笔做了标记。爸爸教我怎样补洞。",
+   "parts": [
+    "Our football slowly lost ",
+    ". We put it in a basin of ",
+    " and turned it round. Tiny bubbles rose from one ",
+    ". I marked it with a pen before the ball could ",
+    ". Dad showed me how to cover the ",
+    "."
+   ],
+   "answers": [
+    "air",
+    "water",
+    "spot",
+    "dry",
+    "hole"
+   ],
+   "bank": [
+    "factories",
+    "air",
+    "water",
+    "carelessly",
+    "spot",
+    "dry",
+    "hole"
+   ],
+   "why": [
+    "结合“football slowly lost air . We put”，air 在这里表示“空气”。",
+    "结合“a basin of water and turned it”，water 在这里表示“水”。",
+    "结合“rose from one spot . I marked”，spot 在这里表示“地点”。",
+    "结合“the ball could dry . Dad showed”，dry 在这里表示“变干”。",
+    "结合“to cover the hole .”，hole 在这里表示“洞”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-018",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Through the Glass",
+   "title": "Through the Glass",
+   "topic": "生活与学习",
+   "zh": "一只鸟撞上教室窗户。玻璃清晰地映出外面的树，看起来像森林。我们在玻璃外侧密密地贴上小圆点。鸟儿现在能看见玻璃表面并转向飞走。",
+   "parts": [
+    "A bird flew into our classroom ",
+    ". The glass reflected the ",
+    " outside so clearly that it looked like a forest. We placed small dots close ",
+    " on the outside of the glass. Birds could now see the ",
+    " and turn ",
+    "."
+   ],
+   "answers": [
+    "window",
+    "trees",
+    "together",
+    "surface",
+    "away"
+   ],
+   "bank": [
+    "difficult",
+    "away",
+    "borrowed",
+    "together",
+    "surface",
+    "window",
+    "trees"
+   ],
+   "why": [
+    "结合“into our classroom window . The glass”，window 在这里表示“窗户”。",
+    "结合“glass reflected the trees outside so clearly”，trees 在这里表示“树”。",
+    "结合“small dots close together on the outside”，together 在这里表示“一起”。",
+    "结合“now see the surface and turn”，surface 在这里表示“表面”。",
+    "结合“and turn away .”，away 在这里表示“离开”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-019",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Second Interview",
+   "title": "The Second Interview",
+   "topic": "生活与学习",
+   "zh": "我第一次采访只持续两分钟。每个问题都能用是或否回答。下次我问面包师怎样学会这门手艺。她讲了第一条烤焦的面包和仍然再次光顾的顾客。",
+   "parts": [
+    "My first interview lasted two ",
+    ". Every question could be answered with yes or ",
+    ". Next time I asked the baker how she learned her ",
+    ". She told me about her first burnt ",
+    " and the customer who came ",
+    " anyway."
+   ],
+   "answers": [
+    "minutes",
+    "no",
+    "trade",
+    "loaf",
+    "back"
+   ],
+   "bank": [
+    "no",
+    "loaf",
+    "trade",
+    "jump",
+    "back",
+    "minutes",
+    "factories"
+   ],
+   "why": [
+    "结合“interview lasted two minutes . Every question”，minutes 在这里表示“分钟”。",
+    "结合“with yes or no . Next time”，no 在这里表示“否”。",
+    "结合“she learned her trade . She told”，trade 在这里表示“手艺”。",
+    "结合“her first burnt loaf and the customer”，loaf 在这里表示“条状面包”。",
+    "结合“customer who came back anyway.”，back 在这里表示“回来”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-020",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Ferry Queue",
+   "title": "The Ferry Queue",
+   "topic": "生活与学习",
+   "zh": "我们在河边排长队。牌子列了两种票价。自行车另收费，但折叠车用手提就免费。我折起车，省下的钱够在对岸买份小吃。",
+   "parts": [
+    "We stood in a long ",
+    " beside the river. A sign listed two ticket ",
+    ". Bikes cost extra, but folding bikes were ",
+    " if carried by hand. I folded mine and saved enough ",
+    " to buy a snack on the other ",
+    "."
+   ],
+   "answers": [
+    "queue",
+    "prices",
+    "free",
+    "money",
+    "side"
+   ],
+   "bank": [
+    "side",
+    "queue",
+    "money",
+    "free",
+    "prices",
+    "beautifully",
+    "jump"
+   ],
+   "why": [
+    "结合“in a long queue beside the river.”，queue 在这里表示“队伍”。",
+    "结合“listed two ticket prices . Bikes cost”，prices 在这里表示“价格”。",
+    "结合“folding bikes were free if carried by”，free 在这里表示“免费的”。",
+    "结合“and saved enough money to buy a”，money 在这里表示“钱”。",
+    "结合“on the other side .”，side 在这里表示“一边”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-021",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Wider Path",
+   "title": "A Wider Path",
+   "topic": "生活与学习",
+   "zh": "花园小路太窄，轮椅过不去。我们搬不动石墙，就移走了花。拓宽的小路现在通往每个角落。姑姑不用找人帮忙就能自己摘西红柿了。",
+   "parts": [
+    "Our garden path was too ",
+    " for a wheelchair. We could not move the stone ",
+    ", so we moved the flowers. The wider path now reaches every ",
+    ". My aunt can pick her own ",
+    " without asking anyone for ",
+    "."
+   ],
+   "answers": [
+    "narrow",
+    "wall",
+    "corner",
+    "tomatoes",
+    "help"
+   ],
+   "bank": [
+    "help",
+    "narrow",
+    "guests",
+    "corner",
+    "beautifully",
+    "tomatoes",
+    "wall"
+   ],
+   "why": [
+    "结合“path was too narrow for a wheelchair.”，narrow 在这里表示“狭窄的”。",
+    "结合“move the stone wall , so we”，wall 在这里表示“墙”。",
+    "结合“now reaches every corner . My aunt”，corner 在这里表示“角落”。",
+    "结合“pick her own tomatoes without asking anyone”，tomatoes 在这里表示“西红柿”。",
+    "结合“asking anyone for help .”，help 在这里表示“帮助”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-022",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Silent Film",
+   "title": "A Silent Film",
+   "topic": "生活与学习",
+   "zh": "电影播到一半没声了。观众没有离开，开始猜演员的台词。严肃的一幕变得出奇好笑。声音恢复后，几个人请我们再无声播放一次那一幕。",
+   "parts": [
+    "The sound stopped halfway through our ",
+    ". Instead of leaving, the audience began to ",
+    " what the actors were saying. A serious scene became surprisingly ",
+    ". When the sound returned, several people asked us to play the ",
+    " again in ",
+    "."
+   ],
+   "answers": [
+    "film",
+    "guess",
+    "funny",
+    "scene",
+    "silence"
+   ],
+   "bank": [
+    "guests",
+    "funny",
+    "silence",
+    "scene",
+    "film",
+    "reduce",
+    "guess"
+   ],
+   "why": [
+    "结合“halfway through our film . Instead of”，film 在这里表示“电影”。",
+    "结合“audience began to guess what the actors”，guess 在这里表示“猜测”。",
+    "结合“scene became surprisingly funny . When the”，funny 在这里表示“好笑的”。",
+    "结合“to play the scene again in”，scene 在这里表示“场景”。",
+    "结合“again in silence .”，silence 在这里表示“寂静”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-023",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Paper Boats",
+   "title": "Paper Boats",
+   "topic": "生活与学习",
+   "zh": "我们在浅水池里比纸船。我的船用纸太薄，沉了。第二只浮在水面却几乎不动。一阵微风终于把它吹过水池送到了对岸。",
+   "parts": [
+    "We raced paper boats in a shallow ",
+    ". Mine sank because I had used thin ",
+    ". My second boat stayed on the ",
+    " but hardly moved. A gentle ",
+    " finally pushed it across the pool to the opposite ",
+    "."
+   ],
+   "answers": [
+    "pool",
+    "paper",
+    "surface",
+    "wind",
+    "bank"
+   ],
+   "bank": [
+    "wind",
+    "paper",
+    "reduce",
+    "bank",
+    "pool",
+    "surface",
+    "silent"
+   ],
+   "why": [
+    "结合“in a shallow pool . Mine sank”，pool 在这里表示“水池”。",
+    "结合“had used thin paper . My second”，paper 在这里表示“纸”。",
+    "结合“stayed on the surface but hardly moved.”，surface 在这里表示“表面”。",
+    "结合“moved. A gentle wind finally pushed it”，wind 在这里表示“风”。",
+    "结合“to the opposite bank .”，bank 在这里表示“岸”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-024",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Late Letter",
+   "title": "The Late Letter",
+   "topic": "生活与学习",
+   "zh": "一封信迟到了二十年。门牌号清楚，街道却已改名。退休邮递员认出了旧地址。他找到了那家人，在写信人八十岁生日那天送交了信。",
+   "parts": [
+    "A letter arrived twenty years ",
+    ". The house number was clear, but the street had changed its ",
+    ". A retired postman recognized the old street and house number together as the ",
+    " of a family he knew. He found them and handed over the ",
+    " on the writer's eightieth ",
+    "."
+   ],
+   "answers": [
+    "late",
+    "name",
+    "address",
+    "letter",
+    "birthday"
+   ],
+   "bank": [
+    "factories",
+    "address",
+    "late",
+    "name",
+    "birthday",
+    "letter",
+    "politely"
+   ],
+   "why": [
+    "结合“arrived twenty years late . The house”，late 在这里表示“迟”。",
+    "结合“had changed its name . A retired”，name 在这里表示“名字”。",
+    "街名和门牌号共同构成地址 address。",
+    "结合“handed over the letter on the writer's”，letter 在这里表示“信”。",
+    "结合“the writer's eightieth birthday .”，birthday 在这里表示“生日”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-025",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Seed Test",
+   "title": "The Seed Test",
+   "topic": "生活与学习",
+   "zh": "每盆放十粒种子。一盆靠近温热的烤箱，另一盆放在凉爽的房间。两盆浇水一样多。较暖的盆里绿芽早两天出现。我记录了差异。",
+   "parts": [
+    "Ten seeds went into each ",
+    ". I kept one pot near a warm oven and the other in a cool ",
+    ". Both received equal amounts of ",
+    ". The first green shoots appeared two days ",
+    " in the warmer pot. I recorded the ",
+    "."
+   ],
+   "answers": [
+    "pot",
+    "room",
+    "water",
+    "sooner",
+    "difference"
+   ],
+   "bank": [
+    "factories",
+    "difference",
+    "carelessly",
+    "water",
+    "room",
+    "pot",
+    "sooner"
+   ],
+   "why": [
+    "结合“went into each pot . I kept”，pot 在这里表示“花盆”。",
+    "结合“in a cool room . Both received”，room 在这里表示“房间”。",
+    "结合“equal amounts of water . The first”，water 在这里表示“水”。",
+    "结合“appeared two days sooner in the warmer”，sooner 在这里表示“更早”。",
+    "结合“I recorded the difference .”，difference 在这里表示“差异”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-026",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "A Heavy Bag",
+   "title": "A Heavy Bag",
+   "topic": "生活与学习",
+   "zh": "走回家后我肩膀疼。我倒空书包，给每本书称重。最重的是一本厚词典。教室里有一本，所以我现在把自己的留在家。书包感觉轻多了。",
+   "parts": [
+    "My shoulders hurt after the walk ",
+    ". I emptied my schoolbag and weighed each ",
+    ". A thick dictionary was the heaviest ",
+    ". Since our classroom has a copy, I now leave ",
+    " at home. My bag feels much ",
+    "."
+   ],
+   "answers": [
+    "home",
+    "book",
+    "item",
+    "mine",
+    "lighter"
+   ],
+   "bank": [
+    "lighter",
+    "home",
+    "item",
+    "mine",
+    "difficult",
+    "book",
+    "carelessly"
+   ],
+   "why": [
+    "结合“after the walk home . I emptied”，home 在这里表示“回家”。",
+    "结合“and weighed each book . A thick”，book 在这里表示“书”。",
+    "结合“was the heaviest item . Since our”，item 在这里表示“物品”。",
+    "结合“I now leave mine at home. My”，mine 在这里表示“我的”。",
+    "结合“bag feels much lighter .”，lighter 在这里表示“更轻”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-027",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "The Wrong Floor",
+   "title": "The Wrong Floor",
+   "topic": "生活与学习",
+   "zh": "电梯在五楼打开。我走出来敲了扇熟悉的绿门。陌生人开了门。我忘了朋友住在高一层。我走楼梯上去，核对号码后才再次敲门。",
+   "parts": [
+    "The lift opened on the fifth ",
+    ". I stepped out and knocked on a familiar green ",
+    ". A stranger answered. I had forgotten that my friend lived one floor ",
+    ". I took the ",
+    " and checked the number before knocking ",
+    "."
+   ],
+   "answers": [
+    "floor",
+    "door",
+    "higher",
+    "stairs",
+    "again"
+   ],
+   "bank": [
+    "door",
+    "jump",
+    "floor",
+    "again",
+    "higher",
+    "stairs",
+    "factories"
+   ],
+   "why": [
+    "结合“on the fifth floor . I stepped”，floor 在这里表示“楼层”。",
+    "结合“a familiar green door . A stranger”，door 在这里表示“门”。",
+    "结合“lived one floor higher . I took”，higher 在这里表示“更高”。",
+    "结合“I took the stairs and checked the”，stairs 在这里表示“楼梯”。",
+    "结合“number before knocking again .”，again 在这里表示“再次”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "id": "E214-fills-028",
+   "type": "fills",
+   "reviewed": true,
+   "difficulty": "中考",
+   "source": {
+    "kind": "original",
+    "basis": "初中英语生活情境原创",
+    "rights": "本轮原创"
+   },
+   "knowledgePoint": "Half a Recipe",
+   "title": "Half a Recipe",
+   "topic": "生活与学习",
+   "zh": "食谱是八人份，吃饭的却只有四人。我用了半量面粉，把四个鸡蛋减为两个。计时器还没响蛋糕就好了。妈妈解释说较薄的蛋糕在烤箱里需要的时间更短。",
+   "parts": [
+    "The recipe served eight ",
+    ", but only four of us were eating. I used half the flour and two eggs instead of the original ",
+    ". The cake was ready before the timer ",
+    ". Mum explained that the thinner cake needed less ",
+    " in the ",
+    "."
+   ],
+   "answers": [
+    "people",
+    "four",
+    "rang",
+    "time",
+    "oven"
+   ],
+   "bank": [
+    "time",
+    "rang",
+    "beautifully",
+    "oven",
+    "four",
+    "jump",
+    "people"
+   ],
+   "why": [
+    "结合“recipe served eight people , but only”，people 在这里表示“人”。",
+    "人数减半，两枚鸡蛋是原来数量的一半，所以原配方用 four 枚。",
+    "结合“before the timer rang . Mum explained”，rang 在这里表示“响”。",
+    "结合“cake needed less time in the”，time 在这里表示“时间”。",
+    "结合“in the oven .”，oven 在这里表示“烤箱”。"
+   ],
+   "reviewMethod": "AI语义复核，未由人工签署"
+  }
+ ]
 }
