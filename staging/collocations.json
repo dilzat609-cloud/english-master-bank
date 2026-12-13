@@ -59,6 +59,26 @@
       "difficulty": "中考",
       "knowledgePoint": "keep 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-067",
+      "type": "collocation",
+      "phrase": "put to",
+      "meaning": "投入",
+      "example": "Please remember to put to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-068",
+      "type": "collocation",
+      "phrase": "put and",
+      "meaning": "看跌期权和",
+      "example": "Please remember to put and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

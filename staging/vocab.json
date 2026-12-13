@@ -107,6 +107,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：technology，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-110",
+      "type": "vocab",
+      "word": "opiated",
+      "pos": "v.",
+      "meaning": "鸦片中毒的",
+      "example": "Students can use the word 'opiated' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“鸦片”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：family，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-111",
+      "type": "vocab",
+      "word": "androgynes",
+      "pos": "n.",
+      "meaning": "雌雄同体",
+      "example": "Billy looked up at the face that went with the clogs. It was the face of a blond angel, of a fifteen-year-old boy. The boy was as beautiful as Eve. Billy was helped to his feet by the lovely boy, by the heavenly androgyne.",
+      "exampleZh": "比利抬起头，看着那双木屐的主人。那是一张金发天使的脸，一个十五岁男孩的脸。这个男孩和夏娃一样漂亮。比利被这个可爱的男孩、这个天上的雌雄同体扶了起来。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：family，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-112",
+      "type": "vocab",
+      "word": "camphor",
+      "pos": "n.",
+      "meaning": "樟脑",
+      "example": "Students can use the word 'camphor' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“樟脑”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：family，待审核）",
+      "reviewed": false
     }
   ]
 }
