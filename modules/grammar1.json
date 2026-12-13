@@ -1,1934 +1,2492 @@
 {
-  "schemaVersion": 1,
-  "minAppVersion": "3.2",
-  "module": "grammar1",
-  "version": "2026.12.11.2",
-  "updatedAt": "2026-12-11T23:30:00+08:00",
-  "items": [
-    {
-      "id": "G1-D42-001",
-      "type": "grammar1",
-      "title": "Amina at The Community Library",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、不定式、副词构词、一般过去时被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Last Saturday, Amina ",
-        " the community library and decided ",
-        " with books. Amina worked ",
-        ". At the end of the day, several photos ",
-        " on the school website."
-      ],
-      "blanks": [
-        [
-          "visit",
-          [
-            "visits",
-            "visited",
-            "has visited",
-            "visiting"
-          ],
-          1,
-          "Last Saturday 是明确的过去时间，visit 用一般过去式 visited。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "help",
-          [
-            "help",
-            "helping",
-            "to help",
-            "helped"
-          ],
-          2,
-          "decide to do sth.，因此用不定式 to help。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "careful",
-          [
-            "careful",
-            "carefully",
-            "care",
-            "more careful"
-          ],
-          1,
-          "修饰动词 worked 需要副词 carefully。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "share",
-          [
-            "shared",
-            "are shared",
-            "were shared",
-            "sharing"
-          ],
-          2,
-          "photos 是动作承受者，且叙述过去事件，用 were shared。",
-          {
-            "skill": "passive_voice"
-          }
-        ]
-      ],
-      "zh": "上周六，Amina参观了社区图书馆，并决定帮助整理图书。Amina工作得很认真。一天结束时，几张照片被分享到学校网站上。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-002",
-      "type": "grammar1",
-      "title": "Leo at The School Garden",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、介词后动名词、非谓语动词、形容词比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "When Leo ",
-        " at the school garden, the volunteers were busy. After ",
-        " the instructions, Leo began ",
-        " the young trees. The task became much ",
-        " with everyone working together."
-      ],
-      "blanks": [
-        [
-          "arrive",
-          [
-            "arrives",
-            "arrived",
-            "was arriving",
-            "has arrived"
-          ],
-          1,
-          "When 从句叙述已发生的事件，用一般过去时 arrived。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "read",
-          [
-            "read",
-            "reads",
-            "reading",
-            "to read"
-          ],
-          2,
-          "介词 after 后接动名词 reading。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "organize",
-          [
-            "organize",
-            "organized",
-            "organizing",
-            "to organizing"
-          ],
-          2,
-          "begin doing sth. 表示开始做某事，用 organizing。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "easy",
-          [
-            "easy",
-            "easier",
-            "easily",
-            "easiest"
-          ],
-          1,
-          "much 修饰比较级，语境表示合作后任务更容易，用 easier。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "当Leo到达学校花园时，志愿者们正忙着。读完说明后，Leo开始照料树苗。大家一起工作后，任务变得容易多了。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-003",
-      "type": "grammar1",
-      "title": "Mia at The Science Museum",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成进行时、不定式、形副转换、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Mia has ",
-        " at the science museum for two weeks. The teacher asked everyone ",
-        " the models before using them. By working ",
-        ", the group finished early and felt ",
-        " of its progress."
-      ],
-      "blanks": [
-        [
-          "work",
-          [
-            "worked",
-            "works",
-            "been working",
-            "working"
-          ],
-          2,
-          "has been working 与 for two weeks 连用，表示动作从过去持续到现在。",
-          {
-            "skill": "present_perfect_continuous"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "ask sb. to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "patient",
-          [
-            "patient",
-            "patience",
-            "patiently",
-            "more patient"
-          ],
-          2,
-          "修饰 working 需要副词 patiently。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "pride",
-          [
-            "pride",
-            "proud",
-            "proudly",
-            "prouder"
-          ],
-          1,
-          "feel 后接形容词作表语，pride 的形容词是 proud。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Mia已经在科学博物馆工作了两周。老师要求大家使用模型前先检查。通过耐心合作，小组提前完成任务，并为取得的进步感到自豪。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-004",
-      "type": "grammar1",
-      "title": "Daniel at The Sports Centre",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "过去进行时、介词后动名词、被动语态、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Yesterday, while Daniel ",
-        " the equipment, a problem appeared. Instead of ",
-        " the task, Daniel tried a new method. The problem was ",
-        ", and the activity continued ",
-        "."
-      ],
-      "blanks": [
-        [
-          "prepare",
-          [
-            "prepared",
-            "was preparing",
-            "has prepared",
-            "prepares"
-          ],
-          1,
-          "while 引导过去某时正在发生的动作，用 was preparing。",
-          {
-            "skill": "past_continuous"
-          }
-        ],
-        [
-          "stop",
-          [
-            "stop",
-            "stopped",
-            "stopping",
-            "to stop"
-          ],
-          2,
-          "instead of 后接动名词 stopping。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "solve",
-          [
-            "solves",
-            "solving",
-            "solved",
-            "to solve"
-          ],
-          2,
-          "problem 与 solve 是被动关系，was 后用过去分词 solved。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "smooth",
-          [
-            "smooth",
-            "smoothly",
-            "smoother",
-            "smoothness"
-          ],
-          1,
-          "修饰动词 continued 需要副词 smoothly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "昨天，Daniel正在整理器材时出现了一个问题。Daniel没有停止任务，而是尝试了新方法。问题得到解决，活动顺利继续。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-005",
-      "type": "grammar1",
-      "title": "Nora at The Art Room",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "条件状语从句、一般将来时被动语态、不定式、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "If Nora ",
-        " to the art room next week, more paintings ",
-        " before the event. Nora hopes ",
-        " the work on time and make the activity more ",
-        "."
-      ],
-      "blanks": [
-        [
-          "return",
-          [
-            "returns",
-            "will return",
-            "returned",
-            "returning"
-          ],
-          0,
-          "if 条件从句用一般现在时表示将来，主语为第三人称单数，用 returns。",
-          {
-            "skill": "conditional"
-          }
-        ],
-        [
-          "prepare",
-          [
-            "prepare",
-            "prepared",
-            "will be prepared",
-            "are preparing"
-          ],
-          2,
-          "主句表示将来且 objects 是动作承受者，用 will be prepared。",
-          {
-            "skill": "future_passive"
-          }
-        ],
-        [
-          "finish",
-          [
-            "finish",
-            "finishing",
-            "to finish",
-            "finished"
-          ],
-          2,
-          "hope to do sth.，用 to finish。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "success",
-          [
-            "success",
-            "succeed",
-            "successful",
-            "successfully"
-          ],
-          2,
-          "make + 宾语 + 形容词，success 的形容词为 successful。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "如果Nora下周回到美术教室，更多画作将准备就绪。Nora希望按时完成工作，让活动更成功。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-006",
-      "type": "grammar1",
-      "title": "Ethan at The Town Park",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、不定式、副词构词、一般过去时被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Last Saturday, Ethan ",
-        " the town park and decided ",
-        " with signs. Ethan worked ",
-        ". At the end of the day, several photos ",
-        " on the school website."
-      ],
-      "blanks": [
-        [
-          "visit",
-          [
-            "visits",
-            "visited",
-            "has visited",
-            "visiting"
-          ],
-          1,
-          "Last Saturday 是明确的过去时间，visit 用一般过去式 visited。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "help",
-          [
-            "help",
-            "helping",
-            "to help",
-            "helped"
-          ],
-          2,
-          "decide to do sth.，因此用不定式 to help。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "careful",
-          [
-            "careful",
-            "carefully",
-            "care",
-            "more careful"
-          ],
-          1,
-          "修饰动词 worked 需要副词 carefully。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "share",
-          [
-            "shared",
-            "are shared",
-            "were shared",
-            "sharing"
-          ],
-          2,
-          "photos 是动作承受者，且叙述过去事件，用 were shared。",
-          {
-            "skill": "passive_voice"
-          }
-        ]
-      ],
-      "zh": "上周六，Ethan参观了城镇公园，并决定帮助安装标牌。Ethan工作得很认真。一天结束时，几张照片被分享到学校网站上。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-007",
-      "type": "grammar1",
-      "title": "Lily at The Music Hall",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、介词后动名词、非谓语动词、形容词比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "When Lily ",
-        " at the music hall, the volunteers were busy. After ",
-        " the instructions, Lily began ",
-        " the instruments. The task became much ",
-        " with everyone working together."
-      ],
-      "blanks": [
-        [
-          "arrive",
-          [
-            "arrives",
-            "arrived",
-            "was arriving",
-            "has arrived"
-          ],
-          1,
-          "When 从句叙述已发生的事件，用一般过去时 arrived。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "read",
-          [
-            "read",
-            "reads",
-            "reading",
-            "to read"
-          ],
-          2,
-          "介词 after 后接动名词 reading。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "organize",
-          [
-            "organize",
-            "organized",
-            "organizing",
-            "to organizing"
-          ],
-          2,
-          "begin doing sth. 表示开始做某事，用 organizing。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "easy",
-          [
-            "easy",
-            "easier",
-            "easily",
-            "easiest"
-          ],
-          1,
-          "much 修饰比较级，语境表示合作后任务更容易，用 easier。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "当Lily到达音乐厅时，志愿者们正忙着。读完说明后，Lily开始整理乐器。大家一起工作后，任务变得容易多了。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-008",
-      "type": "grammar1",
-      "title": "Omar at The History Club",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成进行时、不定式、形副转换、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Omar has ",
-        " at the history club for two weeks. The teacher asked everyone ",
-        " the old photos before using them. By working ",
-        ", the group finished early and felt ",
-        " of its progress."
-      ],
-      "blanks": [
-        [
-          "work",
-          [
-            "worked",
-            "works",
-            "been working",
-            "working"
-          ],
-          2,
-          "has been working 与 for two weeks 连用，表示动作从过去持续到现在。",
-          {
-            "skill": "present_perfect_continuous"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "ask sb. to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "patient",
-          [
-            "patient",
-            "patience",
-            "patiently",
-            "more patient"
-          ],
-          2,
-          "修饰 working 需要副词 patiently。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "pride",
-          [
-            "pride",
-            "proud",
-            "proudly",
-            "prouder"
-          ],
-          1,
-          "feel 后接形容词作表语，pride 的形容词是 proud。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Omar已经在历史社团工作了两周。老师要求大家使用老照片前先检查。通过耐心合作，小组提前完成任务，并为取得的进步感到自豪。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-009",
-      "type": "grammar1",
-      "title": "Grace at The Animal Centre",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "过去进行时、介词后动名词、被动语态、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Yesterday, while Grace ",
-        " the food boxes, a problem appeared. Instead of ",
-        " the task, Grace tried a new method. The problem was ",
-        ", and the activity continued ",
-        "."
-      ],
-      "blanks": [
-        [
-          "prepare",
-          [
-            "prepared",
-            "was preparing",
-            "has prepared",
-            "prepares"
-          ],
-          1,
-          "while 引导过去某时正在发生的动作，用 was preparing。",
-          {
-            "skill": "past_continuous"
-          }
-        ],
-        [
-          "stop",
-          [
-            "stop",
-            "stopped",
-            "stopping",
-            "to stop"
-          ],
-          2,
-          "instead of 后接动名词 stopping。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "solve",
-          [
-            "solves",
-            "solving",
-            "solved",
-            "to solve"
-          ],
-          2,
-          "problem 与 solve 是被动关系，was 后用过去分词 solved。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "smooth",
-          [
-            "smooth",
-            "smoothly",
-            "smoother",
-            "smoothness"
-          ],
-          1,
-          "修饰动词 continued 需要副词 smoothly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "昨天，Grace正在整理食物箱时出现了一个问题。Grace没有停止任务，而是尝试了新方法。问题得到解决，活动顺利继续。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-010",
-      "type": "grammar1",
-      "title": "Ben at The Reading Room",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "条件状语从句、一般将来时被动语态、不定式、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "If Ben ",
-        " to the reading room next week, more magazines ",
-        " before the event. Ben hopes ",
-        " the work on time and make the activity more ",
-        "."
-      ],
-      "blanks": [
-        [
-          "return",
-          [
-            "returns",
-            "will return",
-            "returned",
-            "returning"
-          ],
-          0,
-          "if 条件从句用一般现在时表示将来，主语为第三人称单数，用 returns。",
-          {
-            "skill": "conditional"
-          }
-        ],
-        [
-          "prepare",
-          [
-            "prepare",
-            "prepared",
-            "will be prepared",
-            "are preparing"
-          ],
-          2,
-          "主句表示将来且 objects 是动作承受者，用 will be prepared。",
-          {
-            "skill": "future_passive"
-          }
-        ],
-        [
-          "finish",
-          [
-            "finish",
-            "finishing",
-            "to finish",
-            "finished"
-          ],
-          2,
-          "hope to do sth.，用 to finish。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "success",
-          [
-            "success",
-            "succeed",
-            "successful",
-            "successfully"
-          ],
-          2,
-          "make + 宾语 + 形容词，success 的形容词为 successful。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "如果Ben下周回到阅览室，更多杂志将准备就绪。Ben希望按时完成工作，让活动更成功。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-011",
-      "type": "grammar1",
-      "title": "Sara at The School Kitchen",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、不定式、副词构词、一般过去时被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Last Saturday, Sara ",
-        " the school kitchen and decided ",
-        " with healthy meals. Sara worked ",
-        ". At the end of the day, several photos ",
-        " on the school website."
-      ],
-      "blanks": [
-        [
-          "visit",
-          [
-            "visits",
-            "visited",
-            "has visited",
-            "visiting"
-          ],
-          1,
-          "Last Saturday 是明确的过去时间，visit 用一般过去式 visited。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "help",
-          [
-            "help",
-            "helping",
-            "to help",
-            "helped"
-          ],
-          2,
-          "decide to do sth.，因此用不定式 to help。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "careful",
-          [
-            "careful",
-            "carefully",
-            "care",
-            "more careful"
-          ],
-          1,
-          "修饰动词 worked 需要副词 carefully。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "share",
-          [
-            "shared",
-            "are shared",
-            "were shared",
-            "sharing"
-          ],
-          2,
-          "photos 是动作承受者，且叙述过去事件，用 were shared。",
-          {
-            "skill": "passive_voice"
-          }
-        ]
-      ],
-      "zh": "上周六，Sara参观了学校厨房，并决定帮助准备健康餐。Sara工作得很认真。一天结束时，几张照片被分享到学校网站上。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-012",
-      "type": "grammar1",
-      "title": "Wei at The Robot Lab",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、介词后动名词、非谓语动词、形容词比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "When Wei ",
-        " at the robot lab, the volunteers were busy. After ",
-        " the instructions, Wei began ",
-        " the small robots. The task became much ",
-        " with everyone working together."
-      ],
-      "blanks": [
-        [
-          "arrive",
-          [
-            "arrives",
-            "arrived",
-            "was arriving",
-            "has arrived"
-          ],
-          1,
-          "When 从句叙述已发生的事件，用一般过去时 arrived。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "read",
-          [
-            "read",
-            "reads",
-            "reading",
-            "to read"
-          ],
-          2,
-          "介词 after 后接动名词 reading。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "organize",
-          [
-            "organize",
-            "organized",
-            "organizing",
-            "to organizing"
-          ],
-          2,
-          "begin doing sth. 表示开始做某事，用 organizing。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "easy",
-          [
-            "easy",
-            "easier",
-            "easily",
-            "easiest"
-          ],
-          1,
-          "much 修饰比较级，语境表示合作后任务更容易，用 easier。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "当Wei到达机器人实验室时，志愿者们正忙着。读完说明后，Wei开始调试小机器人。大家一起工作后，任务变得容易多了。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-013",
-      "type": "grammar1",
-      "title": "Emma at The River Station",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成进行时、不定式、形副转换、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Emma has ",
-        " at the river station for two weeks. The teacher asked everyone ",
-        " the water samples before using them. By working ",
-        ", the group finished early and felt ",
-        " of its progress."
-      ],
-      "blanks": [
-        [
-          "work",
-          [
-            "worked",
-            "works",
-            "been working",
-            "working"
-          ],
-          2,
-          "has been working 与 for two weeks 连用，表示动作从过去持续到现在。",
-          {
-            "skill": "present_perfect_continuous"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "ask sb. to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "patient",
-          [
-            "patient",
-            "patience",
-            "patiently",
-            "more patient"
-          ],
-          2,
-          "修饰 working 需要副词 patiently。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "pride",
-          [
-            "pride",
-            "proud",
-            "proudly",
-            "prouder"
-          ],
-          1,
-          "feel 后接形容词作表语，pride 的形容词是 proud。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Emma已经在河流监测站工作了两周。老师要求大家使用水样前先检查。通过耐心合作，小组提前完成任务，并为取得的进步感到自豪。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-014",
-      "type": "grammar1",
-      "title": "Jack at The Language Club",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "过去进行时、介词后动名词、被动语态、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Yesterday, while Jack ",
-        " the activity cards, a problem appeared. Instead of ",
-        " the task, Jack tried a new method. The problem was ",
-        ", and the activity continued ",
-        "."
-      ],
-      "blanks": [
-        [
-          "prepare",
-          [
-            "prepared",
-            "was preparing",
-            "has prepared",
-            "prepares"
-          ],
-          1,
-          "while 引导过去某时正在发生的动作，用 was preparing。",
-          {
-            "skill": "past_continuous"
-          }
-        ],
-        [
-          "stop",
-          [
-            "stop",
-            "stopped",
-            "stopping",
-            "to stop"
-          ],
-          2,
-          "instead of 后接动名词 stopping。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "solve",
-          [
-            "solves",
-            "solving",
-            "solved",
-            "to solve"
-          ],
-          2,
-          "problem 与 solve 是被动关系，was 后用过去分词 solved。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "smooth",
-          [
-            "smooth",
-            "smoothly",
-            "smoother",
-            "smoothness"
-          ],
-          1,
-          "修饰动词 continued 需要副词 smoothly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "昨天，Jack正在准备活动卡时出现了一个问题。Jack没有停止任务，而是尝试了新方法。问题得到解决，活动顺利继续。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-015",
-      "type": "grammar1",
-      "title": "Hana at The Culture Centre",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "条件状语从句、一般将来时被动语态、不定式、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "If Hana ",
-        " to the culture centre next week, more festival clothes ",
-        " before the event. Hana hopes ",
-        " the work on time and make the activity more ",
-        "."
-      ],
-      "blanks": [
-        [
-          "return",
-          [
-            "returns",
-            "will return",
-            "returned",
-            "returning"
-          ],
-          0,
-          "if 条件从句用一般现在时表示将来，主语为第三人称单数，用 returns。",
-          {
-            "skill": "conditional"
-          }
-        ],
-        [
-          "prepare",
-          [
-            "prepare",
-            "prepared",
-            "will be prepared",
-            "are preparing"
-          ],
-          2,
-          "主句表示将来且 objects 是动作承受者，用 will be prepared。",
-          {
-            "skill": "future_passive"
-          }
-        ],
-        [
-          "finish",
-          [
-            "finish",
-            "finishing",
-            "to finish",
-            "finished"
-          ],
-          2,
-          "hope to do sth.，用 to finish。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "success",
-          [
-            "success",
-            "succeed",
-            "successful",
-            "successfully"
-          ],
-          2,
-          "make + 宾语 + 形容词，success 的形容词为 successful。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "如果Hana下周回到文化中心，更多节庆服装将准备就绪。Hana希望按时完成工作，让活动更成功。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-016",
-      "type": "grammar1",
-      "title": "Tom at The Bus Station",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、不定式、副词构词、一般过去时被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Last Saturday, Tom ",
-        " the bus station and decided ",
-        " with travel maps. Tom worked ",
-        ". At the end of the day, several photos ",
-        " on the school website."
-      ],
-      "blanks": [
-        [
-          "visit",
-          [
-            "visits",
-            "visited",
-            "has visited",
-            "visiting"
-          ],
-          1,
-          "Last Saturday 是明确的过去时间，visit 用一般过去式 visited。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "help",
-          [
-            "help",
-            "helping",
-            "to help",
-            "helped"
-          ],
-          2,
-          "decide to do sth.，因此用不定式 to help。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "careful",
-          [
-            "careful",
-            "carefully",
-            "care",
-            "more careful"
-          ],
-          1,
-          "修饰动词 worked 需要副词 carefully。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "share",
-          [
-            "shared",
-            "are shared",
-            "were shared",
-            "sharing"
-          ],
-          2,
-          "photos 是动作承受者，且叙述过去事件，用 were shared。",
-          {
-            "skill": "passive_voice"
-          }
-        ]
-      ],
-      "zh": "上周六，Tom参观了公交站，并决定帮助整理出行地图。Tom工作得很认真。一天结束时，几张照片被分享到学校网站上。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-017",
-      "type": "grammar1",
-      "title": "Ivy at The Health Centre",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、介词后动名词、非谓语动词、形容词比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "When Ivy ",
-        " at the health centre, the volunteers were busy. After ",
-        " the instructions, Ivy began ",
-        " the posters. The task became much ",
-        " with everyone working together."
-      ],
-      "blanks": [
-        [
-          "arrive",
-          [
-            "arrives",
-            "arrived",
-            "was arriving",
-            "has arrived"
-          ],
-          1,
-          "When 从句叙述已发生的事件，用一般过去时 arrived。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "read",
-          [
-            "read",
-            "reads",
-            "reading",
-            "to read"
-          ],
-          2,
-          "介词 after 后接动名词 reading。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "organize",
-          [
-            "organize",
-            "organized",
-            "organizing",
-            "to organizing"
-          ],
-          2,
-          "begin doing sth. 表示开始做某事，用 organizing。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "easy",
-          [
-            "easy",
-            "easier",
-            "easily",
-            "easiest"
-          ],
-          1,
-          "much 修饰比较级，语境表示合作后任务更容易，用 easier。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "当Ivy到达健康中心时，志愿者们正忙着。读完说明后，Ivy开始布置海报。大家一起工作后，任务变得容易多了。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-018",
-      "type": "grammar1",
-      "title": "Ryan at The Farm Classroom",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成进行时、不定式、形副转换、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Ryan has ",
-        " at the farm classroom for two weeks. The teacher asked everyone ",
-        " the seed packets before using them. By working ",
-        ", the group finished early and felt ",
-        " of its progress."
-      ],
-      "blanks": [
-        [
-          "work",
-          [
-            "worked",
-            "works",
-            "been working",
-            "working"
-          ],
-          2,
-          "has been working 与 for two weeks 连用，表示动作从过去持续到现在。",
-          {
-            "skill": "present_perfect_continuous"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "ask sb. to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "patient",
-          [
-            "patient",
-            "patience",
-            "patiently",
-            "more patient"
-          ],
-          2,
-          "修饰 working 需要副词 patiently。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "pride",
-          [
-            "pride",
-            "proud",
-            "proudly",
-            "prouder"
-          ],
-          1,
-          "feel 后接形容词作表语，pride 的形容词是 proud。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Ryan已经在农场教室工作了两周。老师要求大家使用种子包前先检查。通过耐心合作，小组提前完成任务，并为取得的进步感到自豪。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-019",
-      "type": "grammar1",
-      "title": "Lucy at The Theatre Room",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "过去进行时、介词后动名词、被动语态、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Yesterday, while Lucy ",
-        " the costumes, a problem appeared. Instead of ",
-        " the task, Lucy tried a new method. The problem was ",
-        ", and the activity continued ",
-        "."
-      ],
-      "blanks": [
-        [
-          "prepare",
-          [
-            "prepared",
-            "was preparing",
-            "has prepared",
-            "prepares"
-          ],
-          1,
-          "while 引导过去某时正在发生的动作，用 was preparing。",
-          {
-            "skill": "past_continuous"
-          }
-        ],
-        [
-          "stop",
-          [
-            "stop",
-            "stopped",
-            "stopping",
-            "to stop"
-          ],
-          2,
-          "instead of 后接动名词 stopping。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "solve",
-          [
-            "solves",
-            "solving",
-            "solved",
-            "to solve"
-          ],
-          2,
-          "problem 与 solve 是被动关系，was 后用过去分词 solved。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "smooth",
-          [
-            "smooth",
-            "smoothly",
-            "smoother",
-            "smoothness"
-          ],
-          1,
-          "修饰动词 continued 需要副词 smoothly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "昨天，Lucy正在整理演出服时出现了一个问题。Lucy没有停止任务，而是尝试了新方法。问题得到解决，活动顺利继续。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-020",
-      "type": "grammar1",
-      "title": "Noah at The Safety Club",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "条件状语从句、一般将来时被动语态、不定式、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "If Noah ",
-        " to the safety club next week, more first-aid kits ",
-        " before the event. Noah hopes ",
-        " the work on time and make the activity more ",
-        "."
-      ],
-      "blanks": [
-        [
-          "return",
-          [
-            "returns",
-            "will return",
-            "returned",
-            "returning"
-          ],
-          0,
-          "if 条件从句用一般现在时表示将来，主语为第三人称单数，用 returns。",
-          {
-            "skill": "conditional"
-          }
-        ],
-        [
-          "prepare",
-          [
-            "prepare",
-            "prepared",
-            "will be prepared",
-            "are preparing"
-          ],
-          2,
-          "主句表示将来且 objects 是动作承受者，用 will be prepared。",
-          {
-            "skill": "future_passive"
-          }
-        ],
-        [
-          "finish",
-          [
-            "finish",
-            "finishing",
-            "to finish",
-            "finished"
-          ],
-          2,
-          "hope to do sth.，用 to finish。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "success",
-          [
-            "success",
-            "succeed",
-            "successful",
-            "successfully"
-          ],
-          2,
-          "make + 宾语 + 形容词，success 的形容词为 successful。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "如果Noah下周回到安全社团，更多急救包将准备就绪。Noah希望按时完成工作，让活动更成功。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-021",
-      "type": "grammar1",
-      "title": "Zara at The Weather Station",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、不定式、副词构词、一般过去时被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Last Saturday, Zara ",
-        " the weather station and decided ",
-        " with daily records. Zara worked ",
-        ". At the end of the day, several photos ",
-        " on the school website."
-      ],
-      "blanks": [
-        [
-          "visit",
-          [
-            "visits",
-            "visited",
-            "has visited",
-            "visiting"
-          ],
-          1,
-          "Last Saturday 是明确的过去时间，visit 用一般过去式 visited。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "help",
-          [
-            "help",
-            "helping",
-            "to help",
-            "helped"
-          ],
-          2,
-          "decide to do sth.，因此用不定式 to help。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "careful",
-          [
-            "careful",
-            "carefully",
-            "care",
-            "more careful"
-          ],
-          1,
-          "修饰动词 worked 需要副词 carefully。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "share",
-          [
-            "shared",
-            "are shared",
-            "were shared",
-            "sharing"
-          ],
-          2,
-          "photos 是动作承受者，且叙述过去事件，用 were shared。",
-          {
-            "skill": "passive_voice"
-          }
-        ]
-      ],
-      "zh": "上周六，Zara参观了气象站，并决定帮助整理每日记录。Zara工作得很认真。一天结束时，几张照片被分享到学校网站上。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-022",
-      "type": "grammar1",
-      "title": "Eric at The Computer Room",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时、介词后动名词、非谓语动词、形容词比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "When Eric ",
-        " at the computer room, the volunteers were busy. After ",
-        " the instructions, Eric began ",
-        " the learning files. The task became much ",
-        " with everyone working together."
-      ],
-      "blanks": [
-        [
-          "arrive",
-          [
-            "arrives",
-            "arrived",
-            "was arriving",
-            "has arrived"
-          ],
-          1,
-          "When 从句叙述已发生的事件，用一般过去时 arrived。",
-          {
-            "skill": "past_tense"
-          }
-        ],
-        [
-          "read",
-          [
-            "read",
-            "reads",
-            "reading",
-            "to read"
-          ],
-          2,
-          "介词 after 后接动名词 reading。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "organize",
-          [
-            "organize",
-            "organized",
-            "organizing",
-            "to organizing"
-          ],
-          2,
-          "begin doing sth. 表示开始做某事，用 organizing。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "easy",
-          [
-            "easy",
-            "easier",
-            "easily",
-            "easiest"
-          ],
-          1,
-          "much 修饰比较级，语境表示合作后任务更容易，用 easier。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "当Eric到达计算机教室时，志愿者们正忙着。读完说明后，Eric开始整理学习文件。大家一起工作后，任务变得容易多了。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-023",
-      "type": "grammar1",
-      "title": "May at The Recycling Centre",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成进行时、不定式、形副转换、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "May has ",
-        " at the recycling centre for two weeks. The teacher asked everyone ",
-        " the plastic bottles before using them. By working ",
-        ", the group finished early and felt ",
-        " of its progress."
-      ],
-      "blanks": [
-        [
-          "work",
-          [
-            "worked",
-            "works",
-            "been working",
-            "working"
-          ],
-          2,
-          "has been working 与 for two weeks 连用，表示动作从过去持续到现在。",
-          {
-            "skill": "present_perfect_continuous"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "ask sb. to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "patient",
-          [
-            "patient",
-            "patience",
-            "patiently",
-            "more patient"
-          ],
-          2,
-          "修饰 working 需要副词 patiently。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "pride",
-          [
-            "pride",
-            "proud",
-            "proudly",
-            "prouder"
-          ],
-          1,
-          "feel 后接形容词作表语，pride 的形容词是 proud。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "May已经在回收中心工作了两周。老师要求大家使用塑料瓶前先检查。通过耐心合作，小组提前完成任务，并为取得的进步感到自豪。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-024",
-      "type": "grammar1",
-      "title": "Sam at The Photo Club",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "过去进行时、介词后动名词、被动语态、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Yesterday, while Sam ",
-        " the nature pictures, a problem appeared. Instead of ",
-        " the task, Sam tried a new method. The problem was ",
-        ", and the activity continued ",
-        "."
-      ],
-      "blanks": [
-        [
-          "prepare",
-          [
-            "prepared",
-            "was preparing",
-            "has prepared",
-            "prepares"
-          ],
-          1,
-          "while 引导过去某时正在发生的动作，用 was preparing。",
-          {
-            "skill": "past_continuous"
-          }
-        ],
-        [
-          "stop",
-          [
-            "stop",
-            "stopped",
-            "stopping",
-            "to stop"
-          ],
-          2,
-          "instead of 后接动名词 stopping。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "solve",
-          [
-            "solves",
-            "solving",
-            "solved",
-            "to solve"
-          ],
-          2,
-          "problem 与 solve 是被动关系，was 后用过去分词 solved。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "smooth",
-          [
-            "smooth",
-            "smoothly",
-            "smoother",
-            "smoothness"
-          ],
-          1,
-          "修饰动词 continued 需要副词 smoothly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "昨天，Sam正在整理自然照片时出现了一个问题。Sam没有停止任务，而是尝试了新方法。问题得到解决，活动顺利继续。",
-      "reviewed": true
-    },
-    {
-      "id": "G1-D42-025",
-      "type": "grammar1",
-      "title": "Tina at The School Radio",
-      "topic": "综合语法",
-      "difficulty": "中考",
-      "knowledgePoint": "条件状语从句、一般将来时被动语态、不定式、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "If Tina ",
-        " to the school radio next week, more interview notes ",
-        " before the event. Tina hopes ",
-        " the work on time and make the activity more ",
-        "."
-      ],
-      "blanks": [
-        [
-          "return",
-          [
-            "returns",
-            "will return",
-            "returned",
-            "returning"
-          ],
-          0,
-          "if 条件从句用一般现在时表示将来，主语为第三人称单数，用 returns。",
-          {
-            "skill": "conditional"
-          }
-        ],
-        [
-          "prepare",
-          [
-            "prepare",
-            "prepared",
-            "will be prepared",
-            "are preparing"
-          ],
-          2,
-          "主句表示将来且 objects 是动作承受者，用 will be prepared。",
-          {
-            "skill": "future_passive"
-          }
-        ],
-        [
-          "finish",
-          [
-            "finish",
-            "finishing",
-            "to finish",
-            "finished"
-          ],
-          2,
-          "hope to do sth.，用 to finish。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "success",
-          [
-            "success",
-            "succeed",
-            "successful",
-            "successfully"
-          ],
-          2,
-          "make + 宾语 + 形容词，success 的形容词为 successful。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "如果Tina下周回到校园广播站，更多采访笔记将准备就绪。Tina希望按时完成工作，让活动更成功。",
-      "reviewed": true
-    }
-  ]
+ "schemaVersion": 1,
+ "minAppVersion": "3.2",
+ "module": "grammar1",
+ "version": "2026.12.14.1",
+ "updatedAt": "2026-12-14T00:00:00+08:00",
+ "items": [
+  {
+   "type": "grammar1",
+   "title": "A Postcard from the Mountains",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My cousin ",
+    " me a postcard yesterday. On the back, she wrote that she hoped ",
+    " the mountains again. The sky in the photo looked ",
+    ". I put the card on my desk and now look at it whenever I feel tired. Several postcards from her last trip now ",
+    " in my album."
+   ],
+   "blanks": [
+    [
+     "send",
+     [
+      "sending",
+      "has sent",
+      "sent",
+      "sends"
+     ],
+     2,
+     "Yesterday 指过去的时间，send 的过去式是 sent。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "visit",
+     [
+      "visiting",
+      "to visit",
+      "visited",
+      "visits"
+     ],
+     1,
+     "hope to do 表示希望做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "wonder",
+     [
+      "wondering",
+      "wondered",
+      "wonderful",
+      "wonderfully"
+     ],
+     2,
+     "look 为系动词，后接形容词 wonderful。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "keep",
+     [
+      "keep",
+      "have kept",
+      "are kept",
+      "are keeping"
+     ],
+     2,
+     "postcards 是保存的对象，now 的语境用一般现在时被动 are kept。",
+     {
+      "skill": "passive_voice"
+     }
+    ]
+   ],
+   "zh": "昨天表姐寄给我一张明信片。她在背面写道希望再次游览群山。照片里的天空看起来很美。我把卡片放在书桌上，每当疲惫时就看看它。她上次旅行寄来的几张明信片现在保存在我的相册里。",
+   "id": "E21-30D-GRAMMAR1-0001",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / word_formation / passive_voice",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "type": "grammar1",
+   "title": "Waiting for the Rain to Stop",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "When the last lesson ended, rain ",
+    " heavily. I decided ",
+    " inside the school gate. A friend shared her umbrella with me, so I thanked her ",
+    ". Walking together made the journey seem ",
+    " than usual."
+   ],
+   "blanks": [
+    [
+     "fall",
+     [
+      "has fallen",
+      "was falling",
+      "falls",
+      "will fall"
+     ],
+     1,
+     "过去某个时刻正在下雨，用过去进行时 was falling。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "wait",
+     [
+      "waiting",
+      "to wait",
+      "waited",
+      "waits"
+     ],
+     1,
+     "decide to do 表示决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "warm",
+     [
+      "warmly",
+      "warmer",
+      "warmth",
+      "warm"
+     ],
+     0,
+     "修饰动词 thanked 用副词 warmly。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "short",
+     [
+      "short",
+      "shorter",
+      "shortest",
+      "shortly"
+     ],
+     1,
+     "than usual 提示比较级 shorter。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "最后一节课结束时，雨正下得很大。我决定在校门内等候。一位朋友与我共用雨伞，我热情地感谢她。一起步行让这段路比平时显得更短。",
+   "id": "E21-30D-GRAMMAR1-0002",
+   "difficulty": "中考",
+   "knowledgePoint": "past_continuous / infinitive / word_formation / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Reusable Cup",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Since our cafe introduced reusable cups, it ",
+    " hundreds of paper cups. The manager encourages customers ",
+    " their own cups. Before ",
+    " the shop, customers can refill them with water. The idea is becoming increasingly ",
+    "."
+   ],
+   "blanks": [
+    [
+     "save",
+     [
+      "will save",
+      "saves",
+      "saved",
+      "has saved"
+     ],
+     3,
+     "since 引导过去的起点且持续至今，主语 it 用 has saved。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "bring",
+     [
+      "to bring",
+      "bringing",
+      "brought",
+      "brings"
+     ],
+     0,
+     "encourage sb. to do sth. 鼓励某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "leave",
+     [
+      "left",
+      "to leave",
+      "leave",
+      "leaving"
+     ],
+     3,
+     "before 在此为介词，后接动名词 leaving。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "popularity",
+     [
+      "popularize",
+      "popularly",
+      "popularity",
+      "popular"
+     ],
+     3,
+     "becoming 为系动词，后接形容词 popular。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "自从咖啡馆引入可重复使用的杯子以来，已经节省了数百个纸杯。经理鼓励顾客自带杯子。离开咖啡馆前，顾客可以再把杯子装满水。这个点子越来越受欢迎。",
+   "id": "E21-30D-GRAMMAR1-0003",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / infinitive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Seat for Grandma",
+   "topic": "家庭生活",
+   "contentTopic": "家庭生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Last night, my grandfather ",
+    " a comfortable chair for Grandma. He asked me ",
+    " the table nearer to it. The chair is much ",
+    " than the old one. Grandma smiled and said that she could read ",
+    " there."
+   ],
+   "blanks": [
+    [
+     "choose",
+     [
+      "chose",
+      "has chosen",
+      "choosing",
+      "chooses"
+     ],
+     0,
+     "last night 表明确过去，choose 的过去式为 chose。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "move",
+     [
+      "moves",
+      "to move",
+      "moved",
+      "moving"
+     ],
+     1,
+     "ask sb. to do sth. 请求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "soft",
+     [
+      "softer",
+      "softly",
+      "softest",
+      "soft"
+     ],
+     0,
+     "much 可修饰比较级，than 引出比较对象。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "comfortable",
+     [
+      "comfortably",
+      "more comfortable",
+      "comfort",
+      "comfortable"
+     ],
+     0,
+     "副词 comfortably 修饰 read。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "昨晚，爷爷为奶奶选了一把舒服的椅子。他让我把桌子移近些。新椅子比旧椅子柔软得多。奶奶微笑着说她可以在那里舒服地读书。",
+   "id": "E21-30D-GRAMMAR1-0004",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / comparison / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Science Fair Model",
+   "topic": "科技探索",
+   "contentTopic": "科技探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our team plans ",
+    " a small wind turbine for the science fair. We have ",
+    " enough cardboard and plastic parts already. Each member is responsible for ",
+    " a different task. If the model works, it ",
+    " how wind energy can be used."
+   ],
+   "blanks": [
+    [
+     "build",
+     [
+      "building",
+      "built",
+      "to build",
+      "builds"
+     ],
+     2,
+     "plan to do 表示计划做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "collect",
+     [
+      "collecting",
+      "collect",
+      "collected",
+      "collects"
+     ],
+     2,
+     "have 后接过去分词构成现在完成时，collect 的过去分词为 collected。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "complete",
+     [
+      "completed",
+      "completing",
+      "to complete",
+      "complete"
+     ],
+     1,
+     "介词 for 后接动名词 completing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "show",
+     [
+      "showing",
+      "has shown",
+      "showed",
+      "will show"
+     ],
+     3,
+     "if 条件从句一般现在时，主句用一般将来时 will show。",
+     {
+      "skill": "conditional"
+     }
+    ]
+   ],
+   "zh": "我们队计划为科学展制作一台小型风力涡轮机。我们已经收集了足够的纸板和塑料零件。每个成员负责完成不同任务。如果模型能够运转，它将展示风能如何得到利用。",
+   "id": "E21-30D-GRAMMAR1-0005",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / present_perfect / gerund / conditional",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI语义复核，未由人工签署"
+  },
+  {
+   "type": "grammar1",
+   "title": "Learning to Sketch",
+   "topic": "艺术生活",
+   "contentTopic": "艺术生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My sister is interested in ",
+    " portraits. She ",
+    " for an hour every weekend. Her teacher tells her to observe people ",
+    ". This month, she has become much ",
+    " at drawing eyes."
+   ],
+   "blanks": [
+    [
+     "draw",
+     [
+      "drew",
+      "drawing",
+      "draw",
+      "to draw"
+     ],
+     1,
+     "介词 in 后接动名词 drawing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "practise",
+     [
+      "practises",
+      "practise",
+      "to practise",
+      "practising"
+     ],
+     0,
+     "every weekend 表习惯，第三人称单数用 practises。",
+     {
+      "skill": "present_simple"
+     }
+    ],
+    [
+     "careful",
+     [
+      "carefully",
+      "care",
+      "more careful",
+      "careful"
+     ],
+     0,
+     "修饰 observe 用副词 carefully。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "good",
+     [
+      "better",
+      "good",
+      "well",
+      "best"
+     ],
+     0,
+     "much 修饰比较级，good 的比较级是 better。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我姐姐对画肖像感兴趣。她每周末练习一小时。老师告诉她仔细观察人物。这个月，她画眼睛的水平提高了很多。",
+   "id": "E21-30D-GRAMMAR1-0006",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / present_simple / word_formation / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Broken Zip",
+   "topic": "生活技能",
+   "contentTopic": "生活技能",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The zip on my backpack broke this morning. Instead of ",
+    " a new bag, I took it to a repair shop. The owner ",
+    " it while I waited. He worked so ",
+    " that I had time to catch the bus. My bag can ",
+    " for another year."
+   ],
+   "blanks": [
+    [
+     "buy",
+     [
+      "buy",
+      "bought",
+      "buying",
+      "to buy"
+     ],
+     2,
+     "instead of 中 of 是介词，后接 buying。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "fix",
+     [
+      "has fixed",
+      "fixing",
+      "fixes",
+      "fixed"
+     ],
+     3,
+     "叙述今天早晨已结束的经历，用一般过去时 fixed。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "quick",
+     [
+      "quickness",
+      "quicker",
+      "quickly",
+      "quick"
+     ],
+     2,
+     "副词 quickly 修饰 worked。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "use",
+     [
+      "be used",
+      "be using",
+      "used",
+      "use"
+     ],
+     0,
+     "bag 是使用的对象，can be used 为情态动词被动结构。",
+     {
+      "skill": "modal_passive"
+     }
+    ]
+   ],
+   "zh": "今天早晨我的书包拉链坏了。我没有买新包，而是把它带到修理店。我等候时，店主修好了拉链。他动作如此快，我还来得及赶公交车。我的书包可以再用一年。",
+   "id": "E21-30D-GRAMMAR1-0007",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / past_tense / word_formation / modal_passive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "First Time on a Boat",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "On our first boat trip, my brother ",
+    " nervous at the beginning. I suggested ",
+    " near the window where we could see the shore. The view was ",
+    " and the journey was smoother than he had expected. After we arrived, he said he wanted ",
+    " it again."
+   ],
+   "blanks": [
+    [
+     "feel",
+     [
+      "felt",
+      "feeling",
+      "feels",
+      "has felt"
+     ],
+     0,
+     "叙述已发生的首次乘船经历，用 felt。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "sit",
+     [
+      "sit",
+      "to sit",
+      "sat",
+      "sitting"
+     ],
+     3,
+     "suggest doing sth. 建议做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "beauty",
+     [
+      "beautiful",
+      "beauty",
+      "beautify",
+      "beautifully"
+     ],
+     0,
+     "was 后用形容词 beautiful 作表语。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "try",
+     [
+      "trying",
+      "tries",
+      "to try",
+      "tried"
+     ],
+     2,
+     "want to do sth. 想做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "第一次乘船旅行时，弟弟起初感到紧张。我建议坐在窗边，那样可以看到岸边。景色很美，旅程也比他预想的更平稳。到达后，他说想再体验一次。",
+   "id": "E21-30D-GRAMMAR1-0008",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / gerund / word_formation / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "Sharing a Garden",
+   "topic": "社区生活",
+   "contentTopic": "社区生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our neighbours ",
+    " vegetables together every summer. This year, they invited children ",
+    " a row of beans. The plants must ",
+    " regularly. By working together, the children learn the ",
+    " of caring for living things."
+   ],
+   "blanks": [
+    [
+     "grow",
+     [
+      "grow",
+      "growing",
+      "grows",
+      "to grow"
+     ],
+     0,
+     "neighbours 为复数，every summer 表习惯，用 grow。",
+     {
+      "skill": "present_simple"
+     }
+    ],
+    [
+     "plant",
+     [
+      "plants",
+      "to plant",
+      "planting",
+      "planted"
+     ],
+     1,
+     "invite sb. to do sth. 邀请某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "water",
+     [
+      "be watered",
+      "watered",
+      "water",
+      "be watering"
+     ],
+     0,
+     "plants 承受浇水动作，must be watered。",
+     {
+      "skill": "modal_passive"
+     }
+    ],
+    [
+     "important",
+     [
+      "importance",
+      "more important",
+      "importantly",
+      "important"
+     ],
+     0,
+     "the importance of 表示……的重要性，需名词 importance。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "邻居们每年夏天一起种菜。今年，他们邀请孩子们种一排豆子。植物必须定期浇水。通过合作，孩子们认识到照顾生命的重要性。",
+   "id": "E21-30D-GRAMMAR1-0009",
+   "difficulty": "中考",
+   "knowledgePoint": "present_simple / infinitive / modal_passive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Library Reminder",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I found a notice on the library door yesterday. It said that books ",
+    " within two weeks. I had forgotten ",
+    " one of mine, so I spoke to the librarian. She ",
+    " me use the renewal machine. Now I set a reminder to avoid ",
+    " the date again."
+   ],
+   "blanks": [
+    [
+     "return",
+     [
+      "must be returned",
+      "must be returning",
+      "must returned",
+      "must return"
+     ],
+     0,
+     "books 是被归还的对象，must be returned 为情态动词被动。",
+     {
+      "skill": "modal_passive"
+     }
+    ],
+    [
+     "renew",
+     [
+      "renew",
+      "renewed",
+      "to renew",
+      "renews"
+     ],
+     2,
+     "forget to do 表示忘记去做尚未做的事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "help",
+     [
+      "has helped",
+      "helping",
+      "helped",
+      "helps"
+     ],
+     2,
+     "叙述昨天发生的事，用过去式 helped。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "forget",
+     [
+      "forgot",
+      "forgetting",
+      "to forget",
+      "forget"
+     ],
+     1,
+     "avoid 后接动名词 forgetting。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "昨天我在图书馆门上看到一张通知，写着书必须在两周内归还。我忘记续借一本书，就去找管理员。她帮助我使用续借机器。现在我设置提醒，以避免再次忘记日期。",
+   "id": "E21-30D-GRAMMAR1-0010",
+   "difficulty": "中考",
+   "knowledgePoint": "modal_passive / infinitive / past_tense / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Better Way to Carry Water",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The runners were tired of ",
+    " heavy bottles during training. Last Monday, their coach ",
+    " a small refill station near the track. The new arrangement is ",
+    " than carrying several bottles. Everyone is expected ",
+    " their bottle after use."
+   ],
+   "blanks": [
+    [
+     "carry",
+     [
+      "carrying",
+      "carry",
+      "to carry",
+      "carried"
+     ],
+     0,
+     "of 是介词，后接动名词 carrying。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "suggest",
+     [
+      "suggested",
+      "has suggested",
+      "suggests",
+      "suggesting"
+     ],
+     0,
+     "叙述已经发生的建议，用 suggested。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "convenient",
+     [
+      "more convenient",
+      "convenient",
+      "most convenient",
+      "conveniently"
+     ],
+     0,
+     "than 提示比较级，多音节形容词加 more。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "clean",
+     [
+      "cleans",
+      "to clean",
+      "cleaning",
+      "cleaned"
+     ],
+     1,
+     "be expected to do 表示被要求或期望做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "跑者们厌倦了训练时携带沉重的水瓶。上周一，教练建议在跑道旁设一个小补水站。新安排比携带几个水瓶方便。每个人都应在使用后清洗自己的瓶子。",
+   "id": "E21-30D-GRAMMAR1-0011",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / past_tense / comparison / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Visit from a Writer",
+   "topic": "文化生活",
+   "contentTopic": "文化生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A famous children's writer ",
+    " our school next Tuesday. I am looking forward to ",
+    " her. Our class has prepared several questions about how stories ",
+    ". The teacher advised us ",
+    " one of her books first."
+   ],
+   "blanks": [
+    [
+     "visit",
+     [
+      "has visited",
+      "visited",
+      "visiting",
+      "will visit"
+     ],
+     3,
+     "next Tuesday 明确将来，使用 will visit。",
+     {
+      "skill": "future_tense"
+     }
+    ],
+    [
+     "meet",
+     [
+      "met",
+      "to meet",
+      "meet",
+      "meeting"
+     ],
+     3,
+     "look forward to 中 to 为介词，后接 meeting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "write",
+     [
+      "write",
+      "are writing",
+      "are written",
+      "have written"
+     ],
+     2,
+     "stories 承受 write 动作，表一般过程用 are written。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "read",
+     [
+      "reads",
+      "read",
+      "to read",
+      "reading"
+     ],
+     2,
+     "advise sb. to do sth. 建议某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "下周二，一位著名儿童作家将参观我们学校。我期待见到她。我们班准备了几个关于故事如何创作的问题。老师建议我们先读一本她的书。",
+   "id": "E21-30D-GRAMMAR1-0012",
+   "difficulty": "中考",
+   "knowledgePoint": "future_tense / gerund / passive_voice / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Warm Soup",
+   "topic": "家庭生活",
+   "contentTopic": "家庭生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My mother ",
+    " me how to make soup last Sunday. She asked me to cut the carrots before ",
+    " them to the pot. The kitchen soon smelled ",
+    ". We decided ",
+    " the soup with our neighbour."
+   ],
+   "blanks": [
+    [
+     "teach",
+     [
+      "taught",
+      "has taught",
+      "teaches",
+      "teaching"
+     ],
+     0,
+     "last Sunday 提示一般过去时，teach 的过去式是 taught。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "add",
+     [
+      "add",
+      "to add",
+      "adding",
+      "added"
+     ],
+     2,
+     "before 在此作介词，后接动名词 adding。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "wonder",
+     [
+      "wondered",
+      "wondering",
+      "wonderfully",
+      "wonderful"
+     ],
+     3,
+     "smell 为系动词，用形容词 wonderful 作表语。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "share",
+     [
+      "shared",
+      "to share",
+      "sharing",
+      "shares"
+     ],
+     1,
+     "decide to do sth. 决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "上周日，妈妈教我做汤。她让我把胡萝卜切好再放进锅里。厨房很快闻起来很香。我们决定与邻居分享这锅汤。",
+   "id": "E21-30D-GRAMMAR1-0013",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / gerund / word_formation / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "Learning a New Route",
+   "topic": "城市交通",
+   "contentTopic": "城市交通",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I ",
+    " my way to the sports centre last week. A woman stopped ",
+    " me and pointed to the correct road. She spoke ",
+    " so that I could understand. Since then, I ",
+    " a map whenever I go somewhere new."
+   ],
+   "blanks": [
+    [
+     "lose",
+     [
+      "lose",
+      "losing",
+      "have lost",
+      "lost"
+     ],
+     3,
+     "last week 明确过去时间，lose 的过去式是 lost。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "help",
+     [
+      "helps",
+      "to help",
+      "helped",
+      "help"
+     ],
+     1,
+     "stop to do 表示停下原来的事去做另一件事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "slow",
+     [
+      "slow",
+      "slowness",
+      "slowly",
+      "slowest"
+     ],
+     2,
+     "副词 slowly 修饰 spoke。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "use",
+     [
+      "have used",
+      "uses",
+      "used",
+      "using"
+     ],
+     0,
+     "since then 表示自那以后至今，用 have used。",
+     {
+      "skill": "present_perfect"
+     }
+    ]
+   ],
+   "zh": "上周我去体育中心时迷路了。一位女士停下来帮我，指向正确的道路。她说得很慢，让我能够听懂。从那以后，每当去陌生地方，我都会使用地图。",
+   "id": "E21-30D-GRAMMAR1-0014",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / word_formation / present_perfect",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "Our Classroom Plant",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "There ",
+    " a large plant beside our classroom window now. Our monitor reminds us ",
+    " it every few days. Its leaves look ",
+    ". We hope it will keep ",
+    " until the end of the term."
+   ],
+   "blanks": [
+    [
+     "be",
+     [
+      "is",
+      "are",
+      "were",
+      "be"
+     ],
+     0,
+     "there be 句型中最近主语 a plant 为单数，now 表现在，用 is。",
+     {
+      "skill": "subject_verb_agreement"
+     }
+    ],
+    [
+     "water",
+     [
+      "waters",
+      "watering",
+      "to water",
+      "watered"
+     ],
+     2,
+     "remind sb. to do sth. 提醒某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "health",
+     [
+      "healthier than",
+      "health",
+      "healthy",
+      "healthily"
+     ],
+     2,
+     "look 后接形容词 healthy。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "grow",
+     [
+      "grew",
+      "growing",
+      "grow",
+      "to grow"
+     ],
+     1,
+     "keep doing 表示持续做某事。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "现在教室窗边有一株大植物。班长提醒我们每隔几天浇水。它的叶子看起来很健康。我们希望它一直长到学期结束。",
+   "id": "E21-30D-GRAMMAR1-0015",
+   "difficulty": "中考",
+   "knowledgePoint": "subject_verb_agreement / infinitive / word_formation / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The New Football Captain",
+   "topic": "运动健康",
+   "contentTopic": "运动健康",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our team ",
+    " a new captain last Friday. The captain encourages everyone ",
+    " during team discussions. She treats younger players ",
+    " and listens to their ideas. If we train hard together, we ",
+    " a stronger team."
+   ],
+   "blanks": [
+    [
+     "choose",
+     [
+      "chose",
+      "has chosen",
+      "chooses",
+      "choosing"
+     ],
+     0,
+     "last Friday 是过去时间，choose 变为 chose。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "speak",
+     [
+      "spoke",
+      "speaks",
+      "speaking",
+      "to speak"
+     ],
+     3,
+     "encourage sb. to do sth. 鼓励某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "fair",
+     [
+      "fairly",
+      "fairer",
+      "fair",
+      "fairness"
+     ],
+     0,
+     "副词 fairly 修饰 treats。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "become",
+     [
+      "have become",
+      "will become",
+      "becoming",
+      "became"
+     ],
+     1,
+     "if 主将从现，主句 will become。",
+     {
+      "skill": "conditional"
+     }
+    ]
+   ],
+   "zh": "上周五，我们队选出一名新队长。她鼓励每个人在团队讨论中发言。她公平对待年龄较小的队员，并听取他们的想法。如果我们一起刻苦训练，就会成为更强的团队。",
+   "id": "E21-30D-GRAMMAR1-0016",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / word_formation / conditional",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Lost Recipe",
+   "topic": "家庭生活",
+   "contentTopic": "家庭生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I was surprised ",
+    " an old recipe inside a cookbook. It ",
+    " long before I was born. My aunt recognised the handwriting and said it belonged to my grandmother. We spent the afternoon ",
+    " the dish. It was one of the ",
+    " meals I had ever eaten."
+   ],
+   "blanks": [
+    [
+     "find",
+     [
+      "to find",
+      "finding",
+      "found",
+      "finds"
+     ],
+     0,
+     "be surprised to do 表示做某事时感到惊讶。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "write",
+     [
+      "wrote",
+      "is writing",
+      "has written",
+      "was written"
+     ],
+     3,
+     "recipe 承受 write 动作，long before I was born 指过去，用 was written。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "make",
+     [
+      "making",
+      "made",
+      "to make",
+      "make"
+     ],
+     0,
+     "spend time doing sth. 花时间做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "tasty",
+     [
+      "tastily",
+      "taste",
+      "tastiest",
+      "tasty"
+     ],
+     2,
+     "one of the + 最高级 + 复数名词，tastiest。",
+     {
+      "skill": "superlative"
+     }
+    ]
+   ],
+   "zh": "我惊讶地在一本食谱中发现一张旧配方。它早在我出生之前就被写下。姑姑认出了笔迹，说那是奶奶写的。我们花了一下午做这道菜。这是我吃过最美味的菜之一。",
+   "id": "E21-30D-GRAMMAR1-0017",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / superlative",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Bird at the Window",
+   "topic": "自然探索",
+   "contentTopic": "自然探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "While I ",
+    " yesterday morning, a bird landed outside my window. I remained still to avoid ",
+    " it. The bird sang ",
+    ". After a while, it ",
+    " away."
+   ],
+   "blanks": [
+    [
+     "read",
+     [
+      "will read",
+      "am reading",
+      "was reading",
+      "have read"
+     ],
+     2,
+     "while 引导的过去背景动作，用 was reading。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "frighten",
+     [
+      "frightened",
+      "frighten",
+      "to frighten",
+      "frightening"
+     ],
+     3,
+     "avoid doing sth. 避免做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "soft",
+     [
+      "soft",
+      "softer",
+      "softly",
+      "softness"
+     ],
+     2,
+     "修饰 sang 用副词 softly。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "fly",
+     [
+      "flying",
+      "has flown",
+      "flew",
+      "flies"
+     ],
+     2,
+     "过去叙事中，fly 的过去式是 flew。",
+     {
+      "skill": "past_tense"
+     }
+    ]
+   ],
+   "zh": "昨天早晨我正在阅读时，一只鸟落在窗外。我保持不动，以免吓到它。鸟儿轻声鸣叫。过了一会儿，它飞走了。",
+   "id": "E21-30D-GRAMMAR1-0018",
+   "difficulty": "中考",
+   "knowledgePoint": "past_continuous / gerund / word_formation / past_tense",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The First Debate",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our English teacher asked us ",
+    " whether school uniforms were necessary. I ",
+    " three reasons before the debate began. During the discussion, I listened ",
+    " to the other team. It was worth ",
+    " a different opinion."
+   ],
+   "blanks": [
+    [
+     "discuss",
+     [
+      "discussed",
+      "discusses",
+      "to discuss",
+      "discussing"
+     ],
+     2,
+     "ask sb. to do sth. 要求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "prepare",
+     [
+      "prepare",
+      "prepared",
+      "preparing",
+      "have prepared"
+     ],
+     1,
+     "叙述已完成的准备，用 prepared。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "patient",
+     [
+      "more patient",
+      "patient",
+      "patience",
+      "patiently"
+     ],
+     3,
+     "patiently 修饰 listened。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "hear",
+     [
+      "hearing",
+      "hear",
+      "heard",
+      "to hear"
+     ],
+     0,
+     "be worth doing 表示值得做某事。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "英语老师要求我们讨论校服是否必要。辩论开始前，我准备了三个理由。讨论中，我耐心听取另一队的意见。听到不同观点是值得的。",
+   "id": "E21-30D-GRAMMAR1-0019",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / past_tense / word_formation / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Photo for the Noticeboard",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A photo competition ",
+    " at our school last month. My friend decided ",
+    " a picture of the playground after rain. Her picture was chosen because it showed an ordinary place in an ",
+    " way. She hopes that more students will enjoy ",
+    " photographs."
+   ],
+   "blanks": [
+    [
+     "hold",
+     [
+      "has held",
+      "was held",
+      "is holding",
+      "held"
+     ],
+     1,
+     "competition 承受 hold 动作，last month 表过去，用 was held。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "enter",
+     [
+      "enters",
+      "entering",
+      "entered",
+      "to enter"
+     ],
+     3,
+     "decide to do sth. 决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "usual",
+     [
+      "usual",
+      "usually",
+      "unusual",
+      "unusually"
+     ],
+     2,
+     "an 后接形容词修饰 way，语境指不寻常的视角。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "take",
+     [
+      "to take",
+      "took",
+      "take",
+      "taking"
+     ],
+     3,
+     "enjoy doing sth. 喜欢做某事。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "上个月，我们学校举办了一场摄影比赛。朋友决定提交一张雨后操场的照片。她的照片入选，因为它用不寻常的方式展示了普通地点。她希望更多学生喜欢摄影。",
+   "id": "E21-30D-GRAMMAR1-0020",
+   "difficulty": "中考",
+   "knowledgePoint": "passive_voice / infinitive / word_formation / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A New Reading Habit",
+   "topic": "学习方法",
+   "contentTopic": "学习方法",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "At the start of this term, I decided ",
+    " ten pages of English every evening. At first, I read very ",
+    " because there were many unfamiliar words. I ",
+    " two books so far. My reading speed is getting ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "read",
+     [
+      "reads",
+      "read",
+      "reading",
+      "to read"
+     ],
+     3,
+     "decide to do sth. 决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "slow",
+     [
+      "slowness",
+      "slow",
+      "slower",
+      "slowly"
+     ],
+     3,
+     "very 修饰副词 slowly，描述阅读速度。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "finish",
+     [
+      "finishing",
+      "finished",
+      "finish",
+      "have finished"
+     ],
+     3,
+     "so far 表到目前为止，用现在完成时 have finished。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "fast",
+     [
+      "faster",
+      "fast",
+      "as fast",
+      "fastest"
+     ],
+     0,
+     "than before 提示比较级 faster。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "本学期初，我决定每天晚上读十页英语。起初，由于有很多生词，我读得很慢。到目前为止，我已读完两本书。我的阅读速度比以前更快了。",
+   "id": "E21-30D-GRAMMAR1-0021",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / word_formation / present_perfect / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "At the Bike Shop",
+   "topic": "生活技能",
+   "contentTopic": "生活技能",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My bike made a strange noise yesterday. The repairer asked me ",
+    " when it happened. He checked the chain and ",
+    " that it needed cleaning. After the work, the bike ran ",
+    " again. He reminded me that bicycles should ",
+    " regularly."
+   ],
+   "blanks": [
+    [
+     "describe",
+     [
+      "described",
+      "describing",
+      "to describe",
+      "describes"
+     ],
+     2,
+     "ask sb. to do sth. 请某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "find",
+     [
+      "finds",
+      "finding",
+      "found",
+      "has found"
+     ],
+     2,
+     "叙述昨天的修理过程，find 的过去式为 found。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "smooth",
+     [
+      "smoothly",
+      "smoothness",
+      "smooth",
+      "smoother than"
+     ],
+     0,
+     "smoothly 修饰动词 ran。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "check",
+     [
+      "be checked",
+      "checked",
+      "check",
+      "be checking"
+     ],
+     0,
+     "bicycles 是检查的对象，should be checked。",
+     {
+      "skill": "modal_passive"
+     }
+    ]
+   ],
+   "zh": "昨天我的自行车发出奇怪的声音。修理师让我描述声音何时出现。他检查链条，发现需要清洁。修理后，自行车又平稳运行。他提醒我应该定期检查自行车。",
+   "id": "E21-30D-GRAMMAR1-0022",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / past_tense / word_formation / modal_passive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Spring Picnic",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our class went on a picnic in spring. Before ",
+    ", we found a clean place to sit. Each group ",
+    " food in reusable containers. We made sure that all rubbish ",
+    " before we left. It was a simple but ",
+    " afternoon."
+   ],
+   "blanks": [
+    [
+     "eat",
+     [
+      "ate",
+      "to eat",
+      "eating",
+      "eat"
+     ],
+     2,
+     "before 是介词，后接动名词 eating。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "bring",
+     [
+      "bringing",
+      "brought",
+      "brings",
+      "has brought"
+     ],
+     1,
+     "过去叙事中，bring 的过去式为 brought。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "collect",
+     [
+      "collected",
+      "is collecting",
+      "has collected",
+      "was collected"
+     ],
+     3,
+     "rubbish 不可数且承受 collect 动作，过去时用 was collected。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "enjoy",
+     [
+      "enjoyable",
+      "enjoying",
+      "enjoyment",
+      "enjoyably"
+     ],
+     0,
+     "修饰 afternoon 的形容词用 enjoyable。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "春天我们班去野餐。吃东西前，我们找了个干净的地方坐下。每组用可重复使用的容器带来食物。离开前，我们确保垃圾全部被收集。这是一个简单却愉快的下午。",
+   "id": "E21-30D-GRAMMAR1-0023",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / past_tense / passive_voice / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "Grandpa's Radio",
+   "topic": "科技生活",
+   "contentTopic": "科技生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My grandpa ",
+    " to the same radio programme for more than twenty years. He enjoys ",
+    " the news while having breakfast. When the radio stopped working, I offered ",
+    " it. Grandpa was ",
+    " to hear his favourite programme again."
+   ],
+   "blanks": [
+    [
+     "listen",
+     [
+      "has listened",
+      "listens",
+      "listening",
+      "is listening"
+     ],
+     0,
+     "for more than twenty years 表持续至今，使用 has listened。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "hear",
+     [
+      "hearing",
+      "to hear",
+      "heard",
+      "hear"
+     ],
+     0,
+     "enjoy 后接动名词 hearing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "repair",
+     [
+      "repairing",
+      "repairs",
+      "to repair",
+      "repaired"
+     ],
+     2,
+     "offer to do sth. 主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "please",
+     [
+      "pleased",
+      "pleasure",
+      "pleasantly",
+      "please"
+     ],
+     0,
+     "形容人的感受用 pleased，与 be pleased to do 搭配。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "爷爷听同一个广播节目已经二十多年了。他喜欢吃早餐时听新闻。收音机坏了，我主动提出修理。爷爷很高兴再次听到最喜欢的节目。",
+   "id": "E21-30D-GRAMMAR1-0024",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / gerund / infinitive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Class Fundraiser",
+   "topic": "社会生活",
+   "contentTopic": "社会生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The students wanted ",
+    " money for a reading corner. They made bookmarks and sold them at the school fair. All prices ",
+    " before the fair began. The students explained their purpose ",
+    ". By the end of the day, they ",
+    " enough to buy several books."
+   ],
+   "blanks": [
+    [
+     "raise",
+     [
+      "to raise",
+      "raising",
+      "raises",
+      "raised"
+     ],
+     0,
+     "want to do 表示想做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "set",
+     [
+      "were set",
+      "are setting",
+      "have set",
+      "set"
+     ],
+     0,
+     "prices 为复数，承受 set 动作，过去时用 were set。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "clear",
+     [
+      "clear",
+      "clearly",
+      "more clear",
+      "clearness"
+     ],
+     1,
+     "修饰 explained 用副词 clearly。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "earn",
+     [
+      "earn",
+      "had earned",
+      "earning",
+      "have earned"
+     ],
+     1,
+     "earned 发生在过去的参照点之前，用过去完成时 had earned。",
+     {
+      "skill": "past_perfect"
+     }
+    ]
+   ],
+   "zh": "学生们想为阅读角筹集资金。他们制作书签，在学校集市上出售。所有价格在集市开始前就确定了。学生清楚说明了目的。到当天结束时，他们已赚到足够买几本书的钱。",
+   "id": "E21-30D-GRAMMAR1-0025",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / passive_voice / word_formation / past_perfect",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Walk in the Fog",
+   "topic": "自然生活",
+   "contentTopic": "自然生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our family planned ",
+    " beside the river yesterday. However, the fog was ",
+    " than we had expected. Dad suggested taking a shorter route. We walked ",
+    " and stayed together. When the fog finally ",
+    ", we could see the bridge again."
+   ],
+   "blanks": [
+    [
+     "walk",
+     [
+      "walked",
+      "walking",
+      "to walk",
+      "walks"
+     ],
+     2,
+     "plan to do sth. 计划做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "thick",
+     [
+      "thickest",
+      "thickly",
+      "thicker",
+      "thick"
+     ],
+     2,
+     "than we had expected 提示比较级 thicker。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "careful",
+     [
+      "care",
+      "more careful",
+      "carefully",
+      "careful"
+     ],
+     2,
+     "carefully 修饰 walked。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "clear",
+     [
+      "clears",
+      "has cleared",
+      "cleared",
+      "clearing"
+     ],
+     2,
+     "叙述昨天雾散了，用过去式 cleared。",
+     {
+      "skill": "past_tense"
+     }
+    ]
+   ],
+   "zh": "昨天我们一家计划沿河散步。然而雾比预想的更浓。爸爸建议走较短的路线。我们小心步行并待在一起。雾终于散去时，我们又能看到桥了。",
+   "id": "E21-30D-GRAMMAR1-0026",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / comparison / word_formation / past_tense",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Thank-you Card",
+   "topic": "人际交往",
+   "contentTopic": "人际交往",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our neighbour helped us ",
+    " a heavy table upstairs. We wanted to thank him, so my brother ",
+    " a card. I wrote a message on it and drew a picture ",
+    ". Our neighbour said the card was ",
+    " because it was made by hand."
+   ],
+   "blanks": [
+    [
+     "carry",
+     [
+      "carry",
+      "carrying",
+      "carries",
+      "carried"
+     ],
+     0,
+     "help sb. 后可接省略 to 的动词原形 carry。",
+     {
+      "skill": "bare_infinitive"
+     }
+    ],
+    [
+     "make",
+     [
+      "makes",
+      "made",
+      "has made",
+      "making"
+     ],
+     1,
+     "叙述已发生的制卡动作，make 的过去式为 made。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "careful",
+     [
+      "careful",
+      "carefully",
+      "more careful",
+      "care"
+     ],
+     1,
+     "修饰 drew 用副词 carefully。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "meaning",
+     [
+      "meaning",
+      "mean",
+      "meaningfully",
+      "meaningful"
+     ],
+     3,
+     "was 后接形容词 meaningful 作表语。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "邻居帮我们把一张沉重的桌子搬上楼。我们想感谢他，于是弟弟做了一张卡片。我在上面写了留言，认真画了一幅画。邻居说这张卡片很有意义，因为它是手工制作的。",
+   "id": "E21-30D-GRAMMAR1-0027",
+   "difficulty": "中考",
+   "knowledgePoint": "bare_infinitive / past_tense / word_formation / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "A Ticket Collection",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Emma likes collecting old train tickets. Her collection ",
+    " steadily since she was ten. She keeps the tickets in a folder to prevent them from ",
+    " lost. Some of the tickets ",
+    " to her by friends years ago. She hopes ",
+    " them at a school exhibition one day."
+   ],
+   "blanks": [
+    [
+     "grow",
+     [
+      "grows",
+      "has grown",
+      "growing",
+      "grew"
+     ],
+     1,
+     "since she was ten 表从过去持续到现在，使用 has grown。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "get",
+     [
+      "got",
+      "getting",
+      "get",
+      "to get"
+     ],
+     1,
+     "prevent ... from doing 中 from 后接动名词 getting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "give",
+     [
+      "have given",
+      "are giving",
+      "were given",
+      "gave"
+     ],
+     2,
+     "tickets 被赠送，years ago 指过去，用 were given。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "display",
+     [
+      "displays",
+      "displaying",
+      "displayed",
+      "to display"
+     ],
+     3,
+     "hope to do sth. 希望做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "艾玛喜欢收集旧火车票。自从十岁起，她的收藏不断增加。她把票放进文件夹，以防遗失。有些票是几年前朋友送给她的。她希望有一天在学校展览中展示它们。",
+   "id": "E21-30D-GRAMMAR1-0028",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / gerund / passive_voice / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The Missing Pencil",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Before the test, I realised that I ",
+    " to bring a pencil. My desk mate offered ",
+    " me one. I thanked her and began working ",
+    " on the first question. After the test, I returned the pencil and promised ",
+    " my own next time."
+   ],
+   "blanks": [
+    [
+     "forget",
+     [
+      "have forgotten",
+      "forgetting",
+      "forget",
+      "had forgotten"
+     ],
+     3,
+     "忘记带铅笔发生在过去的 realised 之前，用 had forgotten。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "lend",
+     [
+      "lending",
+      "lends",
+      "to lend",
+      "lent"
+     ],
+     2,
+     "offer to do 表示主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "quiet",
+     [
+      "quietly",
+      "quieter",
+      "quiet",
+      "quietness"
+     ],
+     0,
+     "quietly 修饰 working。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "bring",
+     [
+      "brings",
+      "bringing",
+      "brought",
+      "to bring"
+     ],
+     3,
+     "promise to do sth. 承诺做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "考试前，我意识到忘带铅笔了。同桌主动借我一支。我感谢她，然后安静地开始做第一题。考试结束后，我归还铅笔，并承诺下次带自己的。",
+   "id": "E21-30D-GRAMMAR1-0029",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect / infinitive / word_formation / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar1",
+   "title": "The School Bell",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Every morning, the first school bell ",
+    " at eight. Students are expected ",
+    " before that time. Yesterday the bell did not ring because a wire ",
+    " during repairs. The problem was solved ",
+    "."
+   ],
+   "blanks": [
+    [
+     "ring",
+     [
+      "ring",
+      "ringing",
+      "rang",
+      "rings"
+     ],
+     3,
+     "every morning 表习惯，bell 单数，用 rings。",
+     {
+      "skill": "present_simple"
+     }
+    ],
+    [
+     "arrive",
+     [
+      "arriving",
+      "arrived",
+      "to arrive",
+      "arrives"
+     ],
+     2,
+     "be expected to do 表示被要求做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "damage",
+     [
+      "had damaged",
+      "has damaged",
+      "had been damaged",
+      "damaging"
+     ],
+     2,
+     "wire 承受 damage，损坏发生在过去的不响之前，用 had been damaged。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "quick",
+     [
+      "quickness",
+      "quickly",
+      "quicker",
+      "quick"
+     ],
+     1,
+     "副词 quickly 修饰 was solved。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "每天早上，第一遍学校铃声在八点响起。学生应在那之前到达。昨天铃声没有响，因为一根电线在维修期间损坏了。问题很快得到解决。",
+   "id": "E21-30D-GRAMMAR1-0030",
+   "difficulty": "拔高",
+   "knowledgePoint": "present_simple / infinitive / past_perfect_passive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "id": "G1-E21-001",
+   "type": "grammar1",
+   "title": "A Safer Crossing",
+   "topic": "公共安全",
+   "difficulty": "中考",
+   "knowledgePoint": "过去时被动语态、非谓语动词、副词构词、现在完成时",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Last year, a new crossing ",
+    " near our school. Before using it, students learned ",
+    " for the green light. Volunteers stood nearby and explained the rules ",
+    ". Since then, more children ",
+    " the safer route to school."
+   ],
+   "blanks": [
+    [
+     "build",
+     [
+      "built",
+      "was built",
+      "is building",
+      "has built"
+     ],
+     1,
+     "crossing 承受建造动作，last year 表示过去，故用 was built。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "wait",
+     [
+      "wait",
+      "waiting",
+      "to wait",
+      "waited"
+     ],
+     2,
+     "learn to do sth. 表示学会做某事，用 to wait。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "patient",
+     [
+      "patient",
+      "patience",
+      "patiently",
+      "more patient"
+     ],
+     2,
+     "修饰 explained 需用副词 patiently。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "choose",
+     [
+      "chose",
+      "have chosen",
+      "are choosing",
+      "will choose"
+     ],
+     1,
+     "Since then 表示从那时持续到现在，主语 more children 为复数，用 have chosen。",
+     {
+      "skill": "present_perfect"
+     }
+    ]
+   ],
+   "zh": "去年，学校附近建起了一处新的人行横道。使用前，学生们学习等待绿灯。志愿者站在附近，耐心地讲解规则。从那以后，更多孩子选择了这条更安全的上学路线。",
+   "reviewed": true,
+   "source": {
+    "kind": "original",
+    "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+    "rights": "原创，可公开发布",
+    "createdAt": "2026-12-11"
+   }
+  }
+ ]
 }

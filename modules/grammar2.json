@@ -1,1934 +1,4172 @@
 {
-  "schemaVersion": 1,
-  "minAppVersion": "3.2",
-  "module": "grammar2",
-  "version": "2026.12.11.2",
-  "updatedAt": "2026-12-11T23:30:00+08:00",
-  "items": [
-    {
-      "id": "G2-D42-001",
-      "type": "grammar2",
-      "title": "Amina Learns Through Practice",
-      "topic": "校园生活",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成时、动名词、比较级、条件句主将从现",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Since last month, Amina ",
-        " part in activities at the community library. Amina enjoys ",
-        " how to manage books. The experience has made Amina ",
-        " confident. If the programme continues, Amina ",
-        " taking part."
-      ],
-      "blanks": [
-        [
-          "take",
-          [
-            "takes",
-            "took",
-            "has taken",
-            "is taking"
-          ],
-          2,
-          "since last month 与现在完成时连用，用 has taken。",
-          {
-            "skill": "present_perfect"
-          }
-        ],
-        [
-          "learn",
-          [
-            "learn",
-            "learning",
-            "to learning",
-            "learned"
-          ],
-          1,
-          "enjoy doing sth.，用 learning。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "much",
-          [
-            "much",
-            "many",
-            "more",
-            "most"
-          ],
-          2,
-          "语境表示比以前更自信，用比较级 more confident。",
-          {
-            "skill": "comparison"
-          }
-        ],
-        [
-          "keep",
-          [
-            "keeps",
-            "kept",
-            "will keep",
-            "has kept"
-          ],
-          2,
-          "if 从句用一般现在时，主句用一般将来时 will keep。",
-          {
-            "skill": "conditional"
-          }
-        ]
-      ],
-      "zh": "从上个月起，Amina一直参加社区图书馆的活动。Amina喜欢学习如何管理图书。这段经历让Amina更加自信。如果项目继续，Amina会继续参加。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-002",
-      "type": "grammar2",
-      "title": "Leo Learns Through Practice",
-      "topic": "科技探索",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时被动语态、动名词、非谓语动词、情态动词被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Before Leo started at the school garden, the young trees ",
-        " in different places. To avoid ",
-        " time, Leo suggested ",
-        " clear labels. Now everything can ",
-        " quickly."
-      ],
-      "blanks": [
-        [
-          "keep",
-          [
-            "kept",
-            "were kept",
-            "are keeping",
-            "have kept"
-          ],
-          1,
-          "objects 是动作承受者，叙述过去情况，用 were kept。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "waste",
-          [
-            "waste",
-            "wasted",
-            "wasting",
-            "to waste"
-          ],
-          2,
-          "avoid 后接动名词 wasting。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "use",
-          [
-            "use",
-            "used",
-            "using",
-            "to using"
-          ],
-          2,
-          "suggest doing sth.，用 using。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "find",
-          [
-            "find",
-            "found",
-            "be found",
-            "finding"
-          ],
-          2,
-          "情态动词 can 后接被动结构 be found。",
-          {
-            "skill": "modal_passive"
-          }
-        ]
-      ],
-      "zh": "在Leo开始到学校花园活动之前，树苗被放在不同地方。为了避免浪费时间，Leo建议使用清晰标签。现在所有东西都能很快找到。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-003",
-      "type": "grammar2",
-      "title": "Mia Learns Through Practice",
-      "topic": "环境保护",
-      "difficulty": "中考",
-      "knowledgePoint": "used to、动词不定式、介词后动名词、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Mia used to ",
-        " nervous when speaking at the science museum. The coach encouraged Mia ",
-        " short reports. After ",
-        " several times, Mia spoke more ",
-        " than before."
-      ],
-      "blanks": [
-        [
-          "feel",
-          [
-            "felt",
-            "feeling",
-            "feel",
-            "to feel"
-          ],
-          2,
-          "used to do sth. 后接动词原形 feel。",
-          {
-            "skill": "verb_form"
-          }
-        ],
-        [
-          "give",
-          [
-            "give",
-            "giving",
-            "to give",
-            "gave"
-          ],
-          2,
-          "encourage sb. to do sth.，用 to give。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "practice",
-          [
-            "practice",
-            "practised",
-            "practising",
-            "to practise"
-          ],
-          2,
-          "介词 after 后接动名词 practising。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "clear",
-          [
-            "clear",
-            "clearly",
-            "clearer",
-            "clearest"
-          ],
-          1,
-          "修饰动词 spoke 需要副词 clearly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Mia过去在科学博物馆发言时常感到紧张。教练鼓励Mia做简短汇报。练习几次后，Mia说得比以前更清楚了。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-004",
-      "type": "grammar2",
-      "title": "Daniel Learns Through Practice",
-      "topic": "健康运动",
-      "difficulty": "中考",
-      "knowledgePoint": "过去完成时、使役结构中的动词原形、副词构词、不规则比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "By the time the activity began, Daniel ",
-        " all the equipment. Being well prepared helped the team ",
-        " calmly. Everyone was surprised by how ",
-        " the problem was handled, and the final result was ",
-        " than expected."
-      ],
-      "blanks": [
-        [
-          "check",
-          [
-            "checked",
-            "has checked",
-            "had checked",
-            "was checking"
-          ],
-          2,
-          "by the time + 过去事件，先发生的动作使用过去完成时 had checked。",
-          {
-            "skill": "past_perfect"
-          }
-        ],
-        [
-          "work",
-          [
-            "worked",
-            "working",
-            "to work",
-            "work"
-          ],
-          3,
-          "help sb. do sth. 可用省略 to 的动词原形 work。",
-          {
-            "skill": "bare_infinitive"
-          }
-        ],
-        [
-          "quick",
-          [
-            "quick",
-            "quickly",
-            "quicker",
-            "quickness"
-          ],
-          1,
-          "修饰 was handled 需要副词 quickly。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "good",
-          [
-            "good",
-            "well",
-            "better",
-            "best"
-          ],
-          2,
-          "than expected 提示比较级，good 的比较级为 better。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "活动开始前，Daniel已经检查完所有器材。充分准备帮助团队冷静工作。大家都惊讶于问题得到迅速处理，最终结果比预期更好。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-005",
-      "type": "grammar2",
-      "title": "Nora Learns Through Practice",
-      "topic": "文化旅行",
-      "difficulty": "中考",
-      "knowledgePoint": "情态动词被动语态、不定式、介词后动名词、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "The teacher said that the paintings should ",
-        " before the activity. Nora volunteered ",
-        " them and completed the job without ",
-        " for help. The teacher thanked Nora for being so ",
-        "."
-      ],
-      "blanks": [
-        [
-          "test",
-          [
-            "test",
-            "tested",
-            "be tested",
-            "testing"
-          ],
-          2,
-          "should 后接被动结构 be tested。",
-          {
-            "skill": "modal_passive"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "volunteer to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "ask",
-          [
-            "ask",
-            "asked",
-            "asking",
-            "to ask"
-          ],
-          2,
-          "介词 without 后接动名词 asking。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "responsibility",
-          [
-            "responsibility",
-            "responsible",
-            "responsibly",
-            "more responsibly"
-          ],
-          1,
-          "be 后接形容词作表语，responsibility 的形容词为 responsible。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "老师说活动前应该测试画作。Nora主动检查，并在没有求助的情况下完成了工作。老师感谢Nora如此负责。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-006",
-      "type": "grammar2",
-      "title": "Ethan Learns Through Practice",
-      "topic": "校园生活",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成时、动名词、比较级、条件句主将从现",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Since last month, Ethan ",
-        " part in activities at the town park. Ethan enjoys ",
-        " how to manage signs. The experience has made Ethan ",
-        " confident. If the programme continues, Ethan ",
-        " taking part."
-      ],
-      "blanks": [
-        [
-          "take",
-          [
-            "takes",
-            "took",
-            "has taken",
-            "is taking"
-          ],
-          2,
-          "since last month 与现在完成时连用，用 has taken。",
-          {
-            "skill": "present_perfect"
-          }
-        ],
-        [
-          "learn",
-          [
-            "learn",
-            "learning",
-            "to learning",
-            "learned"
-          ],
-          1,
-          "enjoy doing sth.，用 learning。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "much",
-          [
-            "much",
-            "many",
-            "more",
-            "most"
-          ],
-          2,
-          "语境表示比以前更自信，用比较级 more confident。",
-          {
-            "skill": "comparison"
-          }
-        ],
-        [
-          "keep",
-          [
-            "keeps",
-            "kept",
-            "will keep",
-            "has kept"
-          ],
-          2,
-          "if 从句用一般现在时，主句用一般将来时 will keep。",
-          {
-            "skill": "conditional"
-          }
-        ]
-      ],
-      "zh": "从上个月起，Ethan一直参加城镇公园的活动。Ethan喜欢学习如何管理标牌。这段经历让Ethan更加自信。如果项目继续，Ethan会继续参加。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-007",
-      "type": "grammar2",
-      "title": "Lily Learns Through Practice",
-      "topic": "科技探索",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时被动语态、动名词、非谓语动词、情态动词被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Before Lily started at the music hall, the instruments ",
-        " in different places. To avoid ",
-        " time, Lily suggested ",
-        " clear labels. Now everything can ",
-        " quickly."
-      ],
-      "blanks": [
-        [
-          "keep",
-          [
-            "kept",
-            "were kept",
-            "are keeping",
-            "have kept"
-          ],
-          1,
-          "objects 是动作承受者，叙述过去情况，用 were kept。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "waste",
-          [
-            "waste",
-            "wasted",
-            "wasting",
-            "to waste"
-          ],
-          2,
-          "avoid 后接动名词 wasting。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "use",
-          [
-            "use",
-            "used",
-            "using",
-            "to using"
-          ],
-          2,
-          "suggest doing sth.，用 using。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "find",
-          [
-            "find",
-            "found",
-            "be found",
-            "finding"
-          ],
-          2,
-          "情态动词 can 后接被动结构 be found。",
-          {
-            "skill": "modal_passive"
-          }
-        ]
-      ],
-      "zh": "在Lily开始到音乐厅活动之前，乐器被放在不同地方。为了避免浪费时间，Lily建议使用清晰标签。现在所有东西都能很快找到。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-008",
-      "type": "grammar2",
-      "title": "Omar Learns Through Practice",
-      "topic": "环境保护",
-      "difficulty": "中考",
-      "knowledgePoint": "used to、动词不定式、介词后动名词、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Omar used to ",
-        " nervous when speaking at the history club. The coach encouraged Omar ",
-        " short reports. After ",
-        " several times, Omar spoke more ",
-        " than before."
-      ],
-      "blanks": [
-        [
-          "feel",
-          [
-            "felt",
-            "feeling",
-            "feel",
-            "to feel"
-          ],
-          2,
-          "used to do sth. 后接动词原形 feel。",
-          {
-            "skill": "verb_form"
-          }
-        ],
-        [
-          "give",
-          [
-            "give",
-            "giving",
-            "to give",
-            "gave"
-          ],
-          2,
-          "encourage sb. to do sth.，用 to give。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "practice",
-          [
-            "practice",
-            "practised",
-            "practising",
-            "to practise"
-          ],
-          2,
-          "介词 after 后接动名词 practising。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "clear",
-          [
-            "clear",
-            "clearly",
-            "clearer",
-            "clearest"
-          ],
-          1,
-          "修饰动词 spoke 需要副词 clearly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Omar过去在历史社团发言时常感到紧张。教练鼓励Omar做简短汇报。练习几次后，Omar说得比以前更清楚了。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-009",
-      "type": "grammar2",
-      "title": "Grace Learns Through Practice",
-      "topic": "健康运动",
-      "difficulty": "中考",
-      "knowledgePoint": "过去完成时、使役结构中的动词原形、副词构词、不规则比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "By the time the activity began, Grace ",
-        " all the food boxes. Being well prepared helped the team ",
-        " calmly. Everyone was surprised by how ",
-        " the problem was handled, and the final result was ",
-        " than expected."
-      ],
-      "blanks": [
-        [
-          "check",
-          [
-            "checked",
-            "has checked",
-            "had checked",
-            "was checking"
-          ],
-          2,
-          "by the time + 过去事件，先发生的动作使用过去完成时 had checked。",
-          {
-            "skill": "past_perfect"
-          }
-        ],
-        [
-          "work",
-          [
-            "worked",
-            "working",
-            "to work",
-            "work"
-          ],
-          3,
-          "help sb. do sth. 可用省略 to 的动词原形 work。",
-          {
-            "skill": "bare_infinitive"
-          }
-        ],
-        [
-          "quick",
-          [
-            "quick",
-            "quickly",
-            "quicker",
-            "quickness"
-          ],
-          1,
-          "修饰 was handled 需要副词 quickly。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "good",
-          [
-            "good",
-            "well",
-            "better",
-            "best"
-          ],
-          2,
-          "than expected 提示比较级，good 的比较级为 better。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "活动开始前，Grace已经检查完所有食物箱。充分准备帮助团队冷静工作。大家都惊讶于问题得到迅速处理，最终结果比预期更好。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-010",
-      "type": "grammar2",
-      "title": "Ben Learns Through Practice",
-      "topic": "文化旅行",
-      "difficulty": "中考",
-      "knowledgePoint": "情态动词被动语态、不定式、介词后动名词、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "The teacher said that the magazines should ",
-        " before the activity. Ben volunteered ",
-        " them and completed the job without ",
-        " for help. The teacher thanked Ben for being so ",
-        "."
-      ],
-      "blanks": [
-        [
-          "test",
-          [
-            "test",
-            "tested",
-            "be tested",
-            "testing"
-          ],
-          2,
-          "should 后接被动结构 be tested。",
-          {
-            "skill": "modal_passive"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "volunteer to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "ask",
-          [
-            "ask",
-            "asked",
-            "asking",
-            "to ask"
-          ],
-          2,
-          "介词 without 后接动名词 asking。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "responsibility",
-          [
-            "responsibility",
-            "responsible",
-            "responsibly",
-            "more responsibly"
-          ],
-          1,
-          "be 后接形容词作表语，responsibility 的形容词为 responsible。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "老师说活动前应该测试杂志。Ben主动检查，并在没有求助的情况下完成了工作。老师感谢Ben如此负责。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-011",
-      "type": "grammar2",
-      "title": "Sara Learns Through Practice",
-      "topic": "校园生活",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成时、动名词、比较级、条件句主将从现",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Since last month, Sara ",
-        " part in activities at the school kitchen. Sara enjoys ",
-        " how to manage healthy meals. The experience has made Sara ",
-        " confident. If the programme continues, Sara ",
-        " taking part."
-      ],
-      "blanks": [
-        [
-          "take",
-          [
-            "takes",
-            "took",
-            "has taken",
-            "is taking"
-          ],
-          2,
-          "since last month 与现在完成时连用，用 has taken。",
-          {
-            "skill": "present_perfect"
-          }
-        ],
-        [
-          "learn",
-          [
-            "learn",
-            "learning",
-            "to learning",
-            "learned"
-          ],
-          1,
-          "enjoy doing sth.，用 learning。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "much",
-          [
-            "much",
-            "many",
-            "more",
-            "most"
-          ],
-          2,
-          "语境表示比以前更自信，用比较级 more confident。",
-          {
-            "skill": "comparison"
-          }
-        ],
-        [
-          "keep",
-          [
-            "keeps",
-            "kept",
-            "will keep",
-            "has kept"
-          ],
-          2,
-          "if 从句用一般现在时，主句用一般将来时 will keep。",
-          {
-            "skill": "conditional"
-          }
-        ]
-      ],
-      "zh": "从上个月起，Sara一直参加学校厨房的活动。Sara喜欢学习如何管理健康餐。这段经历让Sara更加自信。如果项目继续，Sara会继续参加。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-012",
-      "type": "grammar2",
-      "title": "Wei Learns Through Practice",
-      "topic": "科技探索",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时被动语态、动名词、非谓语动词、情态动词被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Before Wei started at the robot lab, the small robots ",
-        " in different places. To avoid ",
-        " time, Wei suggested ",
-        " clear labels. Now everything can ",
-        " quickly."
-      ],
-      "blanks": [
-        [
-          "keep",
-          [
-            "kept",
-            "were kept",
-            "are keeping",
-            "have kept"
-          ],
-          1,
-          "objects 是动作承受者，叙述过去情况，用 were kept。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "waste",
-          [
-            "waste",
-            "wasted",
-            "wasting",
-            "to waste"
-          ],
-          2,
-          "avoid 后接动名词 wasting。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "use",
-          [
-            "use",
-            "used",
-            "using",
-            "to using"
-          ],
-          2,
-          "suggest doing sth.，用 using。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "find",
-          [
-            "find",
-            "found",
-            "be found",
-            "finding"
-          ],
-          2,
-          "情态动词 can 后接被动结构 be found。",
-          {
-            "skill": "modal_passive"
-          }
-        ]
-      ],
-      "zh": "在Wei开始到机器人实验室活动之前，小机器人被放在不同地方。为了避免浪费时间，Wei建议使用清晰标签。现在所有东西都能很快找到。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-013",
-      "type": "grammar2",
-      "title": "Emma Learns Through Practice",
-      "topic": "环境保护",
-      "difficulty": "中考",
-      "knowledgePoint": "used to、动词不定式、介词后动名词、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Emma used to ",
-        " nervous when speaking at the river station. The coach encouraged Emma ",
-        " short reports. After ",
-        " several times, Emma spoke more ",
-        " than before."
-      ],
-      "blanks": [
-        [
-          "feel",
-          [
-            "felt",
-            "feeling",
-            "feel",
-            "to feel"
-          ],
-          2,
-          "used to do sth. 后接动词原形 feel。",
-          {
-            "skill": "verb_form"
-          }
-        ],
-        [
-          "give",
-          [
-            "give",
-            "giving",
-            "to give",
-            "gave"
-          ],
-          2,
-          "encourage sb. to do sth.，用 to give。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "practice",
-          [
-            "practice",
-            "practised",
-            "practising",
-            "to practise"
-          ],
-          2,
-          "介词 after 后接动名词 practising。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "clear",
-          [
-            "clear",
-            "clearly",
-            "clearer",
-            "clearest"
-          ],
-          1,
-          "修饰动词 spoke 需要副词 clearly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Emma过去在河流监测站发言时常感到紧张。教练鼓励Emma做简短汇报。练习几次后，Emma说得比以前更清楚了。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-014",
-      "type": "grammar2",
-      "title": "Jack Learns Through Practice",
-      "topic": "健康运动",
-      "difficulty": "中考",
-      "knowledgePoint": "过去完成时、使役结构中的动词原形、副词构词、不规则比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "By the time the activity began, Jack ",
-        " all the activity cards. Being well prepared helped the team ",
-        " calmly. Everyone was surprised by how ",
-        " the problem was handled, and the final result was ",
-        " than expected."
-      ],
-      "blanks": [
-        [
-          "check",
-          [
-            "checked",
-            "has checked",
-            "had checked",
-            "was checking"
-          ],
-          2,
-          "by the time + 过去事件，先发生的动作使用过去完成时 had checked。",
-          {
-            "skill": "past_perfect"
-          }
-        ],
-        [
-          "work",
-          [
-            "worked",
-            "working",
-            "to work",
-            "work"
-          ],
-          3,
-          "help sb. do sth. 可用省略 to 的动词原形 work。",
-          {
-            "skill": "bare_infinitive"
-          }
-        ],
-        [
-          "quick",
-          [
-            "quick",
-            "quickly",
-            "quicker",
-            "quickness"
-          ],
-          1,
-          "修饰 was handled 需要副词 quickly。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "good",
-          [
-            "good",
-            "well",
-            "better",
-            "best"
-          ],
-          2,
-          "than expected 提示比较级，good 的比较级为 better。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "活动开始前，Jack已经检查完所有活动卡。充分准备帮助团队冷静工作。大家都惊讶于问题得到迅速处理，最终结果比预期更好。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-015",
-      "type": "grammar2",
-      "title": "Hana Learns Through Practice",
-      "topic": "文化旅行",
-      "difficulty": "中考",
-      "knowledgePoint": "情态动词被动语态、不定式、介词后动名词、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "The teacher said that the festival clothes should ",
-        " before the activity. Hana volunteered ",
-        " them and completed the job without ",
-        " for help. The teacher thanked Hana for being so ",
-        "."
-      ],
-      "blanks": [
-        [
-          "test",
-          [
-            "test",
-            "tested",
-            "be tested",
-            "testing"
-          ],
-          2,
-          "should 后接被动结构 be tested。",
-          {
-            "skill": "modal_passive"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "volunteer to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "ask",
-          [
-            "ask",
-            "asked",
-            "asking",
-            "to ask"
-          ],
-          2,
-          "介词 without 后接动名词 asking。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "responsibility",
-          [
-            "responsibility",
-            "responsible",
-            "responsibly",
-            "more responsibly"
-          ],
-          1,
-          "be 后接形容词作表语，responsibility 的形容词为 responsible。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "老师说活动前应该测试节庆服装。Hana主动检查，并在没有求助的情况下完成了工作。老师感谢Hana如此负责。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-016",
-      "type": "grammar2",
-      "title": "Tom Learns Through Practice",
-      "topic": "校园生活",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成时、动名词、比较级、条件句主将从现",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Since last month, Tom ",
-        " part in activities at the bus station. Tom enjoys ",
-        " how to manage travel maps. The experience has made Tom ",
-        " confident. If the programme continues, Tom ",
-        " taking part."
-      ],
-      "blanks": [
-        [
-          "take",
-          [
-            "takes",
-            "took",
-            "has taken",
-            "is taking"
-          ],
-          2,
-          "since last month 与现在完成时连用，用 has taken。",
-          {
-            "skill": "present_perfect"
-          }
-        ],
-        [
-          "learn",
-          [
-            "learn",
-            "learning",
-            "to learning",
-            "learned"
-          ],
-          1,
-          "enjoy doing sth.，用 learning。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "much",
-          [
-            "much",
-            "many",
-            "more",
-            "most"
-          ],
-          2,
-          "语境表示比以前更自信，用比较级 more confident。",
-          {
-            "skill": "comparison"
-          }
-        ],
-        [
-          "keep",
-          [
-            "keeps",
-            "kept",
-            "will keep",
-            "has kept"
-          ],
-          2,
-          "if 从句用一般现在时，主句用一般将来时 will keep。",
-          {
-            "skill": "conditional"
-          }
-        ]
-      ],
-      "zh": "从上个月起，Tom一直参加公交站的活动。Tom喜欢学习如何管理出行地图。这段经历让Tom更加自信。如果项目继续，Tom会继续参加。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-017",
-      "type": "grammar2",
-      "title": "Ivy Learns Through Practice",
-      "topic": "科技探索",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时被动语态、动名词、非谓语动词、情态动词被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Before Ivy started at the health centre, the posters ",
-        " in different places. To avoid ",
-        " time, Ivy suggested ",
-        " clear labels. Now everything can ",
-        " quickly."
-      ],
-      "blanks": [
-        [
-          "keep",
-          [
-            "kept",
-            "were kept",
-            "are keeping",
-            "have kept"
-          ],
-          1,
-          "objects 是动作承受者，叙述过去情况，用 were kept。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "waste",
-          [
-            "waste",
-            "wasted",
-            "wasting",
-            "to waste"
-          ],
-          2,
-          "avoid 后接动名词 wasting。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "use",
-          [
-            "use",
-            "used",
-            "using",
-            "to using"
-          ],
-          2,
-          "suggest doing sth.，用 using。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "find",
-          [
-            "find",
-            "found",
-            "be found",
-            "finding"
-          ],
-          2,
-          "情态动词 can 后接被动结构 be found。",
-          {
-            "skill": "modal_passive"
-          }
-        ]
-      ],
-      "zh": "在Ivy开始到健康中心活动之前，海报被放在不同地方。为了避免浪费时间，Ivy建议使用清晰标签。现在所有东西都能很快找到。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-018",
-      "type": "grammar2",
-      "title": "Ryan Learns Through Practice",
-      "topic": "环境保护",
-      "difficulty": "中考",
-      "knowledgePoint": "used to、动词不定式、介词后动名词、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Ryan used to ",
-        " nervous when speaking at the farm classroom. The coach encouraged Ryan ",
-        " short reports. After ",
-        " several times, Ryan spoke more ",
-        " than before."
-      ],
-      "blanks": [
-        [
-          "feel",
-          [
-            "felt",
-            "feeling",
-            "feel",
-            "to feel"
-          ],
-          2,
-          "used to do sth. 后接动词原形 feel。",
-          {
-            "skill": "verb_form"
-          }
-        ],
-        [
-          "give",
-          [
-            "give",
-            "giving",
-            "to give",
-            "gave"
-          ],
-          2,
-          "encourage sb. to do sth.，用 to give。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "practice",
-          [
-            "practice",
-            "practised",
-            "practising",
-            "to practise"
-          ],
-          2,
-          "介词 after 后接动名词 practising。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "clear",
-          [
-            "clear",
-            "clearly",
-            "clearer",
-            "clearest"
-          ],
-          1,
-          "修饰动词 spoke 需要副词 clearly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "Ryan过去在农场教室发言时常感到紧张。教练鼓励Ryan做简短汇报。练习几次后，Ryan说得比以前更清楚了。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-019",
-      "type": "grammar2",
-      "title": "Lucy Learns Through Practice",
-      "topic": "健康运动",
-      "difficulty": "中考",
-      "knowledgePoint": "过去完成时、使役结构中的动词原形、副词构词、不规则比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "By the time the activity began, Lucy ",
-        " all the costumes. Being well prepared helped the team ",
-        " calmly. Everyone was surprised by how ",
-        " the problem was handled, and the final result was ",
-        " than expected."
-      ],
-      "blanks": [
-        [
-          "check",
-          [
-            "checked",
-            "has checked",
-            "had checked",
-            "was checking"
-          ],
-          2,
-          "by the time + 过去事件，先发生的动作使用过去完成时 had checked。",
-          {
-            "skill": "past_perfect"
-          }
-        ],
-        [
-          "work",
-          [
-            "worked",
-            "working",
-            "to work",
-            "work"
-          ],
-          3,
-          "help sb. do sth. 可用省略 to 的动词原形 work。",
-          {
-            "skill": "bare_infinitive"
-          }
-        ],
-        [
-          "quick",
-          [
-            "quick",
-            "quickly",
-            "quicker",
-            "quickness"
-          ],
-          1,
-          "修饰 was handled 需要副词 quickly。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "good",
-          [
-            "good",
-            "well",
-            "better",
-            "best"
-          ],
-          2,
-          "than expected 提示比较级，good 的比较级为 better。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "活动开始前，Lucy已经检查完所有演出服。充分准备帮助团队冷静工作。大家都惊讶于问题得到迅速处理，最终结果比预期更好。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-020",
-      "type": "grammar2",
-      "title": "Noah Learns Through Practice",
-      "topic": "文化旅行",
-      "difficulty": "中考",
-      "knowledgePoint": "情态动词被动语态、不定式、介词后动名词、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "The teacher said that the first-aid kits should ",
-        " before the activity. Noah volunteered ",
-        " them and completed the job without ",
-        " for help. The teacher thanked Noah for being so ",
-        "."
-      ],
-      "blanks": [
-        [
-          "test",
-          [
-            "test",
-            "tested",
-            "be tested",
-            "testing"
-          ],
-          2,
-          "should 后接被动结构 be tested。",
-          {
-            "skill": "modal_passive"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "volunteer to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "ask",
-          [
-            "ask",
-            "asked",
-            "asking",
-            "to ask"
-          ],
-          2,
-          "介词 without 后接动名词 asking。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "responsibility",
-          [
-            "responsibility",
-            "responsible",
-            "responsibly",
-            "more responsibly"
-          ],
-          1,
-          "be 后接形容词作表语，responsibility 的形容词为 responsible。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "老师说活动前应该测试急救包。Noah主动检查，并在没有求助的情况下完成了工作。老师感谢Noah如此负责。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-021",
-      "type": "grammar2",
-      "title": "Zara Learns Through Practice",
-      "topic": "校园生活",
-      "difficulty": "中考",
-      "knowledgePoint": "现在完成时、动名词、比较级、条件句主将从现",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Since last month, Zara ",
-        " part in activities at the weather station. Zara enjoys ",
-        " how to manage daily records. The experience has made Zara ",
-        " confident. If the programme continues, Zara ",
-        " taking part."
-      ],
-      "blanks": [
-        [
-          "take",
-          [
-            "takes",
-            "took",
-            "has taken",
-            "is taking"
-          ],
-          2,
-          "since last month 与现在完成时连用，用 has taken。",
-          {
-            "skill": "present_perfect"
-          }
-        ],
-        [
-          "learn",
-          [
-            "learn",
-            "learning",
-            "to learning",
-            "learned"
-          ],
-          1,
-          "enjoy doing sth.，用 learning。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "much",
-          [
-            "much",
-            "many",
-            "more",
-            "most"
-          ],
-          2,
-          "语境表示比以前更自信，用比较级 more confident。",
-          {
-            "skill": "comparison"
-          }
-        ],
-        [
-          "keep",
-          [
-            "keeps",
-            "kept",
-            "will keep",
-            "has kept"
-          ],
-          2,
-          "if 从句用一般现在时，主句用一般将来时 will keep。",
-          {
-            "skill": "conditional"
-          }
-        ]
-      ],
-      "zh": "从上个月起，Zara一直参加气象站的活动。Zara喜欢学习如何管理每日记录。这段经历让Zara更加自信。如果项目继续，Zara会继续参加。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-022",
-      "type": "grammar2",
-      "title": "Eric Learns Through Practice",
-      "topic": "科技探索",
-      "difficulty": "中考",
-      "knowledgePoint": "一般过去时被动语态、动名词、非谓语动词、情态动词被动语态",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "Before Eric started at the computer room, the learning files ",
-        " in different places. To avoid ",
-        " time, Eric suggested ",
-        " clear labels. Now everything can ",
-        " quickly."
-      ],
-      "blanks": [
-        [
-          "keep",
-          [
-            "kept",
-            "were kept",
-            "are keeping",
-            "have kept"
-          ],
-          1,
-          "objects 是动作承受者，叙述过去情况，用 were kept。",
-          {
-            "skill": "passive_voice"
-          }
-        ],
-        [
-          "waste",
-          [
-            "waste",
-            "wasted",
-            "wasting",
-            "to waste"
-          ],
-          2,
-          "avoid 后接动名词 wasting。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "use",
-          [
-            "use",
-            "used",
-            "using",
-            "to using"
-          ],
-          2,
-          "suggest doing sth.，用 using。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "find",
-          [
-            "find",
-            "found",
-            "be found",
-            "finding"
-          ],
-          2,
-          "情态动词 can 后接被动结构 be found。",
-          {
-            "skill": "modal_passive"
-          }
-        ]
-      ],
-      "zh": "在Eric开始到计算机教室活动之前，学习文件被放在不同地方。为了避免浪费时间，Eric建议使用清晰标签。现在所有东西都能很快找到。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-023",
-      "type": "grammar2",
-      "title": "May Learns Through Practice",
-      "topic": "环境保护",
-      "difficulty": "中考",
-      "knowledgePoint": "used to、动词不定式、介词后动名词、形容词变副词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "May used to ",
-        " nervous when speaking at the recycling centre. The coach encouraged May ",
-        " short reports. After ",
-        " several times, May spoke more ",
-        " than before."
-      ],
-      "blanks": [
-        [
-          "feel",
-          [
-            "felt",
-            "feeling",
-            "feel",
-            "to feel"
-          ],
-          2,
-          "used to do sth. 后接动词原形 feel。",
-          {
-            "skill": "verb_form"
-          }
-        ],
-        [
-          "give",
-          [
-            "give",
-            "giving",
-            "to give",
-            "gave"
-          ],
-          2,
-          "encourage sb. to do sth.，用 to give。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "practice",
-          [
-            "practice",
-            "practised",
-            "practising",
-            "to practise"
-          ],
-          2,
-          "介词 after 后接动名词 practising。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "clear",
-          [
-            "clear",
-            "clearly",
-            "clearer",
-            "clearest"
-          ],
-          1,
-          "修饰动词 spoke 需要副词 clearly。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "May过去在回收中心发言时常感到紧张。教练鼓励May做简短汇报。练习几次后，May说得比以前更清楚了。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-024",
-      "type": "grammar2",
-      "title": "Sam Learns Through Practice",
-      "topic": "健康运动",
-      "difficulty": "中考",
-      "knowledgePoint": "过去完成时、使役结构中的动词原形、副词构词、不规则比较级",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "By the time the activity began, Sam ",
-        " all the nature pictures. Being well prepared helped the team ",
-        " calmly. Everyone was surprised by how ",
-        " the problem was handled, and the final result was ",
-        " than expected."
-      ],
-      "blanks": [
-        [
-          "check",
-          [
-            "checked",
-            "has checked",
-            "had checked",
-            "was checking"
-          ],
-          2,
-          "by the time + 过去事件，先发生的动作使用过去完成时 had checked。",
-          {
-            "skill": "past_perfect"
-          }
-        ],
-        [
-          "work",
-          [
-            "worked",
-            "working",
-            "to work",
-            "work"
-          ],
-          3,
-          "help sb. do sth. 可用省略 to 的动词原形 work。",
-          {
-            "skill": "bare_infinitive"
-          }
-        ],
-        [
-          "quick",
-          [
-            "quick",
-            "quickly",
-            "quicker",
-            "quickness"
-          ],
-          1,
-          "修饰 was handled 需要副词 quickly。",
-          {
-            "skill": "word_formation"
-          }
-        ],
-        [
-          "good",
-          [
-            "good",
-            "well",
-            "better",
-            "best"
-          ],
-          2,
-          "than expected 提示比较级，good 的比较级为 better。",
-          {
-            "skill": "comparison"
-          }
-        ]
-      ],
-      "zh": "活动开始前，Sam已经检查完所有自然照片。充分准备帮助团队冷静工作。大家都惊讶于问题得到迅速处理，最终结果比预期更好。",
-      "reviewed": true
-    },
-    {
-      "id": "G2-D42-025",
-      "type": "grammar2",
-      "title": "Tina Learns Through Practice",
-      "topic": "文化旅行",
-      "difficulty": "中考",
-      "knowledgePoint": "情态动词被动语态、不定式、介词后动名词、名词变形容词",
-      "qualityProfile": "D4.2",
-      "formatVersion": 2,
-      "parts": [
-        "The teacher said that the interview notes should ",
-        " before the activity. Tina volunteered ",
-        " them and completed the job without ",
-        " for help. The teacher thanked Tina for being so ",
-        "."
-      ],
-      "blanks": [
-        [
-          "test",
-          [
-            "test",
-            "tested",
-            "be tested",
-            "testing"
-          ],
-          2,
-          "should 后接被动结构 be tested。",
-          {
-            "skill": "modal_passive"
-          }
-        ],
-        [
-          "check",
-          [
-            "check",
-            "checking",
-            "to check",
-            "checked"
-          ],
-          2,
-          "volunteer to do sth.，用 to check。",
-          {
-            "skill": "infinitive"
-          }
-        ],
-        [
-          "ask",
-          [
-            "ask",
-            "asked",
-            "asking",
-            "to ask"
-          ],
-          2,
-          "介词 without 后接动名词 asking。",
-          {
-            "skill": "gerund"
-          }
-        ],
-        [
-          "responsibility",
-          [
-            "responsibility",
-            "responsible",
-            "responsibly",
-            "more responsibly"
-          ],
-          1,
-          "be 后接形容词作表语，responsibility 的形容词为 responsible。",
-          {
-            "skill": "word_formation"
-          }
-        ]
-      ],
-      "zh": "老师说活动前应该测试采访笔记。Tina主动检查，并在没有求助的情况下完成了工作。老师感谢Tina如此负责。",
-      "reviewed": true
-    }
-  ]
+ "schemaVersion": 1,
+ "minAppVersion": "3.2",
+ "module": "grammar2",
+ "version": "2026.12.14.1",
+ "updatedAt": "2026-12-14T00:00:00+08:00",
+ "items": [
+  {
+   "type": "grammar2",
+   "title": "A Bottle of Sand",
+   "topic": "科技探索",
+   "contentTopic": "自然探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "At the beach, a student collected two small samples of sand. Back in class, she discovered that the grains in one sample ",
+    " much larger than those in the other. Her teacher advised her ",
+    " them under a magnifying glass. Some grains seemed to have been worn ",
+    " by water. The student kept a notebook so that every detail could ",
+    "."
+   ],
+   "blanks": [
+    [
+     "be",
+     [
+      "was",
+      "were",
+      "be",
+      "are being"
+     ],
+     1,
+     "过去叙事中 grains 为复数，be 的过去式为 were。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "examine",
+     [
+      "examining",
+      "to examine",
+      "examines",
+      "examined"
+     ],
+     1,
+     "advise sb. to do sth. 建议某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "smooth",
+     [
+      "smoothness",
+      "smoother than",
+      "smoothest",
+      "smooth"
+     ],
+     3,
+     "wear sth. smooth 表示把某物磨平，smooth 作结果补足语。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "record",
+     [
+      "be recording",
+      "record",
+      "be recorded",
+      "recorded"
+     ],
+     2,
+     "every detail 是被记录的对象，could 后接 be recorded。",
+     {
+      "skill": "modal_passive"
+     }
+    ]
+   ],
+   "zh": "在海滩上，一名学生采集了两小份沙样。回到课堂，她发现其中一份的沙粒比另一份大得多。老师建议她用放大镜观察它们。有些沙粒似乎被水磨得很光滑。这名学生备了一本笔记本，以便每个细节都能被记下。",
+   "id": "E21-30D-GRAMMAR2-0001",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / word_formation / modal_passive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Broken Microphone",
+   "topic": "科技探索",
+   "contentTopic": "艺术生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Just as the speech competition was about to begin, the microphone stopped ",
+    ". The teacher asked the audience ",
+    " closer. Although the hall was large, the first speaker ",
+    " to speak loudly enough for everyone to hear. Later, the microphone ",
+    "."
+   ],
+   "blanks": [
+    [
+     "work",
+     [
+      "work",
+      "works",
+      "worked",
+      "working"
+     ],
+     3,
+     "stop working 表示停止运转。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "move",
+     [
+      "to move",
+      "moving",
+      "moves",
+      "moved"
+     ],
+     0,
+     "ask sb. to do sth. 请求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "manage",
+     [
+      "managed",
+      "managing",
+      "has managed",
+      "manages"
+     ],
+     0,
+     "描述已发生的比赛，用过去式 managed。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "repair",
+     [
+      "was repaired",
+      "repaired",
+      "has repaired",
+      "is repairing"
+     ],
+     0,
+     "microphone 承受 repair 动作，过去时被动 was repaired。",
+     {
+      "skill": "passive_voice"
+     }
+    ]
+   ],
+   "zh": "演讲比赛即将开始时，麦克风停止工作了。老师请观众坐得近一些。尽管礼堂很大，第一位选手还是成功说得足够响，让所有人听见。后来，麦克风修好了。",
+   "id": "E21-30D-GRAMMAR2-0002",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / infinitive / past_tense / passive_voice",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Packing for a Trip",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Before the school trip, our teacher reminded us ",
+    " the weather forecast. I packed a jacket because it might be ",
+    " in the mountains than at home. My bag ",
+    " too much when I finished packing. Instead of ",
+    " unnecessary things, I removed a spare pair of shoes."
+   ],
+   "blanks": [
+    [
+     "check",
+     [
+      "checks",
+      "to check",
+      "checked",
+      "checking"
+     ],
+     1,
+     "remind sb. to do sth. 提醒某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "cold",
+     [
+      "colder",
+      "coldest",
+      "coldly",
+      "cold"
+     ],
+     0,
+     "than at home 提示比较级 colder。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "weigh",
+     [
+      "weighs",
+      "weighed",
+      "has weighed",
+      "weighing"
+     ],
+     1,
+     "描述出发前已发生的情况，用过去式 weighed。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "carry",
+     [
+      "carrying",
+      "carried",
+      "to carry",
+      "carry"
+     ],
+     0,
+     "介词 of 后接动名词 carrying。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "学校旅行前，老师提醒我们查天气预报。我装了一件夹克，因为山区可能比家里更冷。打包完成时，书包太重了。我没有携带不必要的东西，而是拿掉了一双备用鞋。",
+   "id": "E21-30D-GRAMMAR2-0003",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / comparison / past_tense / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Message for the Team",
+   "topic": "健康运动",
+   "contentTopic": "人际交往",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "By the time I arrived at the sports ground, my teammates ",
+    " their warm-up. I apologised for ",
+    " late and explained the bus delay. Our captain told me ",
+    " the group straight away. After practice, a new rule ",
+    " on: everyone should send a message if they were delayed."
+   ],
+   "blanks": [
+    [
+     "start",
+     [
+      "start",
+      "had started",
+      "starting",
+      "have started"
+     ],
+     1,
+     "by the time 引出过去的参照点，更早的开始动作用 had started。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "be",
+     [
+      "be",
+      "been",
+      "to be",
+      "being"
+     ],
+     3,
+     "介词 for 后接动名词 being。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "join",
+     [
+      "joins",
+      "to join",
+      "joined",
+      "joining"
+     ],
+     1,
+     "tell sb. to do sth. 告诉某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "agree",
+     [
+      "was agreed",
+      "is agreeing",
+      "agreed",
+      "has agreed"
+     ],
+     0,
+     "agree on 为固定结构，rule 是被商定的对象，过去时用 was agreed on。",
+     {
+      "skill": "passive_voice"
+     }
+    ]
+   ],
+   "zh": "我到达运动场时，队友们已经开始热身。我为迟到道歉，并解释公交车延误。队长让我立刻加入队伍。训练后，大家商定一条新规则：如果遇到延误，每个人都应发消息。",
+   "id": "E21-30D-GRAMMAR2-0004",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect / gerund / infinitive / passive_voice",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Safer Password",
+   "topic": "科技探索",
+   "contentTopic": "数字生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "During a computer lesson, our teacher explained that the same password should not ",
+    " for every account. She asked us to practise ",
+    " strong, unique passwords. I realised that I ",
+    " a mistake by using one password everywhere. The lesson made me more ",
+    "."
+   ],
+   "blanks": [
+    [
+     "use",
+     [
+      "be using",
+      "used",
+      "use",
+      "be used"
+     ],
+     3,
+     "password 承受 use 动作，should not be used。",
+     {
+      "skill": "modal_passive"
+     }
+    ],
+    [
+     "create",
+     [
+      "create",
+      "creating",
+      "to create",
+      "created"
+     ],
+     1,
+     "practise doing 表示练习做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "make",
+     [
+      "had made",
+      "make",
+      "have made",
+      "making"
+     ],
+     0,
+     "以前重复使用密码的错误发生在过去 realised 之前，用 had made。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "care",
+     [
+      "carefulness",
+      "care",
+      "careful",
+      "carefully"
+     ],
+     2,
+     "make sb. + 形容词，careful 作宾语补足语。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "电脑课上，老师解释同一密码不应该用于每个账户。她要求我们练习创建强且独特的密码。我意识到以前到处使用一个密码是错误的。这节课让我更加谨慎。",
+   "id": "E21-30D-GRAMMAR2-0005",
+   "difficulty": "拔高",
+   "knowledgePoint": "modal_passive / gerund / past_perfect / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The School Exhibition",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The art room ",
+    " before visitors arrived. Two students were responsible for ",
+    " guests. A teacher asked another student ",
+    " how the paintings had been made. The visitors listened ",
+    "."
+   ],
+   "blanks": [
+    [
+     "decorate",
+     [
+      "has been decorating",
+      "decorating",
+      "had decorated",
+      "had been decorated"
+     ],
+     3,
+     "布置在过去的 visitors arrived 之前已完成，且房间是被布置的对象。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "welcome",
+     [
+      "welcomed",
+      "welcoming",
+      "to welcome",
+      "welcome"
+     ],
+     1,
+     "介词 for 后接动名词 welcoming。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "explain",
+     [
+      "to explain",
+      "explaining",
+      "explained",
+      "explains"
+     ],
+     0,
+     "ask sb. to do sth. 请某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "care",
+     [
+      "care",
+      "carefulness",
+      "carefully",
+      "careful"
+     ],
+     2,
+     "修饰 listened 用副词 carefully，表示认真地听。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "访客到来之前，美术教室已经布置好了。两名学生负责迎接客人。老师请另一名学生解释这些画是如何创作的。访客听得很认真。",
+   "id": "E21-30D-GRAMMAR2-0006",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect_passive / gerund / infinitive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Keeping a Study Diary",
+   "topic": "校园生活",
+   "contentTopic": "学习方法",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I began keeping a study diary three weeks ago. Since then, I ",
+    " which topics cause me the most trouble. I avoid ",
+    " entire pages of my textbook. Instead, I write down short explanations that are easy ",
+    ". If I cannot explain a point, I ",
+    " it the next day."
+   ],
+   "blanks": [
+    [
+     "discover",
+     [
+      "discover",
+      "discovering",
+      "discovered",
+      "have discovered"
+     ],
+     3,
+     "since then 表从过去延续至今，用 have discovered。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "copy",
+     [
+      "copying",
+      "to copy",
+      "copied",
+      "copy"
+     ],
+     0,
+     "avoid doing sth. 避免做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "understand",
+     [
+      "understanding",
+      "understands",
+      "to understand",
+      "understood"
+     ],
+     2,
+     "easy to do 表示容易做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "review",
+     [
+      "will review",
+      "reviewing",
+      "have reviewed",
+      "reviewed"
+     ],
+     0,
+     "if 条件句主将从现，主句 will review。",
+     {
+      "skill": "conditional"
+     }
+    ]
+   ],
+   "zh": "三周前我开始记学习日记。从那时起，我发现了哪些知识点最令我困扰。我避免整页抄写课本，而是记下容易理解的简短解释。如果无法解释一个知识点，我会第二天复习它。",
+   "id": "E21-30D-GRAMMAR2-0007",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / gerund / infinitive / conditional",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Different View of the City",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The city tower is open to visitors at weekends. Last Saturday, my family ",
+    " to the observation deck. I was surprised ",
+    " how many parks there were. The roads looked much ",
+    " than they did from the ground. Photographs of the view ",
+    " in our living room now."
+   ],
+   "blanks": [
+    [
+     "climb",
+     [
+      "has climbed",
+      "climbed",
+      "climbing",
+      "climbs"
+     ],
+     1,
+     "last Saturday 提示过去时 climbed。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "see",
+     [
+      "saw",
+      "to see",
+      "seeing",
+      "sees"
+     ],
+     1,
+     "be surprised to do 表示做某事时感到惊讶。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "narrow",
+     [
+      "narrow",
+      "narrower",
+      "narrowly",
+      "narrowest"
+     ],
+     1,
+     "much + 比较级，than 引出比较对象。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "display",
+     [
+      "are displaying",
+      "display",
+      "are displayed",
+      "have displayed"
+     ],
+     2,
+     "photographs 承受 display 动作，now 表现状，用 are displayed。",
+     {
+      "skill": "passive_voice"
+     }
+    ]
+   ],
+   "zh": "城市塔楼周末向游客开放。上周六我们一家登上观景台。我惊讶地看到有那么多公园。从高处看，道路比在地面看起来窄得多。现在景观照片展示在我们的客厅里。",
+   "id": "E21-30D-GRAMMAR2-0008",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / comparison / passive_voice",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Sound of Silence",
+   "topic": "环境保护",
+   "contentTopic": "自然生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A nature club organised a morning walk without conversation. Participants were asked ",
+    " off their phones. While the group ",
+    " along a forest path, a woodpecker began tapping a tree. Everyone stopped ",
+    " to the sound. They discovered that the forest was far ",
+    " than they had imagined."
+   ],
+   "blanks": [
+    [
+     "turn",
+     [
+      "turning",
+      "turns",
+      "to turn",
+      "turned"
+     ],
+     2,
+     "be asked to do 表示被要求做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "walk",
+     [
+      "walks",
+      "was walking",
+      "will walk",
+      "has walked"
+     ],
+     1,
+     "while 引出过去进行的背景动作，group 在此视为整体，用 was walking。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "listen",
+     [
+      "listened",
+      "listen",
+      "to listen",
+      "listens"
+     ],
+     2,
+     "stop to do 表示停止原来的活动去做另一件事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "noisy",
+     [
+      "noisy",
+      "noisiest",
+      "noisily",
+      "noisier"
+     ],
+     3,
+     "far 修饰比较级，than 提示 noisier。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "自然俱乐部组织一次不交谈的晨间徒步。参与者被要求关掉手机。团队沿森林小路行走时，一只啄木鸟开始敲树。大家停下来听声音。他们发现森林比想象中热闹得多。",
+   "id": "E21-30D-GRAMMAR2-0009",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / past_continuous / infinitive / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Helping with the Festival",
+   "topic": "文化旅行",
+   "contentTopic": "传统文化",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our neighbourhood is preparing for a festival. Paper lanterns ",
+    " by volunteers above the street tomorrow. I volunteered ",
+    " signs for visitors. The organiser suggested ",
+    " simple pictures as well as words. She explained that clear signs would make the festival ",
+    " than last year."
+   ],
+   "blanks": [
+    [
+     "hang",
+     [
+      "will hung",
+      "will hang",
+      "will be hung",
+      "have hanging"
+     ],
+     2,
+     "lanterns 是被悬挂的对象，tomorrow 提示将来被动 will be hung。",
+     {
+      "skill": "future_passive"
+     }
+    ],
+    [
+     "make",
+     [
+      "making",
+      "to make",
+      "made",
+      "makes"
+     ],
+     1,
+     "volunteer to do 表示自愿做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "use",
+     [
+      "use",
+      "used",
+      "using",
+      "to use"
+     ],
+     2,
+     "suggest doing sth. 建议做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "safe",
+     [
+      "safely",
+      "safer",
+      "safest",
+      "safe"
+     ],
+     1,
+     "than last year 提示比较级 safer。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我们的社区正在准备节日活动。明天志愿者将把纸灯笼挂在街道上方。我自愿为游客制作指示牌。组织者建议除了文字还用简单图片。她解释说，清楚的标志会让节日比去年更安全。",
+   "id": "E21-30D-GRAMMAR2-0010",
+   "difficulty": "中考",
+   "knowledgePoint": "future_passive / infinitive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Question about Ice",
+   "topic": "科技探索",
+   "contentTopic": "科学实验",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "During a science lesson, the teacher placed two ice cubes in different cups. One cup ",
+    " with cloth. We watched both cubes ",
+    " and recorded the time. We found that the covered cube melted ",
+    " than the other. The teacher asked us to explain the result without ",
+    "."
+   ],
+   "blanks": [
+    [
+     "cover",
+     [
+      "was covered",
+      "has covered",
+      "is covering",
+      "covered"
+     ],
+     0,
+     "cup 是被覆盖的对象，过去时用 was covered。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "melt",
+     [
+      "melts",
+      "melt",
+      "melted",
+      "to melt"
+     ],
+     1,
+     "watch sb./sth. do 表示观察完整动作，用省略 to 的原形 melt。",
+     {
+      "skill": "bare_infinitive"
+     }
+    ],
+    [
+     "slow",
+     [
+      "most slowly",
+      "slow",
+      "more slowly",
+      "slowest"
+     ],
+     2,
+     "than the other 提示副词比较级 more slowly。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "guess",
+     [
+      "guessed",
+      "guess",
+      "guessing",
+      "to guess"
+     ],
+     2,
+     "介词 without 后接动名词 guessing。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "科学课上，老师把两块冰放入不同的杯子。其中一个杯子用布盖住。我们观察两块冰融化并记录时间。我们发现盖住的冰融化得比另一块慢。老师要求我们解释结果，而不要胡乱猜测。",
+   "id": "E21-30D-GRAMMAR2-0011",
+   "difficulty": "中考",
+   "knowledgePoint": "passive_voice / bare_infinitive / comparison / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Unexpected Invitation",
+   "topic": "校园生活",
+   "contentTopic": "人际交往",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I ",
+    " an invitation to a classmate's birthday party last Friday. I was unsure what gift ",
+    " because I did not know her well. My sister suggested ",
+    " a card. At the party, everyone seemed ",
+    " and friendly."
+   ],
+   "blanks": [
+    [
+     "receive",
+     [
+      "receive",
+      "received",
+      "have received",
+      "receiving"
+     ],
+     1,
+     "last Friday 提示过去式 received。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "bring",
+     [
+      "brings",
+      "bringing",
+      "to bring",
+      "brought"
+     ],
+     2,
+     "疑问词 what + 不定式，what gift to bring 表示带什么礼物。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "make",
+     [
+      "made",
+      "make",
+      "to make",
+      "making"
+     ],
+     3,
+     "suggest doing sth. 建议做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "relax",
+     [
+      "relaxation",
+      "relaxing",
+      "relaxedly",
+      "relaxed"
+     ],
+     3,
+     "seem 后接形容词，人的感受用 relaxed。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "上周五我收到同学生日聚会的邀请。因为不太了解她，我不确定带什么礼物。姐姐建议制作卡片。在聚会上，每个人看起来都很放松友好。",
+   "id": "E21-30D-GRAMMAR2-0012",
+   "difficulty": "中考",
+   "knowledgePoint": "past_tense / infinitive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Better Classroom Display",
+   "topic": "校园生活",
+   "contentTopic": "校园生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our teacher noticed that some posters were too high for younger pupils ",
+    ". She asked us to move them. We spent an hour ",
+    " the display. The new labels ",
+    " in larger letters. The classroom now looks much ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "read",
+     [
+      "reading",
+      "reads",
+      "to read",
+      "read"
+     ],
+     2,
+     "too ... for sb. to do 表示太……以至于某人无法做……。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "rearrange",
+     [
+      "rearranged",
+      "rearranging",
+      "to rearrange",
+      "rearrange"
+     ],
+     1,
+     "spend time doing sth. 花时间做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "print",
+     [
+      "have printed",
+      "are printing",
+      "were printed",
+      "printed"
+     ],
+     2,
+     "labels 是被印刷的对象，过去时用 were printed。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "tidy",
+     [
+      "tidy",
+      "tidily",
+      "tidiest",
+      "tidier"
+     ],
+     3,
+     "much 修饰比较级，than before 提示 tidier。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "老师注意到一些海报太高，年龄较小的学生无法阅读。她让我们移动海报。我们花了一小时重新布置展示。新标签用更大的字母印刷。现在教室看起来比以前整洁得多。",
+   "id": "E21-30D-GRAMMAR2-0013",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / passive_voice / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Rainy Football Match",
+   "topic": "健康运动",
+   "contentTopic": "运动健康",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "It ",
+    " all morning before the match began. The referee checked the field to make sure it was safe ",
+    ". We were advised to avoid ",
+    " too close to the wet edges. Although the match was difficult, our team played ",
+    " than expected."
+   ],
+   "blanks": [
+    [
+     "rain",
+     [
+      "had rained",
+      "raining",
+      "has rained",
+      "rains"
+     ],
+     0,
+     "下雨发生在过去比赛开始之前，用 had rained。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "play",
+     [
+      "playing",
+      "plays",
+      "played",
+      "to play"
+     ],
+     3,
+     "safe to do 表示做某事安全。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "run",
+     [
+      "run",
+      "ran",
+      "running",
+      "to run"
+     ],
+     2,
+     "avoid doing sth. 避免做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "well",
+     [
+      "well",
+      "best",
+      "better",
+      "good"
+     ],
+     2,
+     "than expected 提示副词 well 的比较级 better。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "比赛开始前，雨下了一整个早晨。裁判检查场地，以确保比赛安全。我们被建议避免跑得离湿滑边缘太近。尽管比赛很困难，我们队的表现比预期更好。",
+   "id": "E21-30D-GRAMMAR2-0014",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect / infinitive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Community Language Club",
+   "topic": "校园生活",
+   "contentTopic": "语言学习",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A language club in our town meets every Wednesday. More than fifty people ",
+    " since it opened. Members practise ",
+    " with partners rather than only reading textbooks. Beginners are encouraged ",
+    " questions freely. The organiser believes that confidence is as ",
+    " as accuracy."
+   ],
+   "blanks": [
+    [
+     "join",
+     [
+      "joined",
+      "have joined",
+      "join",
+      "joining"
+     ],
+     1,
+     "since it opened 表从过去至今，people 复数，用 have joined。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "speak",
+     [
+      "speak",
+      "spoke",
+      "speaking",
+      "to speak"
+     ],
+     2,
+     "practise 后接动名词 speaking。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "ask",
+     [
+      "asked",
+      "asks",
+      "to ask",
+      "asking"
+     ],
+     2,
+     "be encouraged to do 表示受到鼓励去做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "important",
+     [
+      "more important",
+      "important",
+      "most important",
+      "importantly"
+     ],
+     1,
+     "as ... as 中用形容词原级 important。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我们镇的语言俱乐部每周三聚会。自开办以来，已有五十多人加入。成员与搭档练习口语，而不仅仅阅读课本。初学者被鼓励自由提问。组织者认为自信和准确性同样重要。",
+   "id": "E21-30D-GRAMMAR2-0015",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / gerund / infinitive / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Old School Uniform",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My brother's old school uniform no longer fitted him. Instead of ",
+    " it away, we took it to a uniform exchange. Volunteers checked each item before it ",
+    " to another family. My brother was happy ",
+    " that the uniform could still be useful. Reusing clothes is a ",
+    " way to reduce waste."
+   ],
+   "blanks": [
+    [
+     "throw",
+     [
+      "to throw",
+      "threw",
+      "throwing",
+      "throw"
+     ],
+     2,
+     "instead of 后接动名词 throwing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "offer",
+     [
+      "is offering",
+      "offered",
+      "has offered",
+      "was offered"
+     ],
+     3,
+     "item 承受 offer 动作，过去时用 was offered。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "know",
+     [
+      "knew",
+      "knows",
+      "known",
+      "to know"
+     ],
+     3,
+     "be happy to do 表示很高兴做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "practice",
+     [
+      "practise",
+      "practically",
+      "practice",
+      "practical"
+     ],
+     3,
+     "修饰名词 way 用形容词 practical。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "哥哥的旧校服不再合身。我们没有把它扔掉，而是送到校服交换点。志愿者在每件衣服提供给另一家庭前进行检查。哥哥很高兴知道校服仍有用。重复使用衣服是减少浪费的一种实用方法。",
+   "id": "E21-30D-GRAMMAR2-0016",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / passive_voice / infinitive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Map of the Night Sky",
+   "topic": "科技探索",
+   "contentTopic": "自然探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our astronomy teacher invited us ",
+    " the night sky. By the time the clouds cleared, we ",
+    " for an hour. The teacher showed us how to locate a bright star without ",
+    " a phone. We were ",
+    " by the number of stars we could see."
+   ],
+   "blanks": [
+    [
+     "observe",
+     [
+      "observes",
+      "observing",
+      "observed",
+      "to observe"
+     ],
+     3,
+     "invite sb. to do sth. 邀请某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "wait",
+     [
+      "had waited",
+      "have waited",
+      "wait",
+      "are waiting"
+     ],
+     0,
+     "云散开是过去的参照点，之前已经等了一小时，用过去完成时 had waited。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "use",
+     [
+      "used",
+      "use",
+      "to use",
+      "using"
+     ],
+     3,
+     "介词 without 后接动名词 using。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "amaze",
+     [
+      "amazingly",
+      "amazing",
+      "amazement",
+      "amazed"
+     ],
+     3,
+     "修饰人的感受用 amazed。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "天文老师邀请我们观察夜空。云散去时，我们已经等了一个小时。老师展示如何不用手机定位一颗明亮的星星。能看到这么多星星，我们感到惊奇。",
+   "id": "E21-30D-GRAMMAR2-0017",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / past_perfect / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Library for Everyone",
+   "topic": "校园生活",
+   "contentTopic": "社区生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A local library added books with larger print last month. The new collection ",
+    " for readers who had difficulty seeing small letters. Volunteers offered ",
+    " books to people unable to visit. One older reader said she had missed ",
+    " novels. She felt ",
+    " than she had for months."
+   ],
+   "blanks": [
+    [
+     "design",
+     [
+      "is designing",
+      "has designed",
+      "designed",
+      "was designed"
+     ],
+     3,
+     "collection 是设计的对象，叙述上月，用 was designed。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "deliver",
+     [
+      "to deliver",
+      "delivering",
+      "delivers",
+      "delivered"
+     ],
+     0,
+     "offer to do sth. 主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "read",
+     [
+      "read",
+      "to read",
+      "reads",
+      "reading"
+     ],
+     3,
+     "miss doing 表示怀念或想念做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "happy",
+     [
+      "happily",
+      "happy",
+      "happiest",
+      "happier"
+     ],
+     3,
+     "than she had for months 提示 happier。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "当地一家图书馆上个月增加了大字版书籍。这批新书是为难以看清小字的读者设计的。志愿者主动提出把书送给无法到馆的人。一位老年读者说她很怀念阅读小说。她比几个月来都更开心。",
+   "id": "E21-30D-GRAMMAR2-0018",
+   "difficulty": "中考",
+   "knowledgePoint": "passive_voice / infinitive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Repairing the School Garden Fence",
+   "topic": "环境保护",
+   "contentTopic": "劳动实践",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The fence around our school garden ",
+    " before repairs began. A teacher showed us how ",
+    " the missing section. We checked the measurements twice to avoid ",
+    " the boards to the wrong length. After the work, the garden looked ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "damage",
+     [
+      "had been damaged",
+      "has damaged",
+      "damaging",
+      "had damaged"
+     ],
+     0,
+     "损坏在过去的 repairs began 之前已发生，fence 承受动作，用 had been damaged。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "measure",
+     [
+      "measured",
+      "measuring",
+      "measures",
+      "to measure"
+     ],
+     3,
+     "how to do 表示如何做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "cut",
+     [
+      "cut",
+      "to cut",
+      "cutting",
+      "cuts"
+     ],
+     2,
+     "avoid 后接动名词 cutting，双写 t。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "good",
+     [
+      "good",
+      "best",
+      "well",
+      "better"
+     ],
+     3,
+     "than before 提示比较级 better。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "在维修开始前，学校花园的围栏已经损坏。老师教我们如何测量缺失部分。我们核对两遍尺寸，以避免把木板裁成错误的长度。工作完成后，花园看起来比以前更好了。",
+   "id": "E21-30D-GRAMMAR2-0019",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect_passive / infinitive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A New Way to Learn Dates",
+   "topic": "校园生活",
+   "contentTopic": "学习方法",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "I used to forget historical dates easily. My teacher advised me ",
+    " each date with a story. By ",
+    " a timeline, I could see which events happened first. Since I started using this method, my memory of the events ",
+    " considerably. Studying history is now much ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "connect",
+     [
+      "connecting",
+      "to connect",
+      "connects",
+      "connected"
+     ],
+     1,
+     "advise sb. to do sth. 建议某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "draw",
+     [
+      "drew",
+      "draw",
+      "to draw",
+      "drawing"
+     ],
+     3,
+     "介词 by 后接动名词 drawing，表示方式。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "improve",
+     [
+      "improves",
+      "has improved",
+      "improved",
+      "improving"
+     ],
+     1,
+     "since 引导起点，主句用现在完成时 has improved。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "enjoyable",
+     [
+      "more enjoyable",
+      "most enjoyable",
+      "enjoyably",
+      "enjoyable"
+     ],
+     0,
+     "than before 提示比较级，多音节形容词加 more。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我过去很容易忘记历史日期。老师建议我把每个日期与一个故事联系起来。通过画时间轴，我可以看出哪些事件先发生。自从采用这种方法，我对事件的记忆有了很大改善。现在学习历史比以前有趣得多。",
+   "id": "E21-30D-GRAMMAR2-0020",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / present_perfect / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Cold Morning at the Station",
+   "topic": "文化旅行",
+   "contentTopic": "城市交通",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "When we reached the railway station, many passengers ",
+    " outside. Our train ",
+    " because of heavy snow. Dad suggested ",
+    " a warm place to sit. We decided ",
+    " the noticeboard every fifteen minutes."
+   ],
+   "blanks": [
+    [
+     "wait",
+     [
+      "have waited",
+      "were waiting",
+      "will wait",
+      "wait"
+     ],
+     1,
+     "到达时其他乘客正在等待，过去进行时 were waiting。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "delay",
+     [
+      "delaying",
+      "has delayed",
+      "had been delayed",
+      "had delayed"
+     ],
+     2,
+     "列车延误发生在到达前且 train 是被延误的对象，用 had been delayed。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "find",
+     [
+      "to find",
+      "found",
+      "find",
+      "finding"
+     ],
+     3,
+     "suggest 后接动名词 finding。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "check",
+     [
+      "checking",
+      "checks",
+      "checked",
+      "to check"
+     ],
+     3,
+     "decide to do 表示决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ]
+   ],
+   "zh": "我们到达火车站时，许多乘客正在外面等候。因为大雪，我们的列车已经延误。爸爸建议找个温暖的地方坐下。我们决定每隔十五分钟查看一次通知板。",
+   "id": "E21-30D-GRAMMAR2-0021",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_continuous / past_perfect_passive / gerund / infinitive",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Little Seed Experiment",
+   "topic": "科技探索",
+   "contentTopic": "科学实验",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our class wanted to find out whether light affects plant growth. We placed identical seeds in two pots and agreed ",
+    " them the same amount of water. Each pot ",
+    " before the experiment began. We avoided ",
+    " other conditions. After two weeks, one set of seedlings was ",
+    " than the other."
+   ],
+   "blanks": [
+    [
+     "give",
+     [
+      "to give",
+      "gives",
+      "giving",
+      "gave"
+     ],
+     0,
+     "agree to do 表示同意做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "label",
+     [
+      "labelled",
+      "was labelled",
+      "has labelled",
+      "is labelling"
+     ],
+     1,
+     "pot 被贴标签，过去时用 was labelled。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "change",
+     [
+      "changing",
+      "change",
+      "to change",
+      "changed"
+     ],
+     0,
+     "avoid doing 表示避免做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "tall",
+     [
+      "taller",
+      "tallest",
+      "tall",
+      "height"
+     ],
+     0,
+     "than the other 提示比较级 taller。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我们班想弄清光是否影响植物生长。我们把相同种子放入两个花盆，同意给它们相同水量。实验开始前，每个花盆都贴了标签。我们避免改变其他条件。两周后，一组幼苗比另一组高。",
+   "id": "E21-30D-GRAMMAR2-0022",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Art of Listening",
+   "topic": "校园生活",
+   "contentTopic": "人际交往",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My friend told me that she felt ignored during group work. At first, I tried ",
+    " my own reasons, but then I realised I should listen. After ",
+    " her concerns, I understood why she was upset. We agreed on a new way of sharing tasks so that everyone could ",
+    ". Our next meeting was ",
+    " than the previous one."
+   ],
+   "blanks": [
+    [
+     "explain",
+     [
+      "explanation",
+      "explained",
+      "explains",
+      "to explain"
+     ],
+     3,
+     "try to do 表示努力去做某事，此处指试图解释。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "hear",
+     [
+      "heard",
+      "hearing",
+      "to hear",
+      "hear"
+     ],
+     1,
+     "介词 after 后接动名词 hearing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "include",
+     [
+      "include",
+      "be including",
+      "be included",
+      "included"
+     ],
+     2,
+     "everyone 是被纳入的对象，could be included。",
+     {
+      "skill": "modal_passive"
+     }
+    ],
+    [
+     "productive",
+     [
+      "more productive",
+      "productive",
+      "productively",
+      "most productive"
+     ],
+     0,
+     "than the previous one 提示比较级 more productive。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "朋友告诉我，她在小组合作中感到被忽视。起初我试图解释自己的理由，后来意识到应该倾听。听完她的顾虑，我理解了她为什么不开心。我们商定新的分工方式，让每个人都能参与。下一次会议比上一次更有效率。",
+   "id": "E21-30D-GRAMMAR2-0023",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / modal_passive / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Bottle for the Exhibition",
+   "topic": "环境保护",
+   "contentTopic": "艺术生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "An artist asked students to make something useful from an unwanted object. I chose a glass bottle that ",
+    " in the storeroom. I cleaned it before ",
+    " the outside. My teacher helped me ",
+    " colours that worked well together. The bottle became a vase and looked far ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "leave",
+     [
+      "had left",
+      "has left",
+      "leaving",
+      "had been left"
+     ],
+     3,
+     "瓶子在过去的 chose 前已被留在储藏室，had been left。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "paint",
+     [
+      "paint",
+      "painting",
+      "painted",
+      "to paint"
+     ],
+     1,
+     "before 作介词，后接 painting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "choose",
+     [
+      "choosing",
+      "chooses",
+      "choose",
+      "chose"
+     ],
+     2,
+     "help sb. 可接省略 to 的动词原形 choose。",
+     {
+      "skill": "bare_infinitive"
+     }
+    ],
+    [
+     "interesting",
+     [
+      "interesting",
+      "most interesting",
+      "more interesting",
+      "interestingly"
+     ],
+     2,
+     "far 修饰比较级，than before 提示 more interesting。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "一位艺术家要求学生用不需要的物品制作有用的东西。我选了一个此前留在储藏室的玻璃瓶。我先清洗，再给外部上色。老师帮我选择彼此协调的颜色。瓶子变成了花瓶，看起来比以前有趣得多。",
+   "id": "E21-30D-GRAMMAR2-0024",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect_passive / gerund / bare_infinitive / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Community Noticeboard",
+   "topic": "校园生活",
+   "contentTopic": "社区生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A noticeboard near our market used to be covered with outdated signs. Several volunteers offered ",
+    " it. Old notices ",
+    " and the space was divided into sections. Visitors can now find useful information without ",
+    " through dozens of pages. The board is ",
+    " than it was before."
+   ],
+   "blanks": [
+    [
+     "organise",
+     [
+      "to organise",
+      "organises",
+      "organising",
+      "organised"
+     ],
+     0,
+     "offer to do 主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "remove",
+     [
+      "are removing",
+      "removed",
+      "have removed",
+      "were removed"
+     ],
+     3,
+     "notices 承受 remove 动作，过去时用 were removed。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "search",
+     [
+      "to search",
+      "search",
+      "searching",
+      "searched"
+     ],
+     2,
+     "without 后接动名词 searching。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "helpful",
+     [
+      "helpfully",
+      "helpful",
+      "most helpful",
+      "more helpful"
+     ],
+     3,
+     "than it was before 提示比较级 more helpful。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "市场附近的公告板过去贴满过时的标志。几名志愿者主动提出整理它。旧通知被移除，空间被划分成不同区域。现在游客无需查找几十页内容，就可以找到有用信息。公告板比以前更有帮助了。",
+   "id": "E21-30D-GRAMMAR2-0025",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The School's Water Use",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our science group ",
+    " water use over the past month. We found that one tap continued ",
+    " even when it was turned off. The caretaker arranged for the tap ",
+    " the following day. We are now committed to ",
+    " the readings every week."
+   ],
+   "blanks": [
+    [
+     "measure",
+     [
+      "is measured",
+      "measures",
+      "measuring",
+      "has measured"
+     ],
+     3,
+     "over the past month 表从过去延续至今，用 has measured。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "leak",
+     [
+      "leaked",
+      "to leak",
+      "to leaking",
+      "leaks"
+     ],
+     1,
+     "continue to do 表示持续做某事，选项中 to leak 合乎结构。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "repair",
+     [
+      "repairing",
+      "repaired",
+      "to be repaired",
+      "to repair"
+     ],
+     2,
+     "arrange for sth. to be done 表示安排某事被完成。",
+     {
+      "skill": "infinitive_passive"
+     }
+    ],
+    [
+     "check",
+     [
+      "check",
+      "checked",
+      "checking",
+      "to check"
+     ],
+     2,
+     "be committed to 中 to 为介词，后接动名词 checking。",
+     {
+      "skill": "gerund"
+     }
+    ]
+   ],
+   "zh": "过去一个月，科学小组测量了用水量。我们发现一个水龙头即使关掉也持续漏水。管理员安排第二天修理水龙头。我们现在致力于每周检查读数。",
+   "id": "E21-30D-GRAMMAR2-0026",
+   "difficulty": "中考",
+   "knowledgePoint": "present_perfect / infinitive / infinitive_passive / gerund",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Song from Childhood",
+   "topic": "文化旅行",
+   "contentTopic": "文化生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My grandfather remembered ",
+    " a song when he was young. He could no longer recall all the words, so I offered ",
+    " for the song online. We eventually found a recording that ",
+    " decades earlier. Grandpa sang along ",
+    "."
+   ],
+   "blanks": [
+    [
+     "hear",
+     [
+      "hear",
+      "hearing",
+      "heard",
+      "to hearing"
+     ],
+     1,
+     "remember doing 表示记得过去做过某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "search",
+     [
+      "searched",
+      "searching",
+      "searches",
+      "to search"
+     ],
+     3,
+     "offer to do 表示主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "make",
+     [
+      "had been made",
+      "has made",
+      "had made",
+      "making"
+     ],
+     0,
+     "录音在过去找到之前已经被制作，用 had been made。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "happy",
+     [
+      "happier",
+      "happiness",
+      "happily",
+      "happy"
+     ],
+     2,
+     "副词 happily 修饰 sang along。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "爷爷记得年轻时听过一首歌。他已经想不起全部歌词，我主动提出在网上查找。我们最终找到一段几十年前录制的录音。爷爷高兴地跟唱。",
+   "id": "E21-30D-GRAMMAR2-0027",
+   "difficulty": "拔高",
+   "knowledgePoint": "gerund / infinitive / past_perfect_passive / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Longest Book",
+   "topic": "校园生活",
+   "contentTopic": "学习方法",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "At the beginning of the holiday, I chose the ",
+    " of the twelve novels on my shelf. My friend advised me ",
+    " it into manageable sections. Instead of ",
+    " about the number of pages left, I focused on one chapter each day. By the end of the holiday, I ",
+    " the whole book."
+   ],
+   "blanks": [
+    [
+     "long",
+     [
+      "long",
+      "longest",
+      "longer",
+      "length"
+     ],
+     1,
+     "在十二本小说中比较长度，the 后用最高级 longest。",
+     {
+      "skill": "superlative"
+     }
+    ],
+    [
+     "divide",
+     [
+      "to divide",
+      "dividing",
+      "divided",
+      "divides"
+     ],
+     0,
+     "advise sb. to do 表示建议某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "worry",
+     [
+      "worry",
+      "to worry",
+      "worrying",
+      "worried"
+     ],
+     2,
+     "instead of 后接动名词 worrying。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "finish",
+     [
+      "have finished",
+      "finish",
+      "finishing",
+      "had finished"
+     ],
+     3,
+     "by the end of the holiday 是过去的截止点，完成在此前，用 had finished。",
+     {
+      "skill": "past_perfect"
+     }
+    ]
+   ],
+   "zh": "假期开始时，我选了书架上十二本小说中最长的一本小说。朋友建议把它划分成容易完成的部分。我没有担心还剩多少页，而是每天专注于一章。到假期结束时，我已读完了整本书。",
+   "id": "E21-30D-GRAMMAR2-0028",
+   "difficulty": "拔高",
+   "knowledgePoint": "superlative / infinitive / gerund / past_perfect",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Fair Game",
+   "topic": "健康运动",
+   "contentTopic": "运动健康",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "During a table tennis match, one player noticed that a point had been counted ",
+    ". He asked the referee ",
+    " the score. Instead of ",
+    " an unfair advantage, he explained what had happened. The score ",
+    " and the match continued."
+   ],
+   "blanks": [
+    [
+     "correct",
+     [
+      "incorrectly",
+      "correctness",
+      "correction",
+      "incorrect"
+     ],
+     0,
+     "修饰 counted 用副词，语境指出计分有误，选 incorrectly。",
+     {
+      "skill": "word_formation"
+     }
+    ],
+    [
+     "check",
+     [
+      "checking",
+      "checked",
+      "to check",
+      "checks"
+     ],
+     2,
+     "ask sb. to do sth. 请求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "accept",
+     [
+      "accept",
+      "to accept",
+      "accepted",
+      "accepting"
+     ],
+     3,
+     "instead of 后接动名词 accepting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "correct",
+     [
+      "corrected",
+      "has corrected",
+      "was corrected",
+      "is correcting"
+     ],
+     2,
+     "score 承受 correct 动作，过去时用 was corrected。",
+     {
+      "skill": "passive_voice"
+     }
+    ]
+   ],
+   "zh": "在乒乓球比赛中，一名选手发现一分被错误计算了。他请裁判核对比分。他没有接受不公平的优势，而是解释了发生的情况。比分得到纠正，比赛继续。",
+   "id": "E21-30D-GRAMMAR2-0029",
+   "difficulty": "中考",
+   "knowledgePoint": "word_formation / infinitive / gerund / passive_voice",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Gift of Time",
+   "topic": "校园生活",
+   "contentTopic": "社会生活",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our class wanted to do something for older residents before the holiday. Rather than ",
+    " expensive gifts, we decided to visit a community centre. Staff asked us ",
+    " board games and books. During the visit, several residents told stories that ",
+    " down in their families. Everyone felt ",
+    " to one another than before."
+   ],
+   "blanks": [
+    [
+     "buy",
+     [
+      "buys",
+      "bought",
+      "buying",
+      "to buying"
+     ],
+     2,
+     "rather than 在此后接动名词 buying，与后文 decided to visit 对照。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "bring",
+     [
+      "brings",
+      "brought",
+      "bringing",
+      "to bring"
+     ],
+     3,
+     "ask sb. to do sth. 要求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "pass",
+     [
+      "had passed",
+      "had been passed",
+      "passing",
+      "have passed"
+     ],
+     1,
+     "stories 在过去讲述之前已被代代传承，had been passed down。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "close",
+     [
+      "closest",
+      "closely",
+      "closer",
+      "close"
+     ],
+     2,
+     "than before 提示比较级 closer。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我们班想在假期前为老年居民做些事。我们没有购买昂贵礼物，而是决定去社区中心。工作人员让我们带桌游和书籍。参观时，几位居民讲述了家族代代相传的故事。大家感到彼此比以前更亲近。",
+   "id": "E21-30D-GRAMMAR2-0030",
+   "difficulty": "拔高",
+   "knowledgePoint": "gerund / infinitive / past_perfect_passive / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Light from the Sun",
+   "topic": "科技探索",
+   "contentTopic": "科技探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our science club built a model house with a tiny solar panel. We wanted ",
+    " out how the angle of the panel affected its output. Each measurement ",
+    " in a notebook. After ",
+    " the results, we changed the angle of the panel. The light became ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "find",
+     [
+      "finding",
+      "finds",
+      "to find",
+      "found"
+     ],
+     2,
+     "want to do 表示想做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "record",
+     [
+      "is recording",
+      "was recorded",
+      "has recorded",
+      "recorded"
+     ],
+     1,
+     "measurement 是被记录的对象，过去时用 was recorded。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "compare",
+     [
+      "to compare",
+      "compare",
+      "comparing",
+      "compared"
+     ],
+     2,
+     "after 作介词，后接动名词 comparing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "bright",
+     [
+      "brighter",
+      "bright",
+      "brightly",
+      "brightest"
+     ],
+     0,
+     "than before 提示比较级 brighter。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "科学俱乐部建造了一座带小型太阳能板的模型房屋。我们想弄清太阳能板角度如何影响输出。每次测量都记录在笔记本里。比较结果后，我们调整了太阳能板角度。灯比以前更亮了。",
+   "id": "E21-30D-GRAMMAR2-0031",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Robot in the Hallway",
+   "topic": "科技探索",
+   "contentTopic": "科技探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A small robot had been programmed to follow a black line. During the demonstration, it turned in the wrong direction. The students stopped the robot ",
+    " its program. They found that one instruction ",
+    " incorrectly. Rather than replacing the robot, they corrected the instruction and tried ",
+    " it again. It ran much ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "check",
+     [
+      "checks",
+      "check",
+      "to check",
+      "checked"
+     ],
+     2,
+     "to check 作目的状语，表示停下机器是为了检查程序。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "enter",
+     [
+      "has entered",
+      "had entered",
+      "entering",
+      "had been entered"
+     ],
+     3,
+     "指令在过去发现问题前已经被输入，had been entered。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "test",
+     [
+      "tests",
+      "to testing",
+      "tested",
+      "testing"
+     ],
+     3,
+     "try doing 表示尝试某种方法，testing 符合结构。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "smooth",
+     [
+      "smooth",
+      "smoothness",
+      "smoothest",
+      "more smoothly"
+     ],
+     3,
+     "than before 提示副词比较级 more smoothly。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "一台小机器人被编程沿黑线行进。演示时，它转错了方向。学生停下机器人检查程序，发现一条指令此前输入错误。他们没有更换机器人，而是纠正指令并再次测试。机器人比以前运行得平稳多了。",
+   "id": "E21-30D-GRAMMAR2-0032",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / past_perfect_passive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Why the Bread Rises",
+   "topic": "科技探索",
+   "contentTopic": "科技探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "At a cooking workshop, we learned that yeast produces gas as it grows. The instructor asked us ",
+    " identical amounts of flour and water in two bowls. Yeast ",
+    " to only one bowl. While we ",
+    " for the dough to rise, the instructor explained the process. Comparing the two mixtures made the idea much ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "mix",
+     [
+      "mixes",
+      "to mix",
+      "mixed",
+      "mixing"
+     ],
+     1,
+     "ask sb. to do 表示要求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "add",
+     [
+      "is adding",
+      "was added",
+      "has added",
+      "added"
+     ],
+     1,
+     "yeast 是被添加的对象，过去时用 was added。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "wait",
+     [
+      "were waiting",
+      "wait",
+      "will wait",
+      "have waited"
+     ],
+     0,
+     "while 引出过去正在进行的等待动作，用 were waiting。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "clear",
+     [
+      "clearer",
+      "clear",
+      "clearest",
+      "clearly"
+     ],
+     0,
+     "than before 提示比较级 clearer。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "烹饪课上，我们了解到酵母在生长时会产生气体。老师让我们在两个碗里混合等量面粉和水。只有一个碗加入酵母。我们等面团发酵时，老师解释过程。比较两种混合物使这一概念比以前清晰得多。",
+   "id": "E21-30D-GRAMMAR2-0033",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / past_continuous / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Digital Map of the Stars",
+   "topic": "科技探索",
+   "contentTopic": "科技探索",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our teacher showed us an application that uses information about time and location to display the night sky. She warned us not ",
+    " on the screen alone. After ",
+    " a bright star on the map, we looked for it in the actual sky. The app ",
+    " regularly by its developers. It is a ",
+    " tool when combined with careful observation."
+   ],
+   "blanks": [
+    [
+     "depend",
+     [
+      "to depend",
+      "depends",
+      "depended",
+      "depending"
+     ],
+     0,
+     "warn sb. not to do 表示警告某人不要做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "identify",
+     [
+      "identify",
+      "identified",
+      "to identify",
+      "identifying"
+     ],
+     3,
+     "after 为介词，后接动名词 identifying。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "update",
+     [
+      "is updated",
+      "updates",
+      "is updating",
+      "have updated"
+     ],
+     0,
+     "app 承受 update 动作，regularly 表一般情况，用 is updated。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "use",
+     [
+      "uselessness",
+      "usefully",
+      "useful",
+      "use"
+     ],
+     2,
+     "修饰名词 tool 需要形容词 useful。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "老师展示了一款利用时间和位置信息显示夜空的应用。她提醒我们不要只依赖屏幕。在地图上辨认一颗亮星后，我们在真实夜空中寻找它。开发者定期更新应用。与仔细观察结合时，它是一件有用的工具。",
+   "id": "E21-30D-GRAMMAR2-0034",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / passive_voice / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Painted Doors",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "During a visit to a traditional village, I noticed that many wooden doors were decorated with flowers. Our guide explained that the patterns ",
+    " by local artists long before our visit. She encouraged us ",
+    " about the meanings of the designs. Instead of ",
+    " photographs of residents without permission, we focused on public buildings. The trip helped us understand the local culture more ",
+    "."
+   ],
+   "blanks": [
+    [
+     "paint",
+     [
+      "painting",
+      "had been painted",
+      "had painted",
+      "have painted"
+     ],
+     1,
+     "装饰图案在过去的参观之前已绘制，且承受动作，用 had been painted。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "learn",
+     [
+      "learns",
+      "to learn",
+      "learned",
+      "learning"
+     ],
+     1,
+     "encourage sb. to do 表示鼓励某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "take",
+     [
+      "took",
+      "taking",
+      "to take",
+      "take"
+     ],
+     1,
+     "instead of 后接动名词 taking。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "deep",
+     [
+      "deepening",
+      "depth",
+      "deepness",
+      "deeply"
+     ],
+     3,
+     "deeply 作副词修饰 understand，表示深入地理解。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "参观传统村庄时，我注意到许多木门装饰着花卉图案。导游解释，这些图案早在我们参观之前就由当地艺术家绘制。她鼓励我们了解图案含义。我们没有未经允许拍摄居民，而是关注公共建筑。这次旅行帮助我们更深入地理解当地文化。",
+   "id": "E21-30D-GRAMMAR2-0035",
+   "difficulty": "拔高",
+   "knowledgePoint": "past_perfect_passive / infinitive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Visit to a Tea House",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A tea master invited our class ",
+    " a traditional tea-making demonstration. The leaves ",
+    " earlier that morning. Before ",
+    " the water, the master checked its temperature. She explained that different kinds of tea require different methods. The experience made the students more ",
+    " in traditional customs."
+   ],
+   "blanks": [
+    [
+     "watch",
+     [
+      "watches",
+      "watching",
+      "watched",
+      "to watch"
+     ],
+     3,
+     "invite sb. to do 表示邀请某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "pick",
+     [
+      "had been picked",
+      "have picked",
+      "had picked",
+      "picking"
+     ],
+     0,
+     "茶叶在演示之前已被采摘，用 had been picked。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "pour",
+     [
+      "to pour",
+      "poured",
+      "pouring",
+      "pour"
+     ],
+     2,
+     "before 作介词后接动名词 pouring。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "interest",
+     [
+      "interested",
+      "interesting",
+      "interest",
+      "interestingly"
+     ],
+     0,
+     "人的感受用 interested，be interested in 固定搭配。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "一位茶艺师邀请我们班观看传统泡茶演示。茶叶当天早晨已经采摘。倒水前，茶艺师检查水温。她解释不同茶叶需要不同方法。这段经历使学生对传统习俗更感兴趣。",
+   "id": "E21-30D-GRAMMAR2-0036",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / past_perfect_passive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Local History Museum",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "When we entered the history museum, a guide offered ",
+    " us a collection of old tools. Some of them ",
+    " by farmers a century ago. I was surprised to find how much work people had done without ",
+    " modern machines. The visit gave me a ",
+    " understanding of life in the past than before."
+   ],
+   "blanks": [
+    [
+     "show",
+     [
+      "showed",
+      "shows",
+      "showing",
+      "to show"
+     ],
+     3,
+     "offer to do 主动提出做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "use",
+     [
+      "have used",
+      "used",
+      "are using",
+      "were used"
+     ],
+     3,
+     "tools 承受使用动作，a century ago 表过去，用 were used。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "have",
+     [
+      "had",
+      "to have",
+      "have",
+      "having"
+     ],
+     3,
+     "介词 without 后接动名词 having。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "good",
+     [
+      "well",
+      "best",
+      "good",
+      "better"
+     ],
+     3,
+     "than before 表比较，用 good 的比较级 better。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "进入历史博物馆时，导游主动带我们看一批旧工具。其中一些是一个世纪前农民使用的。我惊讶地发现，没有现代机器，人们也完成了那么多工作。参观让我比以前更了解过去的生活。",
+   "id": "E21-30D-GRAMMAR2-0037",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Reading a Festival Poster",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our school planned a cultural festival and asked each class ",
+    " a poster. Several traditional stories ",
+    " as the main themes. I worked on a poster about a harvest celebration. By ",
+    " descriptions from the local library, I learned why the festival was important. My teacher said the poster would be ",
+    " than a list of facts alone because it told a story."
+   ],
+   "blanks": [
+    [
+     "prepare",
+     [
+      "to prepare",
+      "preparing",
+      "prepared",
+      "prepares"
+     ],
+     0,
+     "ask sb. to do 表示要求某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "choose",
+     [
+      "have chosen",
+      "are choosing",
+      "chose",
+      "were chosen"
+     ],
+     3,
+     "stories 承受 choose 动作，过去时用 were chosen。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "read",
+     [
+      "to read",
+      "read",
+      "reads",
+      "reading"
+     ],
+     3,
+     "by 后接动名词表示方式。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "helpful",
+     [
+      "most helpful",
+      "more helpful",
+      "helpfully",
+      "helpful"
+     ],
+     1,
+     "than a list of facts alone 提示比较级 more helpful。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "学校计划举办文化节，要求每个班准备一张海报。几则传统故事被选为主要主题。我制作了一张关于丰收庆典的海报。通过阅读当地图书馆的资料，我了解到这个节日的重要性。老师说，因为海报讲了故事，所以比单纯列事实更有帮助。",
+   "id": "E21-30D-GRAMMAR2-0038",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Guide to the Ancient Wall",
+   "topic": "文化旅行",
+   "contentTopic": "文化旅行",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "An ancient city wall attracts many visitors every year. To protect the old bricks, tourists are not allowed ",
+    " on damaged sections. During our visit, the guide explained how parts of the wall ",
+    " before the area reopened. We spent an hour ",
+    " the permitted path. The guide's stories made the history feel more ",
+    "."
+   ],
+   "blanks": [
+    [
+     "climb",
+     [
+      "to climb",
+      "climbed",
+      "climbs",
+      "climbing"
+     ],
+     0,
+     "be allowed to do 表示被允许做某事，否定表示不允许。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "restore",
+     [
+      "had restored",
+      "had been restored",
+      "restoring",
+      "have restored"
+     ],
+     1,
+     "修复在过去的参观之前已完成，wall 承受 restore 动作。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "explore",
+     [
+      "exploring",
+      "explored",
+      "to explore",
+      "explore"
+     ],
+     0,
+     "spend time doing 表示花时间做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "alive",
+     [
+      "alive",
+      "living in",
+      "lives",
+      "life"
+     ],
+     0,
+     "feel 为系动词，此处用形容词 alive 表示生动鲜活。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "一座古城墙每年吸引许多游客。为了保护旧砖，游客不允许攀爬受损部分。参观时导游解释了城墙部分区域在重新开放前是如何修复的。我们花了一小时探索允许通行的路线。导游的故事让历史显得更加鲜活。",
+   "id": "E21-30D-GRAMMAR2-0039",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / past_perfect_passive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Home for Small Insects",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our gardening club wanted to provide a shelter for useful insects. The teacher encouraged us ",
+    " the insects already living in the garden. We avoided ",
+    " their existing homes. A wooden shelter ",
+    " from clean leftover wood. By spring, we noticed that the garden contained a ",
+    " variety of insects than before."
+   ],
+   "blanks": [
+    [
+     "observe",
+     [
+      "observed",
+      "to observe",
+      "observing",
+      "observes"
+     ],
+     1,
+     "encourage sb. to do 鼓励某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "disturb",
+     [
+      "disturbed",
+      "to disturb",
+      "disturbing",
+      "disturb"
+     ],
+     2,
+     "avoid 后接动名词 disturbing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "build",
+     [
+      "is building",
+      "built",
+      "was built",
+      "has built"
+     ],
+     2,
+     "shelter 承受 build 动作，叙述过去用 was built。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "wide",
+     [
+      "wide",
+      "widely",
+      "wider",
+      "widest"
+     ],
+     2,
+     "than before 提示比较级 wider。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "园艺俱乐部想为有益昆虫提供庇护所。老师鼓励我们观察已经生活在花园里的昆虫。我们避免干扰它们原有的栖息处。一个木制庇护所用干净的剩余木料搭建而成。到了春天，我们注意到花园里昆虫的种类比以前更丰富。",
+   "id": "E21-30D-GRAMMAR2-0040",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / passive_voice / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Library of Tools",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A neighbourhood group opened a small tool library so that residents could borrow items instead of ",
+    " new ones. Every tool ",
+    " before it is lent out. Volunteers teach new members how ",
+    " equipment safely. Since the project began, more people ",
+    " resources rather than purchasing things they rarely need."
+   ],
+   "blanks": [
+    [
+     "buy",
+     [
+      "bought",
+      "buy",
+      "buying",
+      "to buy"
+     ],
+     2,
+     "instead of 后接动名词 buying。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "check",
+     [
+      "checks",
+      "have checked",
+      "is checked",
+      "is checking"
+     ],
+     2,
+     "tool 是被检查的对象，before it is lent out 表一般程序，用 is checked。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "return",
+     [
+      "returned",
+      "to return",
+      "returns",
+      "returning"
+     ],
+     1,
+     "how to do 表示如何做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "share",
+     [
+      "sharing",
+      "shares",
+      "have shared",
+      "shared"
+     ],
+     2,
+     "since 引导过去起点，主句用现在完成时 have shared。",
+     {
+      "skill": "present_perfect"
+     }
+    ]
+   ],
+   "zh": "社区小组开了一间小工具图书馆，居民可以借用工具，而不是购买新工具。每件工具借出前都会检查。志愿者教新成员如何安全归还设备。自项目开始以来，更多人共享资源，而不是购买很少需要的东西。",
+   "id": "E21-30D-GRAMMAR2-0041",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / passive_voice / infinitive / present_perfect",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Greener Classroom",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our class wanted ",
+    " unnecessary electricity use. At first, some students forgot to switch off the lights when the room was empty. A simple checklist ",
+    " beside the door. By ",
+    " the checklist, we developed a better habit. Our teacher explained that saving energy is not always about ",
+    " equipment."
+   ],
+   "blanks": [
+    [
+     "reduce",
+     [
+      "reducing",
+      "reduces",
+      "to reduce",
+      "reduced"
+     ],
+     2,
+     "want to do 表示想做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "put",
+     [
+      "has put",
+      "was put",
+      "is putting",
+      "put"
+     ],
+     1,
+     "checklist 承受 put 动作，过去时用 was put。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "follow",
+     [
+      "follow",
+      "following",
+      "followed",
+      "to follow"
+     ],
+     1,
+     "by 后接动名词表示方式。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "expense",
+     [
+      "expensively",
+      "expense",
+      "expensive",
+      "expenses"
+     ],
+     2,
+     "修饰 equipment 的形容词为 expensive。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "我们班想减少不必要的用电。起初，一些学生在教室无人时忘记关灯。后来门旁放了一张简单的检查清单。通过遵循清单，我们养成了更好的习惯。老师解释，节能并不总是依靠昂贵的设备。",
+   "id": "E21-30D-GRAMMAR2-0042",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / passive_voice / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Birds in Winter",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A wildlife volunteer taught us that different birds need different kinds of food. She advised us ",
+    " out which birds lived in our area. During the observation, we avoided ",
+    " too close to them. Several sightings ",
+    " in our class notebook. We became ",
+    " of the importance of suitable habitats than before."
+   ],
+   "blanks": [
+    [
+     "find",
+     [
+      "to find",
+      "finding",
+      "found",
+      "finds"
+     ],
+     0,
+     "advise sb. to do 表示建议某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "get",
+     [
+      "getting",
+      "got",
+      "to get",
+      "get"
+     ],
+     0,
+     "avoid 后接动名词 getting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "record",
+     [
+      "have recorded",
+      "are recording",
+      "recorded",
+      "were recorded"
+     ],
+     3,
+     "sightings 是被记录的对象，过去时用 were recorded。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "aware",
+     [
+      "aware",
+      "awareness",
+      "more aware",
+      "most aware"
+     ],
+     2,
+     "than before 提示比较级 more aware。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "一位野生动物志愿者告诉我们，不同鸟类需要不同种类的食物。她建议我们了解本地有哪些鸟。观察期间，我们避免靠得太近。几次观察记录被记在班级笔记本里。我们比以前更认识到适宜栖息地的重要性。",
+   "id": "E21-30D-GRAMMAR2-0043",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / passive_voice / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Picnic with Less Waste",
+   "topic": "环境保护",
+   "contentTopic": "环境保护",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Our youth club planned an outdoor picnic and agreed ",
+    " reusable plates. We also decided to share large containers of food instead of ",
+    " every sandwich separately. At the end of the event, all waste ",
+    " according to the park rules. The park looked just as ",
+    " as it had before we arrived."
+   ],
+   "blanks": [
+    [
+     "bring",
+     [
+      "brought",
+      "bringing",
+      "to bring",
+      "brings"
+     ],
+     2,
+     "agree to do 表示同意做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "pack",
+     [
+      "packing",
+      "to packing",
+      "packed",
+      "packs"
+     ],
+     0,
+     "instead of 中 of 是介词，后接动名词 packing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "sort",
+     [
+      "sorted",
+      "has sorted",
+      "was sorted",
+      "is sorting"
+     ],
+     2,
+     "waste 承受 sort 动作且为不可数名词，过去被动用 was sorted。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "clean",
+     [
+      "cleanest",
+      "clean",
+      "cleanly",
+      "cleaner"
+     ],
+     1,
+     "as ... as 使用原级 clean。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "青年俱乐部计划户外野餐，大家同意带可重复使用的盘子。我们还决定共享大容器里的食物，而不是单独包装每个三明治。活动结束时，所有垃圾都按公园规定分类。公园看起来和我们到达前一样干净。",
+   "id": "E21-30D-GRAMMAR2-0044",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / passive_voice / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Learning to Swim",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "At my first swimming lesson, I was afraid ",
+    " my face into the water. My instructor asked me to practise ",
+    " slowly while standing in the shallow end. I did not try to swim alone until the instructor said I was ready. By the end of the course, I ",
+    " several basic skills. I now feel much ",
+    " than before."
+   ],
+   "blanks": [
+    [
+     "put",
+     [
+      "put",
+      "to put",
+      "putting",
+      "puts"
+     ],
+     1,
+     "be afraid to do 表示害怕去做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "breathe",
+     [
+      "breathed",
+      "to breathe",
+      "breathe",
+      "breathing"
+     ],
+     3,
+     "practise 后接动名词 breathing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "learn",
+     [
+      "have learned",
+      "learning",
+      "learn",
+      "had learned"
+     ],
+     3,
+     "by the end of the course 为过去截止点，用 had learned。",
+     {
+      "skill": "past_perfect"
+     }
+    ],
+    [
+     "confident",
+     [
+      "more confident",
+      "confidently",
+      "most confident",
+      "confident"
+     ],
+     0,
+     "than before 提示比较级 more confident。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "第一节游泳课上，我害怕把脸放进水里。教练让我站在浅水区练习慢慢呼吸。我没有独自游泳，直到教练说我已经准备好了。课程结束时，我已学会几项基本技能。现在我比以前自信多了。",
+   "id": "E21-30D-GRAMMAR2-0045",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / gerund / past_perfect / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The School Sports Day",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "The school sports day ",
+    " last Thursday. Our class decided ",
+    " the relay race. Before ",
+    ", each runner checked the position of the next teammate. We finished second, but our teacher said that working together was ",
+    " than winning a medal."
+   ],
+   "blanks": [
+    [
+     "hold",
+     [
+      "was held",
+      "has held",
+      "is holding",
+      "held"
+     ],
+     0,
+     "sports day 是被举办的活动，last Thursday 表过去，用 was held。",
+     {
+      "skill": "passive_voice"
+     }
+    ],
+    [
+     "enter",
+     [
+      "enters",
+      "entered",
+      "to enter",
+      "entering"
+     ],
+     2,
+     "decide to do 表示决定做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "start",
+     [
+      "started",
+      "to start",
+      "starting",
+      "start"
+     ],
+     2,
+     "before 作介词，后接动名词 starting。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "important",
+     [
+      "most important",
+      "importantly",
+      "more important",
+      "important"
+     ],
+     2,
+     "than winning a medal 提示比较级 more important。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "学校运动会在上周四举行。我们班决定参加接力赛。开始前，每位跑者核对下一位队员的位置。我们获得第二名，但老师说团队合作比赢得奖牌更重要。",
+   "id": "E21-30D-GRAMMAR2-0046",
+   "difficulty": "中考",
+   "knowledgePoint": "passive_voice / infinitive / gerund / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Better Night's Sleep",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "A student noticed that she found it difficult ",
+    " after staying up late. She decided to stop ",
+    " her phone in bed. Since she changed her evening routine, she ",
+    " more alert in class. Her new routine is ",
+    " than her old one, but it works well for her."
+   ],
+   "blanks": [
+    [
+     "concentrate",
+     [
+      "concentrates",
+      "concentrating",
+      "concentrated",
+      "to concentrate"
+     ],
+     3,
+     "find it difficult to do 表示觉得做某事困难。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "use",
+     [
+      "to using",
+      "using",
+      "use",
+      "used"
+     ],
+     1,
+     "stop doing 表示停止正在做或习惯做的事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "feel",
+     [
+      "feeling",
+      "is felt",
+      "feel",
+      "has felt"
+     ],
+     3,
+     "since 表起点并延续至今，用 has felt。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "simple",
+     [
+      "simple",
+      "simpler",
+      "simply",
+      "simplest"
+     ],
+     1,
+     "than her old one 提示比较级 simpler。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "一名学生发现熬夜后很难集中注意力。她决定停止在床上使用手机。自从改变晚间习惯，她在课堂上感觉更清醒。新习惯比旧习惯简单，但对她很有效。",
+   "id": "E21-30D-GRAMMAR2-0047",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / present_perfect / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Training with a Partner",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "My friend and I agreed ",
+    " together twice a week. Instead of ",
+    " with each other, we set individual goals. While we ",
+    " around the park yesterday, we discussed how to keep our routine realistic. Both of us have become ",
+    " than we were last month."
+   ],
+   "blanks": [
+    [
+     "exercise",
+     [
+      "exercises",
+      "to exercise",
+      "exercising",
+      "exercised"
+     ],
+     1,
+     "agree to do 表示同意做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "compete",
+     [
+      "compete",
+      "to compete",
+      "competing",
+      "competed"
+     ],
+     2,
+     "instead of 后接动名词 competing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "walk",
+     [
+      "have walked",
+      "will walk",
+      "walk",
+      "were walking"
+     ],
+     3,
+     "while 引导过去进行的背景动作，用 were walking。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "active",
+     [
+      "active",
+      "actively",
+      "most active",
+      "more active"
+     ],
+     3,
+     "than we were last month 提示比较级 more active。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "我和朋友同意每周一起锻炼两次。我们没有互相竞争，而是设定个人目标。昨天绕公园步行时，我们讨论如何让运动习惯切合实际。我们两人都比上个月更活跃了。",
+   "id": "E21-30D-GRAMMAR2-0048",
+   "difficulty": "中考",
+   "knowledgePoint": "infinitive / gerund / past_continuous / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "The Bicycle Helmet",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "Before a cycling event, our coach reminded us ",
+    " our helmets. One participant discovered that his helmet ",
+    " in an earlier fall. He borrowed a suitable replacement instead of ",
+    " the problem. The coach explained that equipment should fit ",
+    " before any activity."
+   ],
+   "blanks": [
+    [
+     "check",
+     [
+      "checking",
+      "to check",
+      "checked",
+      "checks"
+     ],
+     1,
+     "remind sb. to do 表示提醒某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "damage",
+     [
+      "has damaged",
+      "damaging",
+      "had been damaged",
+      "had damaged"
+     ],
+     2,
+     "损坏在过去的 discovered 之前已发生，helmet 承受动作，用 had been damaged。",
+     {
+      "skill": "past_perfect_passive"
+     }
+    ],
+    [
+     "ignore",
+     [
+      "ignoring",
+      "ignored",
+      "ignore",
+      "to ignore"
+     ],
+     0,
+     "instead of 后接动名词 ignoring。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "proper",
+     [
+      "properly",
+      "proper",
+      "property",
+      "properness"
+     ],
+     0,
+     "副词 properly 修饰 fit，表示正确合身。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "骑行活动前，教练提醒我们检查头盔。一名参与者发现头盔此前摔倒时已经损坏。他借了一个合适的替代头盔，没有忽视问题。教练解释，活动前装备应当合适。",
+   "id": "E21-30D-GRAMMAR2-0049",
+   "difficulty": "拔高",
+   "knowledgePoint": "infinitive / past_perfect_passive / gerund / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "Taking a Break from Study",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "After studying for several hours, I found myself making careless mistakes. My father suggested ",
+    " a short break. We went outside ",
+    " some fresh air. When I returned, I ",
+    " that I could read the questions more easily. I realised that resting can be just as ",
+    " as studying when I am tired."
+   ],
+   "blanks": [
+    [
+     "take",
+     [
+      "taking",
+      "to take",
+      "took",
+      "take"
+     ],
+     0,
+     "suggest doing 表示建议做某事。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "get",
+     [
+      "got",
+      "to get",
+      "getting",
+      "gets"
+     ],
+     1,
+     "to get 作目的状语，表示外出的目的。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "notice",
+     [
+      "have noticed",
+      "notice",
+      "noticing",
+      "noticed"
+     ],
+     3,
+     "When I returned 提示过去发生的动作，故用 noticed。",
+     {
+      "skill": "past_tense"
+     }
+    ],
+    [
+     "value",
+     [
+      "more valuable",
+      "valuably",
+      "value",
+      "valuable"
+     ],
+     3,
+     "as ... as 需原级，valuable 为形容词。",
+     {
+      "skill": "word_formation"
+     }
+    ]
+   ],
+   "zh": "学习几个小时后，我发现自己犯了一些粗心错误。爸爸建议短暂休息。我们出门呼吸新鲜空气。回来后，我注意到能更轻松地读题了。我意识到疲惫时休息和学习一样有价值。",
+   "id": "E21-30D-GRAMMAR2-0050",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / infinitive / past_tense / word_formation",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "type": "grammar2",
+   "title": "A Team that Welcomes Beginners",
+   "topic": "健康运动",
+   "contentTopic": "健康运动",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "When I joined the badminton club, I was worried about ",
+    " every game. The coach encouraged experienced players ",
+    " beginners learn the basic movements. Since my first lesson, my serving technique ",
+    " considerably. Our club is ",
+    " than I had imagined."
+   ],
+   "blanks": [
+    [
+     "lose",
+     [
+      "losing",
+      "lost",
+      "to lose",
+      "lose"
+     ],
+     0,
+     "about 是介词，后接动名词 losing。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "help",
+     [
+      "helps",
+      "helping",
+      "to help",
+      "helped"
+     ],
+     2,
+     "encourage sb. to do 表示鼓励某人做某事。",
+     {
+      "skill": "infinitive"
+     }
+    ],
+    [
+     "improve",
+     [
+      "improving",
+      "has improved",
+      "improved",
+      "improves"
+     ],
+     1,
+     "since 引出过去起点，主语 technique 单数，用 has improved。",
+     {
+      "skill": "present_perfect"
+     }
+    ],
+    [
+     "friendly",
+     [
+      "friendlier",
+      "friendship",
+      "friendly",
+      "friendliest"
+     ],
+     0,
+     "than I had imagined 提示比较级 friendlier。",
+     {
+      "skill": "comparison"
+     }
+    ]
+   ],
+   "zh": "加入羽毛球俱乐部时，我担心每场比赛都会输。教练鼓励经验丰富的队员帮助初学者学习基本动作。自第一节课以来，我的发球技术大有提高。俱乐部比我想象的更友好。",
+   "id": "E21-30D-GRAMMAR2-0051",
+   "difficulty": "中考",
+   "knowledgePoint": "gerund / infinitive / present_perfect / comparison",
+   "reviewed": true,
+   "source": "E2.1 30天扩容：本轮原创学习材料（非真题，AI复核）",
+   "reviewMethod": "AI逐空复核"
+  },
+  {
+   "id": "G2-E21-001",
+   "type": "grammar2",
+   "title": "The Repair Table",
+   "topic": "资源节约",
+   "difficulty": "中考",
+   "knowledgePoint": "过去进行时、动名词、比较级、情态动词被动语态",
+   "qualityProfile": "D4.2",
+   "formatVersion": 2,
+   "parts": [
+    "While the repair club ",
+    " an old lamp, one member noticed a loose wire. Instead of ",
+    " the lamp on, they asked a trained adult for help. The adult made the connection ",
+    ". The teacher said that electrical items must ",
+    " by adults before students use them."
+   ],
+   "blanks": [
+    [
+     "check",
+     [
+      "checked",
+      "was checking",
+      "has checked",
+      "checks"
+     ],
+     1,
+     "while 引导过去正在发生的动作，单数主语 the repair club 用 was checking。",
+     {
+      "skill": "past_continuous"
+     }
+    ],
+    [
+     "turn",
+     [
+      "turn",
+      "turned",
+      "turning",
+      "to turn"
+     ],
+     2,
+     "介词 instead of 后接动名词 turning。",
+     {
+      "skill": "gerund"
+     }
+    ],
+    [
+     "safe",
+     [
+      "safe",
+      "safely",
+      "safer",
+      "safest"
+     ],
+     2,
+     "语境表示成人把连接处处理得更安全，make + 宾语 + 形容词补语，用 safer。",
+     {
+      "skill": "comparison"
+     }
+    ],
+    [
+     "inspect",
+     [
+      "inspect",
+      "inspected",
+      "be inspected",
+      "inspecting"
+     ],
+     2,
+     "电器承受检查动作，must 后接 be + 过去分词，故用 be inspected。",
+     {
+      "skill": "modal_passive"
+     }
+    ]
+   ],
+   "zh": "维修社团检查一盏旧台灯时，一名成员发现一根电线松了。他们没有打开台灯，而是向受过训练的成年人求助。那名成年人把连接处处理得更安全。老师说，学生使用电器前必须由成年人检查。",
+   "reviewed": true,
+   "source": {
+    "kind": "original",
+    "basis": "教育部《义务教育英语课程标准（2022年版）》主题、词汇及语法项目；新疆中考题型规律，仅参考考点，不转载试题",
+    "rights": "原创，可公开发布",
+    "createdAt": "2026-12-11"
+   }
+  }
+ ]
 }
