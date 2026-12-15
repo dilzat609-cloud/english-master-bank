@@ -79,6 +79,26 @@
       "difficulty": "中考",
       "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-069",
+      "type": "collocation",
+      "phrase": "look to",
+      "meaning": "期待",
+      "example": "Please remember to look to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-070",
+      "type": "collocation",
+      "phrase": "look not",
+      "meaning": "不要看",
+      "example": "Please remember to look not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

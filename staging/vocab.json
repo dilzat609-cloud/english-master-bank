@@ -143,6 +143,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：family，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-113",
+      "type": "vocab",
+      "word": "playsuits",
+      "pos": "n.",
+      "meaning": "连身裤",
+      "example": "Students can use the word 'playsuits' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“playsuits”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：history，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-114",
+      "type": "vocab",
+      "word": "eglantines",
+      "pos": "n.",
+      "meaning": "野蔷薇",
+      "example": "Students can use the word 'eglantines' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“eglantines”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：history，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-115",
+      "type": "vocab",
+      "word": "canteens",
+      "pos": "n.",
+      "meaning": "食堂",
+      "example": "Students can use the word 'canteens' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“食堂”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：history，待审核）",
+      "reviewed": false
     }
   ]
 }
