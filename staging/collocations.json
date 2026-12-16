@@ -99,6 +99,26 @@
       "difficulty": "中考",
       "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-071",
+      "type": "collocation",
+      "phrase": "get not",
+      "meaning": "不获得",
+      "example": "Please remember to get not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "get 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-072",
+      "type": "collocation",
+      "phrase": "get you",
+      "meaning": "为您提供",
+      "example": "Please remember to get you when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "get 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

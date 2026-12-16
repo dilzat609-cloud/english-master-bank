@@ -179,6 +179,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：history，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-116",
+      "type": "vocab",
+      "word": "tartars",
+      "pos": "n.",
+      "meaning": "鞑靼人",
+      "example": "Students can use the word 'tartars' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“tartars”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：society，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-117",
+      "type": "vocab",
+      "word": "cyclometer",
+      "pos": "n.",
+      "meaning": "里程表",
+      "example": "Students can use the word 'cyclometer' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“里程表”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：society，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-118",
+      "type": "vocab",
+      "word": "sculpted",
+      "pos": "v.",
+      "meaning": "沟壑纵横",
+      "example": "They sculpted a statue out of clay.",
+      "exampleZh": "他们用黏土雕刻了一尊雕像。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：society，待审核）",
+      "reviewed": false
     }
   ]
 }
