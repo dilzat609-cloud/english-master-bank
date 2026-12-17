@@ -215,6 +215,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：society，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-119",
+      "type": "vocab",
+      "word": "defrauding",
+      "pos": "v.",
+      "meaning": "詐騙",
+      "example": "Students can use the word 'defrauding' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“欺诈”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：future，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-120",
+      "type": "vocab",
+      "word": "denuded",
+      "pos": "v.",
+      "meaning": "剥蚀的",
+      "example": "He denuded himself of his clothes.",
+      "exampleZh": "他脱掉了自己的衣服。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：future，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-121",
+      "type": "vocab",
+      "word": "logarithms",
+      "pos": "n.",
+      "meaning": "对数",
+      "example": "Students can use the word 'logarithms' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“对数”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：future，待审核）",
+      "reviewed": false
     }
   ]
 }

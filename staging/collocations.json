@@ -119,6 +119,26 @@
       "difficulty": "中考",
       "knowledgePoint": "get 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-073",
+      "type": "collocation",
+      "phrase": "give to",
+      "meaning": "给予",
+      "example": "Please remember to give to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "give 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-074",
+      "type": "collocation",
+      "phrase": "give not",
+      "meaning": "不提供",
+      "example": "Please remember to give not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "give 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
