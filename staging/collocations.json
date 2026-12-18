@@ -139,6 +139,26 @@
       "difficulty": "中考",
       "knowledgePoint": "give 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-075",
+      "type": "collocation",
+      "phrase": "come to",
+      "meaning": "前往",
+      "example": "Please remember to come to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "come 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-076",
+      "type": "collocation",
+      "phrase": "come had",
+      "meaning": "来过",
+      "example": "Please remember to come had when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "come 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

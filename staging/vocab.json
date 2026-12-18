@@ -251,6 +251,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：future，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-122",
+      "type": "vocab",
+      "word": "caracoling",
+      "pos": "v.",
+      "meaning": "绕圈疾驰",
+      "example": "Students can use the word 'caracoling' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“caracoling”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：reading，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-123",
+      "type": "vocab",
+      "word": "serine",
+      "pos": "n.",
+      "meaning": "丝氨酸",
+      "example": "Students can use the word 'serine' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“丝氨酸”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：reading，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-124",
+      "type": "vocab",
+      "word": "hatbox",
+      "pos": "n.",
+      "meaning": "帽盒",
+      "example": "Students can use the word 'hatbox' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“hatbox”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：reading，待审核）",
+      "reviewed": false
     }
   ]
 }
