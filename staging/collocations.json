@@ -159,6 +159,26 @@
       "difficulty": "中考",
       "knowledgePoint": "come 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-077",
+      "type": "collocation",
+      "phrase": "go to",
+      "meaning": "转到",
+      "example": "Please remember to go to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "go 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-078",
+      "type": "collocation",
+      "phrase": "go not",
+      "meaning": "不要去",
+      "example": "Please remember to go not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "go 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

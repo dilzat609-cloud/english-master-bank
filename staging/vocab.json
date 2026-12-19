@@ -287,6 +287,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：reading，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-125",
+      "type": "vocab",
+      "word": "cordgrasses",
+      "pos": "n.",
+      "meaning": "盐草属植物",
+      "example": "Students can use the word 'cordgrasses' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“盐草”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：sports，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-126",
+      "type": "vocab",
+      "word": "noodles",
+      "pos": "n.",
+      "meaning": "挂面",
+      "example": "She slurped a long noodle up out of her soup.",
+      "exampleZh": "她从汤里吸起一根长长的面条。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：sports，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-127",
+      "type": "vocab",
+      "word": "haruspex",
+      "pos": "n.",
+      "meaning": "占卜师",
+      "example": "Students can use the word 'haruspex' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“haruspex”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：sports，待审核）",
+      "reviewed": false
     }
   ]
 }
