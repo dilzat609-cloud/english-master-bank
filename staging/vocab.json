@@ -323,6 +323,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：sports，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-128",
+      "type": "vocab",
+      "word": "terrify",
+      "pos": "v.",
+      "meaning": "吓坏",
+      "example": "Students can use the word 'terrify' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“terrify”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：weather，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-129",
+      "type": "vocab",
+      "word": "hypogene",
+      "pos": "adj.",
+      "meaning": "深成",
+      "example": "Students can use the word 'hypogene' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“hypogene”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：weather，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-130",
+      "type": "vocab",
+      "word": "breached",
+      "pos": "v.",
+      "meaning": "已突破",
+      "example": "They breached the outer wall, but not the main one.",
+      "exampleZh": "他们攻破了外墙，但没有攻破主墙。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：weather，待审核）",
+      "reviewed": false
     }
   ]
 }

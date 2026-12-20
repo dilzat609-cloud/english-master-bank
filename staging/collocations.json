@@ -179,6 +179,26 @@
       "difficulty": "中考",
       "knowledgePoint": "go 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-079",
+      "type": "collocation",
+      "phrase": "set to",
+      "meaning": "设为",
+      "example": "Please remember to set to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "set 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-080",
+      "type": "collocation",
+      "phrase": "set and",
+      "meaning": "设置和",
+      "example": "Please remember to set and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "set 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
