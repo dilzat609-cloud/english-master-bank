@@ -199,6 +199,26 @@
       "difficulty": "中考",
       "knowledgePoint": "set 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-081",
+      "type": "collocation",
+      "phrase": "break to",
+      "meaning": "破入",
+      "example": "Please remember to break to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "break 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-082",
+      "type": "collocation",
+      "phrase": "break the",
+      "meaning": "打破环形",
+      "example": "Please remember to break the when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "break 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

@@ -359,6 +359,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：weather，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-131",
+      "type": "vocab",
+      "word": "libbers",
+      "pos": "n.",
+      "meaning": "女权主义者",
+      "example": "Students can use the word 'libbers' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“libbers”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：food，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-132",
+      "type": "vocab",
+      "word": "domains",
+      "pos": "n.",
+      "meaning": "域名",
+      "example": "The king ruled his domain harshly.",
+      "exampleZh": "国王严厉统治着他的领地。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：food，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-133",
+      "type": "vocab",
+      "word": "sudorifics",
+      "pos": "n.",
+      "meaning": "发汗剂",
+      "example": "Students can use the word 'sudorifics' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“发汗剂”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：food，待审核）",
+      "reviewed": false
     }
   ]
 }
