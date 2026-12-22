@@ -395,6 +395,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：food，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-134",
+      "type": "vocab",
+      "word": "stinted",
+      "pos": "v.",
+      "meaning": "吝啬的",
+      "example": "Students can use the word 'stinted' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“stinted”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：art，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-135",
+      "type": "vocab",
+      "word": "indistinct",
+      "pos": "adj.",
+      "meaning": "若有若无",
+      "example": "Students can use the word 'indistinct' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“模糊”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：art，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-136",
+      "type": "vocab",
+      "word": "triolets",
+      "pos": "n.",
+      "meaning": "三重奏",
+      "example": "Students can use the word 'triolets' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“三重奏”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：art，待审核）",
+      "reviewed": false
     }
   ]
 }

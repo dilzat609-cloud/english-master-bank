@@ -219,6 +219,26 @@
       "difficulty": "中考",
       "knowledgePoint": "break 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-083",
+      "type": "collocation",
+      "phrase": "bring to",
+      "meaning": "带给",
+      "example": "Please remember to bring to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "bring 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-084",
+      "type": "collocation",
+      "phrase": "bring and",
+      "meaning": "携带并",
+      "example": "Please remember to bring and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "bring 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
