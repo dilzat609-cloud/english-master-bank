@@ -239,6 +239,26 @@
       "difficulty": "中考",
       "knowledgePoint": "bring 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-085",
+      "type": "collocation",
+      "phrase": "carry to",
+      "meaning": "过帐,入帐",
+      "example": "Please remember to carry to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "carry 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-086",
+      "type": "collocation",
+      "phrase": "carry and",
+      "meaning": "携带和",
+      "example": "Please remember to carry and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "carry 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

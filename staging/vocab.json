@@ -431,6 +431,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：art，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-137",
+      "type": "vocab",
+      "word": "relate",
+      "pos": "v.",
+      "meaning": "v.叙述",
+      "example": "Please relate the circumstances of your journey here today.",
+      "exampleZh": "请在此处讲述您今天行程的情况。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：music，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-138",
+      "type": "vocab",
+      "word": "tooth",
+      "pos": "n.",
+      "meaning": "牙",
+      "example": "Students can use the word 'tooth' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“tooth”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：music，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-139",
+      "type": "vocab",
+      "word": "greediest",
+      "pos": "adj.",
+      "meaning": "最贪婪的",
+      "example": "Students can use the word 'greediest' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“最贪婪的”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：music，待审核）",
+      "reviewed": false
     }
   ]
 }
