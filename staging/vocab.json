@@ -467,6 +467,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：music，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-140",
+      "type": "vocab",
+      "word": "texturizes",
+      "pos": "v.",
+      "meaning": "使头发蓬松",
+      "example": "Synthetic food can be texturized to make it resemble meat.",
+      "exampleZh": "合成食品可以经过质构处理，使其看起来像肉类。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：safety，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-141",
+      "type": "vocab",
+      "word": "sample",
+      "pos": "n.",
+      "meaning": "息",
+      "example": "a blood sample",
+      "exampleZh": "血样",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：safety，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-142",
+      "type": "vocab",
+      "word": "strafes",
+      "pos": "n.",
+      "meaning": "扫射",
+      "example": "Students can use the word 'strafes' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“扫射”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：safety，待审核）",
+      "reviewed": false
     }
   ]
 }

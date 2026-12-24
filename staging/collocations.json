@@ -259,6 +259,26 @@
       "difficulty": "中考",
       "knowledgePoint": "carry 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-087",
+      "type": "collocation",
+      "phrase": "check to",
+      "meaning": "勾选显示Dots。",
+      "example": "Please remember to check to when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "check 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-088",
+      "type": "collocation",
+      "phrase": "check the",
+      "meaning": "勾选此",
+      "example": "Please remember to check the when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "check 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
