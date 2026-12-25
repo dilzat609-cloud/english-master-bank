@@ -503,6 +503,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：safety，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-143",
+      "type": "vocab",
+      "word": "eurhythmics",
+      "pos": "n.",
+      "meaning": "韵律体操",
+      "example": "Students can use the word 'eurhythmics' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“韵律学”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：school，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-144",
+      "type": "vocab",
+      "word": "speciality",
+      "pos": "n.",
+      "meaning": "专科",
+      "example": "They cook well overall, but their true specialty is pasta.",
+      "exampleZh": "他们的厨艺总体来说不错，但真正拿手的还是意大利面。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：school，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-145",
+      "type": "vocab",
+      "word": "haptic",
+      "pos": "adj.",
+      "meaning": "触觉",
+      "example": "Students can use the word 'haptic' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“触觉”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：school，待审核）",
+      "reviewed": false
     }
   ]
 }

@@ -279,6 +279,26 @@
       "difficulty": "中考",
       "knowledgePoint": "check 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-089",
+      "type": "collocation",
+      "phrase": "make not",
+      "meaning": "不",
+      "example": "Please remember to make not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-090",
+      "type": "collocation",
+      "phrase": "make would",
+      "meaning": "会",
+      "example": "Please remember to make would when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
