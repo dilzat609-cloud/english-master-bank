@@ -539,6 +539,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：school，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-146",
+      "type": "vocab",
+      "word": "pappier",
+      "pos": "adj.",
+      "meaning": "更像纸",
+      "example": "Students can use the word 'pappier' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“pappier”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：nature，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-147",
+      "type": "vocab",
+      "word": "quavering",
+      "pos": "v.",
+      "meaning": "颤抖",
+      "example": "Students can use the word 'quavering' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“quavering”（颤抖）一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：nature，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-148",
+      "type": "vocab",
+      "word": "hinterlands",
+      "pos": "n.",
+      "meaning": "辛特兰",
+      "example": "Students can use the word 'hinterlands' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“hinterlands”（内陆）一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：nature，待审核）",
+      "reviewed": false
     }
   ]
 }

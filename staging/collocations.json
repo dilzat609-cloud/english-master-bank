@@ -299,6 +299,26 @@
       "difficulty": "中考",
       "knowledgePoint": "make 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-091",
+      "type": "collocation",
+      "phrase": "put be",
+      "meaning": "put be",
+      "example": "Please remember to put be when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-092",
+      "type": "collocation",
+      "phrase": "put he",
+      "meaning": "他放",
+      "example": "Please remember to put he when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
