@@ -319,6 +319,26 @@
       "difficulty": "中考",
       "knowledgePoint": "put 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-093",
+      "type": "collocation",
+      "phrase": "look you",
+      "meaning": "看你",
+      "example": "Please remember to look you when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-094",
+      "type": "collocation",
+      "phrase": "look and",
+      "meaning": "外观和",
+      "example": "Please remember to look and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

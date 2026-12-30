@@ -575,6 +575,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：nature，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-149",
+      "type": "vocab",
+      "word": "issuance",
+      "pos": "n.",
+      "meaning": "授予",
+      "example": "the issuance of an order; the issuance of rations",
+      "exampleZh": "下达命令；发放配给物资",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-150",
+      "type": "vocab",
+      "word": "pluralizing",
+      "pos": "v.",
+      "meaning": "复数化",
+      "example": "The word \"orange\" can be pluralized into \"oranges\".",
+      "exampleZh": "“orange”一词可以变为复数“oranges”。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-151",
+      "type": "vocab",
+      "word": "integrals",
+      "pos": "n.",
+      "meaning": "积分",
+      "example": "The integral of x\\mapsto x^2 on [0,1] is \\frac{1}{3}.",
+      "exampleZh": "x\\mapsto x^2在[0,1]上的积分为\\frac{1}{3}。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：culture，待审核）",
+      "reviewed": false
     }
   ]
 }
