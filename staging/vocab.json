@@ -611,6 +611,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：culture，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-152",
+      "type": "vocab",
+      "word": "gavelled",
+      "pos": "v.",
+      "meaning": "以槌定音",
+      "example": "Students can use the word 'gavelled' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“gavelled”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：travel，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-153",
+      "type": "vocab",
+      "word": "doeth",
+      "pos": "v.",
+      "meaning": "做",
+      "example": "Students can use the word 'doeth' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“doeth”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：travel，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-154",
+      "type": "vocab",
+      "word": "radicalisms",
+      "pos": "n.",
+      "meaning": "激进主义",
+      "example": "Students can use the word 'radicalisms' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“激进主义”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：travel，待审核）",
+      "reviewed": false
     }
   ]
 }

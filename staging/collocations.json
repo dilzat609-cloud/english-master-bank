@@ -339,6 +339,26 @@
       "difficulty": "中考",
       "knowledgePoint": "look 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-095",
+      "type": "collocation",
+      "phrase": "take and",
+      "meaning": "服用并",
+      "example": "Please remember to take and when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-096",
+      "type": "collocation",
+      "phrase": "take will",
+      "meaning": "接受遗嘱",
+      "example": "Please remember to take will when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }
