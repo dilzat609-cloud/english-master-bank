@@ -359,6 +359,26 @@
       "difficulty": "中考",
       "knowledgePoint": "take 高频搭配候选（待人工补全地道例句并审核）",
       "reviewed": false
+    },
+    {
+      "id": "CL-R-097",
+      "type": "collocation",
+      "phrase": "keep not",
+      "meaning": "不保留",
+      "example": "Please remember to keep not when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "keep 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
+    },
+    {
+      "id": "CL-R-098",
+      "type": "collocation",
+      "phrase": "keep will",
+      "meaning": "保留遗嘱",
+      "example": "Please remember to keep will when practising English.",
+      "difficulty": "中考",
+      "knowledgePoint": "keep 高频搭配候选（待人工补全地道例句并审核）",
+      "reviewed": false
     }
   ]
 }

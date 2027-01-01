@@ -647,6 +647,42 @@
       "difficulty": "中考",
       "knowledgePoint": "动态词库候选（主题：travel，待审核）",
       "reviewed": false
+    },
+    {
+      "id": "WD-R-155",
+      "type": "vocab",
+      "word": "keying",
+      "pos": "v.",
+      "meaning": "抠像(插帧)",
+      "example": "Students can use the word 'keying' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“keying”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：science，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-156",
+      "type": "vocab",
+      "word": "anthelices",
+      "pos": "n.",
+      "meaning": "幻日",
+      "example": "Students can use the word 'anthelices' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“幻日”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：science，待审核）",
+      "reviewed": false
+    },
+    {
+      "id": "WD-R-157",
+      "type": "vocab",
+      "word": "everduring",
+      "pos": "adj.",
+      "meaning": "永恒的",
+      "example": "Students can use the word 'everduring' naturally in Grade 9 writing.",
+      "exampleZh": "学生可以在九年级的写作中自然地使用“永恒”一词。",
+      "difficulty": "中考",
+      "knowledgePoint": "动态词库候选（主题：science，待审核）",
+      "reviewed": false
     }
   ]
 }
